@@ -1038,5 +1038,1565 @@
     "answer": "to postpone",
     "explanation": "The verb 'agree' is followed by an infinitive, so 'to postpone' is correct. The gerund 'postponing' would need a preposition such as 'on' in front of it, the bare form 'postpone' cannot follow another finite verb, and 'having postponed' points to an action already finished.",
     "grammar_category": "gerund/infinitive"
+  },
+  {
+    "id": "toeic_part5_081",
+    "sentence": "The renovation team found that _______ of the forty original wooden beams could be reused, so it ordered all new timber.",
+    "options": [
+      "neither",
+      "no",
+      "none",
+      "nothing"
+    ],
+    "answer": "none",
+    "explanation": "'None of' means not any, and ordering all new timber shows that no beam could be reused. 'Neither' refers to only two items, but there are forty beams. 'No' cannot be followed by 'of', and 'nothing' does not refer to members of a group.",
+    "grammar_category": "quantifier"
+  },
+  {
+    "id": "toeic_part5_082",
+    "sentence": "Only a _______ attendees stayed for the closing panel discussion because of the heavy rain.",
+    "options": [
+      "little",
+      "less",
+      "few",
+      "much"
+    ],
+    "answer": "few",
+    "explanation": "'Attendees' is a countable plural noun, so 'a few' is correct. 'A little' and 'much' are used with uncountable nouns. 'Less' is a comparative and does not follow 'a' in this structure.",
+    "grammar_category": "quantifier"
+  },
+  {
+    "id": "toeic_part5_083",
+    "sentence": "The catering staff arranged the dessert tables _______ the two windows so that guests could reach them from either side of the hall.",
+    "options": [
+      "within",
+      "between",
+      "among",
+      "beyond"
+    ],
+    "answer": "between",
+    "explanation": "'Between' is used for a position separating two things, and the sentence mentions exactly two windows. 'Among' is used for three or more items. 'Beyond' means farther than, and 'within' means inside, neither of which describes a spot between two windows.",
+    "grammar_category": "preposition"
+  },
+  {
+    "id": "toeic_part5_084",
+    "sentence": "The Fenmore Conference Center, _______ was built in 1987, will undergo a complete renovation next spring.",
+    "options": [
+      "which",
+      "that",
+      "who",
+      "where"
+    ],
+    "answer": "which",
+    "explanation": "A nonrestrictive clause set off by commas that describes a building uses 'which'. 'That' is not used in clauses set off by commas. 'Where' would need a complete clause with its own subject, and 'who' refers to people.",
+    "grammar_category": "relative clause"
+  },
+  {
+    "id": "toeic_part5_085",
+    "sentence": "Please _______ that all windows are closed and the lights are off before leaving the studio for the evening.",
+    "options": [
+      "secure",
+      "ensure",
+      "assure",
+      "remind"
+    ],
+    "answer": "ensure",
+    "explanation": "'Ensure that' means to make certain something happens. 'Assure' and 'remind' require a person as the object, as in 'assure them that'. 'Secure' means to fasten or obtain and is not followed by a that-clause.",
+    "grammar_category": "vocabulary"
+  },
+  {
+    "id": "toeic_part5_086",
+    "sentence": "The software upgrade will be installed _______ all branch computers over the weekend, so staff should log off before leaving on Friday.",
+    "options": [
+      "of",
+      "by",
+      "at",
+      "on"
+    ],
+    "answer": "on",
+    "explanation": "Software is installed 'on' a computer, so 'on' is correct. 'By' would make the computers the agent doing the installing, which makes no sense. 'Of' and 'at' do not combine with 'installed' to show the device that receives the software.",
+    "grammar_category": "preposition"
+  },
+  {
+    "id": "toeic_part5_087",
+    "sentence": "The factory _______ the new folding bicycles are assembled is located just outside the town of Vessaro.",
+    "options": [
+      "when",
+      "where",
+      "what",
+      "which"
+    ],
+    "answer": "where",
+    "explanation": "'Where' introduces a relative clause about a place and the clause 'the new folding bicycles are assembled' is already complete. 'Which' would need a preposition such as 'in which'. 'What' cannot follow a noun, and 'when' refers to time.",
+    "grammar_category": "relative clause"
+  },
+  {
+    "id": "toeic_part5_088",
+    "sentence": "The board postponed _______ a decision on the new company logo until more customer feedback had been collected.",
+    "options": [
+      "to make",
+      "made",
+      "make",
+      "making"
+    ],
+    "answer": "making",
+    "explanation": "The verb 'postpone' is followed by a gerund, so 'postponed making' is correct. 'To make' is an infinitive, which 'postpone' does not take. 'Make' and 'made' are not possible directly after 'postponed'.",
+    "grammar_category": "gerund/infinitive"
+  },
+  {
+    "id": "toeic_part5_089",
+    "sentence": "All visitors to the research facility _______ to wear safety glasses in the laboratory areas.",
+    "options": [
+      "are required",
+      "requiring",
+      "have required",
+      "require"
+    ],
+    "answer": "are required",
+    "explanation": "The visitors receive the requirement rather than give it, so the passive 'are required' is correct. 'Require' and 'have required' are active and would mean the visitors require something. 'Requiring' is a participle and cannot be the main verb.",
+    "grammar_category": "passive voice"
+  },
+  {
+    "id": "toeic_part5_090",
+    "sentence": "Rental cars must be returned with a full tank; otherwise, a refueling fee will be charged _______ the customer's credit card.",
+    "options": [
+      "with",
+      "from",
+      "to",
+      "over"
+    ],
+    "answer": "to",
+    "explanation": "A cost is charged 'to' an account or card, so 'to' is correct. 'Charged with' means formally accused of something, which does not fit a fee. 'From' and 'over' do not form the standard expression for billing a card.",
+    "grammar_category": "preposition"
+  },
+  {
+    "id": "toeic_part5_091",
+    "sentence": "Mr. Kaplan is looking forward to _______ the new branch manager at next week's orientation session.",
+    "options": [
+      "be met",
+      "met",
+      "meet",
+      "meeting"
+    ],
+    "answer": "meeting",
+    "explanation": "In 'look forward to', the word 'to' is a preposition, so it is followed by the gerund 'meeting'. 'Meet' would treat 'to' as part of an infinitive, which is incorrect here. 'Met' and 'be met' do not fit after a preposition.",
+    "grammar_category": "gerund/infinitive"
+  },
+  {
+    "id": "toeic_part5_092",
+    "sentence": "Of all the venues the planning committee visited, the Ostrander Pavilion was by far the _______ expensive.",
+    "options": [
+      "least",
+      "lesser",
+      "little",
+      "less"
+    ],
+    "answer": "least",
+    "explanation": "'Of all the venues' and 'by far the' call for a superlative, so 'the least expensive' is correct. 'Less' is a comparative used for two items. 'Lesser' means smaller in importance, and 'little' is not a degree word before an adjective like 'expensive'.",
+    "grammar_category": "comparison"
+  },
+  {
+    "id": "toeic_part5_093",
+    "sentence": "The second-floor conference room is _______ of the three meeting spaces, so it is usually reserved for board meetings.",
+    "options": [
+      "more large",
+      "largely",
+      "larger",
+      "the largest"
+    ],
+    "answer": "the largest",
+    "explanation": "The phrase 'of the three meeting spaces' compares more than two items, so the superlative 'the largest' is required. 'Larger' compares only two things, 'more large' is not the correct comparative form, and 'largely' is an adverb meaning mostly.",
+    "grammar_category": "comparison"
+  },
+  {
+    "id": "toeic_part5_094",
+    "sentence": "The Quellbrook Hotel recently upgraded all of _______ guest rooms with blackout curtains and quieter air conditioners.",
+    "options": [
+      "its",
+      "it",
+      "it's",
+      "itself"
+    ],
+    "answer": "its",
+    "explanation": "The possessive adjective 'its' shows that the guest rooms belong to the hotel. 'It's' is a contraction of 'it is', which does not fit before 'guest rooms'. 'It' and 'itself' are not possessive and cannot modify a noun.",
+    "grammar_category": "pronoun"
+  },
+  {
+    "id": "toeic_part5_095",
+    "sentence": "The new parking regulations for the downtown business district will take _______ on the first of July.",
+    "options": [
+      "part",
+      "place",
+      "charge",
+      "effect"
+    ],
+    "answer": "effect",
+    "explanation": "'Take effect' means to begin to apply, which is what new regulations do. 'Take place' means to happen and is used for events. 'Take part' means to participate, and 'take charge' means to assume control.",
+    "grammar_category": "vocabulary"
+  },
+  {
+    "id": "toeic_part5_096",
+    "sentence": "Customers reported that the updated mobile app loads _______ than the previous version.",
+    "options": [
+      "more fast",
+      "faster",
+      "as fast",
+      "fastest"
+    ],
+    "answer": "faster",
+    "explanation": "The word 'than' signals a comparative, and the comparative of 'fast' is 'faster'. 'Fastest' is a superlative, 'more fast' is not standard for a one-syllable word, and 'as fast' must be followed by 'as', not 'than'.",
+    "grammar_category": "comparison"
+  },
+  {
+    "id": "toeic_part5_097",
+    "sentence": "The landscaping crew will plant the new hedges on Thursday _______ heavy rain is forecast, in which case the work will move to Monday.",
+    "options": [
+      "so that",
+      "because",
+      "unless",
+      "whether"
+    ],
+    "answer": "unless",
+    "explanation": "'Unless' means except if, and the phrase 'in which case the work will move to Monday' describes what happens when that exception occurs. 'Because' would make rain the reason for planting. 'So that' expresses purpose, and 'whether' introduces alternatives.",
+    "grammar_category": "conjunction"
+  },
+  {
+    "id": "toeic_part5_098",
+    "sentence": "Passengers should avoid _______ large bags in the overhead compartments above the emergency exit rows.",
+    "options": [
+      "to store",
+      "store",
+      "storing",
+      "stored"
+    ],
+    "answer": "storing",
+    "explanation": "The verb 'avoid' is followed by a gerund, so 'avoid storing' is correct. 'To store' is an infinitive, which 'avoid' does not take. 'Store' and 'stored' cannot follow 'avoid' directly.",
+    "grammar_category": "gerund/infinitive"
+  },
+  {
+    "id": "toeic_part5_099",
+    "sentence": "Ms. Tanabe's proposal was approved, but Mr. Rossi will need to revise _______ before the next review.",
+    "options": [
+      "him",
+      "his",
+      "he",
+      "himself"
+    ],
+    "answer": "his",
+    "explanation": "'His' works as a possessive pronoun meaning his proposal, which contrasts with Ms. Tanabe's proposal. 'Him' and 'himself' would make a person the object of 'revise', which does not fit a document review. 'He' is a subject pronoun and cannot be the object of 'revise'.",
+    "grammar_category": "pronoun"
+  },
+  {
+    "id": "toeic_part5_100",
+    "sentence": "Mr. Mensah prepared the entire budget report _______, without any help from the accounting staff.",
+    "options": [
+      "him",
+      "he",
+      "his",
+      "himself"
+    ],
+    "answer": "himself",
+    "explanation": "The emphatic reflexive 'himself' stresses that Mr. Mensah did the work alone, matching 'without any help'. 'His' needs a noun after it. 'Him' and 'he' cannot stand at the end of the clause after the object 'the entire budget report'.",
+    "grammar_category": "pronoun"
+  },
+  {
+    "id": "toeic_part5_101",
+    "sentence": "Please keep the receipt from the hardware store _______ you need to return any of the floor tiles later.",
+    "options": [
+      "even though",
+      "whereas",
+      "in case",
+      "so"
+    ],
+    "answer": "in case",
+    "explanation": "'In case' means as a precaution against a possible future situation, which fits keeping a receipt for a possible return. 'Even though' signals contrast, 'so' introduces a result, and 'whereas' compares two facts, none of which fits.",
+    "grammar_category": "conjunction"
+  },
+  {
+    "id": "toeic_part5_102",
+    "sentence": "The museum's collection of ancient textiles will remain closed to the public _______ further notice from the curator.",
+    "options": [
+      "until",
+      "since",
+      "by",
+      "within"
+    ],
+    "answer": "until",
+    "explanation": "'Until further notice' means the closure continues up to the time a new announcement is made. 'By' sets a deadline for a single action, not a continuing state. 'Since' marks a starting point in the past, and 'within' needs a length of time such as 'within two weeks'.",
+    "grammar_category": "preposition"
+  },
+  {
+    "id": "toeic_part5_103",
+    "sentence": "The clinic's new scheduling software sends patients an automatic _______ one day before each appointment.",
+    "options": [
+      "reminder",
+      "remark",
+      "remainder",
+      "review"
+    ],
+    "answer": "reminder",
+    "explanation": "A 'reminder' is a message that helps someone remember an appointment. A 'remainder' is the part left over, a 'remark' is a comment, and a 'review' is an evaluation, none of which is sent to help patients remember.",
+    "grammar_category": "vocabulary"
+  },
+  {
+    "id": "toeic_part5_104",
+    "sentence": "The new interns introduced _______ to the rest of the design team at Monday's lunch.",
+    "options": [
+      "themselves",
+      "they",
+      "their",
+      "theirs"
+    ],
+    "answer": "themselves",
+    "explanation": "A reflexive pronoun is needed because the interns are both the subject and the object of 'introduced'. 'Their' is a possessive adjective that needs a noun after it, 'theirs' is a possessive pronoun, and 'they' is a subject form that cannot follow the verb.",
+    "grammar_category": "pronoun"
+  },
+  {
+    "id": "toeic_part5_105",
+    "sentence": "The new solar panels on the warehouse roof produce twice as _______ electricity as the old ones did.",
+    "options": [
+      "more",
+      "much",
+      "many",
+      "most"
+    ],
+    "answer": "much",
+    "explanation": "'Electricity' is an uncountable noun, so the pattern 'twice as much ... as' is correct. 'Many' is used only with countable nouns. 'More' and 'most' are comparative and superlative forms that cannot appear inside 'as ... as'.",
+    "grammar_category": "comparison"
+  },
+  {
+    "id": "toeic_part5_106",
+    "sentence": "Ms. Abara is the consultant _______ the board hired to evaluate the company's delivery network.",
+    "options": [
+      "what",
+      "whom",
+      "which",
+      "whose"
+    ],
+    "answer": "whom",
+    "explanation": "'Whom' refers to a person who is the object of the verb 'hired', and the consultant is the person the board hired. 'Whose' must be followed by a noun, 'which' refers to things, and 'what' cannot follow a noun such as 'consultant'.",
+    "grammar_category": "relative clause"
+  },
+  {
+    "id": "toeic_part5_107",
+    "sentence": "The Ridgeway route is not as _______ as the coastal highway, but it saves nearly forty minutes of driving.",
+    "options": [
+      "most scenic",
+      "more scenic",
+      "scenically",
+      "scenic"
+    ],
+    "answer": "scenic",
+    "explanation": "In the 'as ... as' pattern the base form of the adjective is used, so 'scenic' is correct. 'More scenic' and 'most scenic' are comparative and superlative forms that do not fit inside 'as ... as'. 'Scenically' is an adverb and cannot follow the linking verb 'is'.",
+    "grammar_category": "comparison"
+  },
+  {
+    "id": "toeic_part5_108",
+    "sentence": "There is still a great _______ of interest in the evening photography course, so the community center will add a second session.",
+    "options": [
+      "few",
+      "deal",
+      "number",
+      "many"
+    ],
+    "answer": "deal",
+    "explanation": "'A great deal of' is used with uncountable nouns such as 'interest'. 'A great number of' is used only with countable plural nouns. 'A great many' goes directly before a plural noun without 'of', and 'a great few' is not a standard expression.",
+    "grammar_category": "quantifier"
+  },
+  {
+    "id": "toeic_part5_109",
+    "sentence": "The quarterly newsletter will be sent electronically _______ printed, which will save the communications team about four hundred dollars per issue.",
+    "options": [
+      "as well as",
+      "rather than",
+      "so that",
+      "as long as"
+    ],
+    "answer": "rather than",
+    "explanation": "'Rather than' means instead of, so the newsletter will not be printed, which explains the savings. 'As well as' would mean it is also printed, which would not save money. 'So that' and 'as long as' must be followed by a full clause, not a past participle.",
+    "grammar_category": "conjunction"
+  },
+  {
+    "id": "toeic_part5_110",
+    "sentence": "_______ the Lindqvist Bakery opened its second location, daily sales across both shops have nearly doubled.",
+    "options": [
+      "Whereas",
+      "Unless",
+      "Since",
+      "Although"
+    ],
+    "answer": "Since",
+    "explanation": "'Since' introduces the starting point of a change and matches the present perfect 'have nearly doubled'. 'Although' signals a contrast, but opening a new shop and higher sales do not contrast. 'Unless' states a condition, and 'Whereas' compares two different facts.",
+    "grammar_category": "conjunction"
+  },
+  {
+    "id": "toeic_part5_111",
+    "sentence": "_______ the clinic's new booking system is easier to use, some older patients still prefer to schedule appointments by phone.",
+    "options": [
+      "Even though",
+      "So that",
+      "Because",
+      "As soon as"
+    ],
+    "answer": "Even though",
+    "explanation": "'Even though' introduces a contrast: the system is easier, yet some patients still prefer the phone. 'Because' would give the easier system as a reason for preferring the phone, which is illogical. 'So that' expresses purpose, and 'As soon as' refers to timing.",
+    "grammar_category": "conjunction"
+  },
+  {
+    "id": "toeic_part5_112",
+    "sentence": "Both the venue deposit _______ the catering invoice must be paid before the event planner can confirm the booking.",
+    "options": [
+      "but",
+      "or",
+      "and",
+      "nor"
+    ],
+    "answer": "and",
+    "explanation": "'Both' is always paired with 'and' in the correlative 'both ... and'. 'Or' pairs with 'either', and 'nor' pairs with 'neither'. 'But' does not complete a correlative pair that begins with 'both'.",
+    "grammar_category": "conjunction"
+  },
+  {
+    "id": "toeic_part5_113",
+    "sentence": "The architect's drawings must be _______ by the city's planning office before construction on the library can begin.",
+    "options": [
+      "achieved",
+      "approved",
+      "attempted",
+      "appealed"
+    ],
+    "answer": "approved",
+    "explanation": "'Approved' means officially accepted, which a planning office does with building drawings. 'Appealed' means challenged a decision, 'attempted' means tried, and 'achieved' means accomplished, none of which describes an office accepting plans.",
+    "grammar_category": "vocabulary"
+  },
+  {
+    "id": "toeic_part5_114",
+    "sentence": "It is important _______ all receipts for business travel, as the accounting department will not process claims without them.",
+    "options": [
+      "kept",
+      "keeps",
+      "keeping",
+      "to keep"
+    ],
+    "answer": "to keep",
+    "explanation": "The pattern 'It is important + to-infinitive' uses the infinitive, so 'to keep' is correct. 'Keeping' does not follow 'it is important' as the real subject in standard usage. 'Kept' and 'keeps' are finite or participle forms that do not fit.",
+    "grammar_category": "gerund/infinitive"
+  },
+  {
+    "id": "toeic_part5_115",
+    "sentence": "Because the main hall has a seating _______ of 300 people, the organizers stopped selling tickets once that number was reached.",
+    "options": [
+      "volume",
+      "capacity",
+      "dimension",
+      "quantity"
+    ],
+    "answer": "capacity",
+    "explanation": "'Seating capacity' is the maximum number of people a space can hold. 'Volume' refers to the amount of space or sound, 'quantity' is a general amount, and 'dimension' is a measurement of size, none of which fits a limit on people.",
+    "grammar_category": "vocabulary"
+  },
+  {
+    "id": "toeic_part5_116",
+    "sentence": "The city plans _______ three new bicycle-sharing stations near the central bus terminal by the end of summer.",
+    "options": [
+      "open",
+      "opened",
+      "to open",
+      "opening"
+    ],
+    "answer": "to open",
+    "explanation": "The verb 'plan' is followed by an infinitive, so 'plans to open' is correct. 'Opening' is a gerund, which 'plan' does not take in this meaning. 'Open' and 'opened' cannot directly follow 'plans'.",
+    "grammar_category": "gerund/infinitive"
+  },
+  {
+    "id": "toeic_part5_117",
+    "sentence": "The Renfield tour company offers a full _______ to customers who cancel at least two weeks before departure.",
+    "options": [
+      "deposit",
+      "refund",
+      "receipt",
+      "invoice"
+    ],
+    "answer": "refund",
+    "explanation": "A 'refund' is money paid back, which a company gives to customers who cancel. A 'deposit' is paid by the customer, not offered to them. A 'receipt' and an 'invoice' are documents and do not compensate for a cancellation.",
+    "grammar_category": "vocabulary"
+  },
+  {
+    "id": "toeic_part5_118",
+    "sentence": "Employees who wish to use the rooftop garden for a team event should contact _______ at the facilities desk to reserve a time.",
+    "options": [
+      "we",
+      "ours",
+      "us",
+      "our"
+    ],
+    "answer": "us",
+    "explanation": "The object of the verb 'contact' must be an object pronoun, so 'us' is correct. 'We' is a subject pronoun, 'our' is a possessive adjective that needs a noun, and 'ours' is a possessive pronoun that would mean something belonging to us.",
+    "grammar_category": "pronoun"
+  },
+  {
+    "id": "toeic_part5_119",
+    "sentence": "The orchestra's summer concerts are held outdoors in Castellano Park, weather _______.",
+    "options": [
+      "permitting",
+      "allowing",
+      "granting",
+      "letting"
+    ],
+    "answer": "permitting",
+    "explanation": "'Weather permitting' is a fixed expression meaning if the weather is good enough. 'Weather allowing', 'weather letting' and 'weather granting' are not standard English expressions, even though the verbs have similar meanings.",
+    "grammar_category": "vocabulary"
+  },
+  {
+    "id": "toeic_part5_120",
+    "sentence": "_______ heavy snowfall in the mountain pass, deliveries to the Pellmont ski lodge will arrive one day later than scheduled.",
+    "options": [
+      "In addition to",
+      "Apart from",
+      "Instead of",
+      "Owing to"
+    ],
+    "answer": "Owing to",
+    "explanation": "'Owing to' means because of, and the snowfall is the reason the deliveries are late. 'Instead of' expresses replacement, and 'Apart from' means except for. 'In addition to' adds an item to a list and does not give a cause.",
+    "grammar_category": "preposition"
+  },
+  {
+    "id": "toeic_part5_121",
+    "sentence": "Mr. Haddad was asked to _______ the visiting engineers on a tour of the assembly plant.",
+    "options": [
+      "accompany",
+      "participate",
+      "attend",
+      "arrive"
+    ],
+    "answer": "accompany",
+    "explanation": "'Accompany' means to go somewhere with someone, which fits guiding visitors on a tour. 'Attend' takes an event as its object, not people. 'Arrive' and 'participate' are intransitive and would need a preposition.",
+    "grammar_category": "vocabulary"
+  },
+  {
+    "id": "toeic_part5_122",
+    "sentence": "The ferry service to Corvane Island will operate on a reduced schedule _______ the harbor dredging project, which is expected to finish in late May.",
+    "options": [
+      "among",
+      "onto",
+      "during",
+      "while"
+    ],
+    "answer": "during",
+    "explanation": "'During' is a preposition that takes a noun phrase such as 'the harbor dredging project' and marks the period of the reduced schedule. 'While' is a conjunction and must be followed by a clause. 'Among' refers to a position inside a group, and 'onto' shows movement to a surface.",
+    "grammar_category": "preposition"
+  },
+  {
+    "id": "toeic_part5_123",
+    "sentence": "Ms. Varga asked _______ the shipment of ceramic tiles would arrive before the showroom reopened on Monday.",
+    "options": [
+      "unless",
+      "because",
+      "although",
+      "whether"
+    ],
+    "answer": "whether",
+    "explanation": "'Whether' introduces an indirect yes/no question after 'asked', which is what Ms. Varga wanted to know. 'Unless', 'although' and 'because' introduce adverb clauses of condition, contrast and reason, and none can serve as the object of 'asked'.",
+    "grammar_category": "conjunction"
+  },
+  {
+    "id": "toeic_part5_124",
+    "sentence": "The sculptor _______ work is featured in the main lobby will give a talk at the museum on Saturday afternoon.",
+    "options": [
+      "which",
+      "whose",
+      "who",
+      "whom"
+    ],
+    "answer": "whose",
+    "explanation": "'Whose' shows possession and links the sculptor to the work, so 'whose work' is correct. 'Who' and 'whom' cannot be followed directly by a noun in this way. 'Which' refers to things, not to a person like the sculptor.",
+    "grammar_category": "relative clause"
+  },
+  {
+    "id": "toeic_part5_125",
+    "sentence": "The keynote address at this year's water conference _______ by Professor Ilunga, a leading expert in irrigation management.",
+    "options": [
+      "delivering",
+      "will deliver",
+      "will be delivered",
+      "delivers"
+    ],
+    "answer": "will be delivered",
+    "explanation": "The phrase 'by Professor Ilunga' names the agent, so the passive 'will be delivered' is required. 'Will deliver' and 'delivers' are active and would make the address the speaker. 'Delivering' is a participle and cannot be the main verb.",
+    "grammar_category": "passive voice"
+  },
+  {
+    "id": "toeic_part5_126",
+    "sentence": "Spring is the season _______ the Tavisk garden center sees its highest number of visitors each year.",
+    "options": [
+      "when",
+      "where",
+      "which",
+      "who"
+    ],
+    "answer": "when",
+    "explanation": "'When' introduces a relative clause after a noun of time such as 'the season'. 'Where' is used after a noun of place. 'Which' would need a preposition, as in 'in which', and 'who' refers to people.",
+    "grammar_category": "relative clause"
+  },
+  {
+    "id": "toeic_part5_127",
+    "sentence": "_______ of the new laptops has been labeled with an asset number before being distributed to staff.",
+    "options": [
+      "Every",
+      "Both",
+      "Each",
+      "All"
+    ],
+    "answer": "Each",
+    "explanation": "'Each of' takes a singular verb, matching 'has been labeled'. 'All of' and 'Both of' take plural verbs, so they would need 'have'. 'Every' cannot be followed by 'of' with a plural noun phrase.",
+    "grammar_category": "quantifier"
+  },
+  {
+    "id": "toeic_part5_128",
+    "sentence": "Due to unexpectedly high demand, the bakery's seasonal pumpkin bread is temporarily _______ at all four of its locations.",
+    "options": [
+      "unavailable",
+      "unlikely",
+      "unoccupied",
+      "unaware"
+    ],
+    "answer": "unavailable",
+    "explanation": "'Unavailable' means not able to be bought, which fits a product sold out because of high demand. 'Unoccupied' describes empty spaces such as rooms. 'Unlikely' means improbable, and 'unaware' describes a person who does not know something.",
+    "grammar_category": "vocabulary"
+  },
+  {
+    "id": "toeic_part5_129",
+    "sentence": "Several of the damaged display cases _______ since the museum closed for repairs in January.",
+    "options": [
+      "are replacing",
+      "replace",
+      "have been replaced",
+      "have replaced"
+    ],
+    "answer": "have been replaced",
+    "explanation": "The display cases are the things being replaced, so the passive 'have been replaced' is correct. 'Have replaced', 'are replacing' and 'replace' are active and would mean the cases themselves replace something.",
+    "grammar_category": "passive voice"
+  },
+  {
+    "id": "toeic_part5_130",
+    "sentence": "The more carefully the samples are labeled, the _______ errors the laboratory staff will make.",
+    "options": [
+      "fewer",
+      "least",
+      "less",
+      "fewest"
+    ],
+    "answer": "fewer",
+    "explanation": "The pattern 'the more ..., the + comparative' requires a comparative, and 'errors' is a countable plural noun, so 'fewer' is correct. 'Less' is used with uncountable nouns. 'Fewest' and 'least' are superlatives and do not fit this double comparative.",
+    "grammar_category": "comparison"
+  },
+  {
+    "id": "toeic_part5_131",
+    "sentence": "The winners of the photography contest _______ on the gallery's website next Friday.",
+    "options": [
+      "have announced",
+      "will be announced",
+      "will announce",
+      "announcing"
+    ],
+    "answer": "will be announced",
+    "explanation": "The winners do not announce anything; they are announced, so the passive 'will be announced' is needed. 'Will announce' and 'have announced' are active forms that would require an object. 'Announcing' is a participle and cannot serve as the main verb.",
+    "grammar_category": "passive voice"
+  },
+  {
+    "id": "toeic_part5_132",
+    "sentence": "The spare parts for the conveyor _______ from the supplier yesterday afternoon, so the technicians can begin the repair this morning.",
+    "options": [
+      "shipping",
+      "were shipped",
+      "have shipped",
+      "ship"
+    ],
+    "answer": "were shipped",
+    "explanation": "The parts are what was shipped, and 'yesterday afternoon' marks a finished past event, so the past passive 'were shipped' is correct. 'Have shipped' is present perfect, which cannot be used with 'yesterday'. 'Ship' is present tense and does not match the past time. 'Shipping' is a participle and cannot be the main verb.",
+    "grammar_category": "passive voice"
+  },
+  {
+    "id": "toeic_part5_133",
+    "sentence": "Guests are reminded that smoking is not _______ anywhere on the hotel grounds, including the balconies.",
+    "options": [
+      "permitting",
+      "permit",
+      "permits",
+      "permitted"
+    ],
+    "answer": "permitted",
+    "explanation": "Smoking is the thing that is or is not allowed, so the passive 'is not permitted' is correct. 'Is not permit' and 'is not permits' are ungrammatical. 'Is not permitting' is active and would mean smoking permits something.",
+    "grammar_category": "passive voice"
+  },
+  {
+    "id": "toeic_part5_134",
+    "sentence": "The training room was so crowded _______ several participants had to watch the presentation from the hallway.",
+    "options": [
+      "which",
+      "as",
+      "that",
+      "than"
+    ],
+    "answer": "that",
+    "explanation": "The structure 'so + adjective + that' introduces a result, here that people had to stand in the hallway. 'Than' is used after comparatives, and 'which' would need a noun to refer to. 'As' does not complete the 'so ... that' result pattern.",
+    "grammar_category": "conjunction"
+  },
+  {
+    "id": "toeic_part5_135",
+    "sentence": "The new reading room on the library's second floor is open to members _______ 8 A.M. to 9 P.M. on weekdays.",
+    "options": [
+      "from",
+      "between",
+      "at",
+      "since"
+    ],
+    "answer": "from",
+    "explanation": "The pattern 'from 8 A.M. to 9 P.M.' gives the start and end of a time range. 'Between' must be paired with 'and', not 'to'. 'Since' marks a starting point in the past, and 'at' refers to a single point in time.",
+    "grammar_category": "preposition"
+  },
+  {
+    "id": "toeic_part5_136",
+    "sentence": "The front desk staff are trained _______ guests with luggage storage and local transportation arrangements.",
+    "options": [
+      "assisting",
+      "assisted",
+      "assist",
+      "to assist"
+    ],
+    "answer": "to assist",
+    "explanation": "'Be trained to do' uses an infinitive of purpose, so 'to assist' is correct. 'Assisting' would need a preposition, as in 'trained in assisting'. 'Assist' and 'assisted' cannot follow 'are trained' directly.",
+    "grammar_category": "gerund/infinitive"
+  },
+  {
+    "id": "toeic_part5_137",
+    "sentence": "Ms. Ivanova was _______ to senior accountant after five years of outstanding work at the firm.",
+    "options": [
+      "promoted",
+      "provided",
+      "promised",
+      "proposed"
+    ],
+    "answer": "promoted",
+    "explanation": "'Promoted to' means moved up to a higher position, which fits a reward for five years of work. 'Proposed' means suggested, 'promised' means assured of something, and 'provided' means supplied, none of which takes 'to' with a job title in this sense.",
+    "grammar_category": "vocabulary"
+  },
+  {
+    "id": "toeic_part5_138",
+    "sentence": "The training video explains the steps _______ new employees should follow if the fire alarm sounds.",
+    "options": [
+      "where",
+      "what",
+      "whose",
+      "that"
+    ],
+    "answer": "that",
+    "explanation": "'That' introduces a relative clause describing 'the steps' and acts as the object of 'follow'. 'What' cannot follow a noun it refers to. 'Whose' must be followed by a noun, and 'where' would leave 'follow' without an object.",
+    "grammar_category": "relative clause"
+  },
+  {
+    "id": "toeic_part5_139",
+    "sentence": "The keynote speaker thanked the organizers and said that the idea for the workshop had been entirely _______.",
+    "options": [
+      "they",
+      "their",
+      "them",
+      "theirs"
+    ],
+    "answer": "theirs",
+    "explanation": "The possessive pronoun 'theirs' stands alone and means the organizers' idea. 'Their' is a possessive adjective that must be followed by a noun. 'Them' is an object form and 'they' is a subject form, and neither expresses ownership of the idea.",
+    "grammar_category": "pronoun"
+  },
+  {
+    "id": "toeic_part5_140",
+    "sentence": "Applications for the community arts grant must be submitted _______ person at the city cultural office or through the online portal.",
+    "options": [
+      "by",
+      "with",
+      "on",
+      "in"
+    ],
+    "answer": "in",
+    "explanation": "'In person' is the fixed expression meaning physically present, and it contrasts with the online portal mentioned later. 'By person', 'on person' and 'with person' are not standard English expressions.",
+    "grammar_category": "preposition"
+  },
+  {
+    "id": "toeic_part5_141",
+    "sentence": "The new ticketing software has made it _______ easier for passengers to change their reservations online.",
+    "options": [
+      "considerably",
+      "considerable",
+      "consider",
+      "consideration"
+    ],
+    "answer": "considerably",
+    "explanation": "'Considerably' is an adverb that can modify the comparative adjective 'easier'. 'Considerable' is an adjective and cannot modify another adjective, 'consider' is a verb, and 'consideration' is a noun.",
+    "grammar_category": "word form"
+  },
+  {
+    "id": "toeic_part5_142",
+    "sentence": "Ms. Okonkwo was praised for her _______ to the hospital's patient records project over the past two years.",
+    "options": [
+      "contribute",
+      "contribution",
+      "contributed",
+      "contributor"
+    ],
+    "answer": "contribution",
+    "explanation": "After the possessive 'her' a noun is needed, and 'contribution to' means the help she gave the project. 'Contributor' is a noun for a person, so 'her contributor' makes no sense. 'Contribute' and 'contributed' are verb forms and cannot follow 'her'.",
+    "grammar_category": "word form"
+  },
+  {
+    "id": "toeic_part5_143",
+    "sentence": "Applicants for the warehouse supervisor position must be able to work _______ under tight deadlines during the holiday season.",
+    "options": [
+      "efficient",
+      "efficiency",
+      "efficiently",
+      "efficiencies"
+    ],
+    "answer": "efficiently",
+    "explanation": "An adverb is needed to describe how the person must work, so 'efficiently' is correct. 'Efficient' is an adjective and cannot modify the verb 'work'. 'Efficiency' and 'efficiencies' are nouns and do not fit after an intransitive verb.",
+    "grammar_category": "word form"
+  },
+  {
+    "id": "toeic_part5_144",
+    "sentence": "Velmora Foods hired an outside consultant to improve the _______ of its packaging line, which had broken down three times in May.",
+    "options": [
+      "rely",
+      "reliable",
+      "reliably",
+      "reliability"
+    ],
+    "answer": "reliability",
+    "explanation": "The article 'the' and the phrase 'of its packaging line' require a noun, so 'reliability' is correct. 'Rely' is a verb, 'reliable' is an adjective, and 'reliably' is an adverb, so none of them can follow 'the' here.",
+    "grammar_category": "word form"
+  },
+  {
+    "id": "toeic_part5_145",
+    "sentence": "The front desk staff at the Varrowmere Hotel responded _______ to every guest request during the busy holiday weekend.",
+    "options": [
+      "promptly",
+      "prompt",
+      "promptness",
+      "prompted"
+    ],
+    "answer": "promptly",
+    "explanation": "The verb 'responded' needs an adverb of manner, so 'promptly' is correct. 'Prompt' is an adjective, 'promptness' is a noun, and 'prompted' is a past tense verb, so none of them can modify 'responded'.",
+    "grammar_category": "word form"
+  },
+  {
+    "id": "toeic_part5_146",
+    "sentence": "Quillstone Publishing offers a _______ discount to schools that order more than fifty copies of a single title.",
+    "options": [
+      "substance",
+      "substantial",
+      "substantially",
+      "substantiate"
+    ],
+    "answer": "substantial",
+    "explanation": "An adjective is needed between the article 'a' and the noun 'discount', so 'substantial' is correct. 'Substance' is a noun, 'substantially' is an adverb that cannot modify a noun, and 'substantiate' is a verb.",
+    "grammar_category": "word form"
+  },
+  {
+    "id": "toeic_part5_147",
+    "sentence": "Before setting the new budget, the finance team completed a careful _______ of last year's travel expenses.",
+    "options": [
+      "analyze",
+      "analytical",
+      "analysis",
+      "analytically"
+    ],
+    "answer": "analysis",
+    "explanation": "After the adjective 'careful' a noun is needed as the object of 'completed', so 'analysis' is correct. 'Analyze' is a verb, 'analytical' is an adjective, and 'analytically' is an adverb, so none of them can be modified by 'careful'.",
+    "grammar_category": "word form"
+  },
+  {
+    "id": "toeic_part5_148",
+    "sentence": "Customers have found the new self-checkout kiosks at Quenvale Pharmacy very _______ to use, especially during the evening rush.",
+    "options": [
+      "convenience",
+      "conveniently",
+      "conveniences",
+      "convenient"
+    ],
+    "answer": "convenient",
+    "explanation": "In the pattern 'find something very + adjective', an adjective describes the kiosks, so 'convenient' is correct. 'Convenience' and 'conveniences' are nouns and cannot follow 'very', and 'conveniently' is an adverb that cannot describe a noun.",
+    "grammar_category": "word form"
+  },
+  {
+    "id": "toeic_part5_149",
+    "sentence": "Mr. Haddad has been named the lead _______ for the regional sales conference in Lisbon next spring.",
+    "options": [
+      "organizer",
+      "organize",
+      "organization",
+      "organizational"
+    ],
+    "answer": "organizer",
+    "explanation": "A noun naming a person is needed because Mr. Haddad is the one appointed, so 'organizer' is correct. 'Organization' is a noun for a group, not a person, 'organize' is a verb, and 'organizational' is an adjective.",
+    "grammar_category": "word form"
+  },
+  {
+    "id": "toeic_part5_150",
+    "sentence": "The company newsletter is _______ distributed to all employees on the first Monday of each month.",
+    "options": [
+      "regular",
+      "regularly",
+      "regularity",
+      "regulate"
+    ],
+    "answer": "regularly",
+    "explanation": "An adverb is needed to modify the participle 'distributed', so 'regularly' is correct. 'Regular' is an adjective, 'regularity' is a noun, and 'regulate' is a base form verb, none of which can sit between 'is' and 'distributed'.",
+    "grammar_category": "word form"
+  },
+  {
+    "id": "toeic_part5_151",
+    "sentence": "Despite the heavy rain, attendance at the outdoor food festival remained _______ throughout the three-day weekend.",
+    "options": [
+      "stably",
+      "stability",
+      "stable",
+      "stabilize"
+    ],
+    "answer": "stable",
+    "explanation": "The linking verb 'remained' is followed by an adjective that describes the subject, so 'stable' is correct. 'Stably' is an adverb and cannot complete a linking verb, 'stability' is a noun, and 'stabilize' is a verb.",
+    "grammar_category": "word form"
+  },
+  {
+    "id": "toeic_part5_152",
+    "sentence": "_______ of the new payroll system is scheduled for the second week of March, after all staff have completed training.",
+    "options": [
+      "Implement",
+      "Implemented",
+      "Implementable",
+      "Implementation"
+    ],
+    "answer": "Implementation",
+    "explanation": "The subject of the sentence must be a noun, so 'Implementation' is correct. 'Implement' as a verb cannot be the subject, 'Implemented' is a past participle, and 'Implementable' is an adjective.",
+    "grammar_category": "word form"
+  },
+  {
+    "id": "toeic_part5_153",
+    "sentence": "Corvane Textiles is looking for a _______ supplier that can deliver cotton yarn on short notice.",
+    "options": [
+      "dependable",
+      "depend",
+      "dependably",
+      "dependability"
+    ],
+    "answer": "dependable",
+    "explanation": "An adjective is needed to describe the noun 'supplier', so 'dependable' is correct. 'Depend' is a verb, 'dependably' is an adverb, and 'dependability' is a noun, so none of them can modify 'supplier' here.",
+    "grammar_category": "word form"
+  },
+  {
+    "id": "toeic_part5_154",
+    "sentence": "The instructions for assembling the display shelves were _______ simple, so the store staff finished in under an hour.",
+    "options": [
+      "surprise",
+      "surprisingly",
+      "surprising",
+      "surprised"
+    ],
+    "answer": "surprisingly",
+    "explanation": "An adverb is needed to modify the adjective 'simple', so 'surprisingly' is correct. 'Surprising' and 'surprised' are adjectives and cannot modify another adjective, and 'surprise' is a noun or verb.",
+    "grammar_category": "word form"
+  },
+  {
+    "id": "toeic_part5_155",
+    "sentence": "Ms. Lindqvist thanked the volunteers for their _______ during the community clean-up event at Harbor Park on Saturday.",
+    "options": [
+      "dedicate",
+      "dedicated",
+      "dedication",
+      "dedicatedly"
+    ],
+    "answer": "dedication",
+    "explanation": "After the possessive 'their' and the preposition 'for', a noun is needed, so 'dedication' is correct. 'Dedicated' is an adjective with no noun after it, 'dedicate' is a verb, and 'dedicatedly' is an adverb.",
+    "grammar_category": "word form"
+  },
+  {
+    "id": "toeic_part5_156",
+    "sentence": "Kestrova Catering charges an _______ fee of forty dollars for deliveries made after 9 P.M.",
+    "options": [
+      "add",
+      "addition",
+      "additionally",
+      "additional"
+    ],
+    "answer": "additional",
+    "explanation": "An adjective is needed before the noun 'fee', so 'additional' is correct. 'Additionally' is an adverb and cannot describe a noun, 'add' is a verb, and 'addition' is a noun that does not form a standard compound with 'fee'.",
+    "grammar_category": "word form"
+  },
+  {
+    "id": "toeic_part5_157",
+    "sentence": "Since last spring, Nimbridge Software has _______ reduced the time it takes to process customer refund requests.",
+    "options": [
+      "significantly",
+      "significant",
+      "significance",
+      "signify"
+    ],
+    "answer": "significantly",
+    "explanation": "An adverb is needed between 'has' and the past participle 'reduced', so 'significantly' is correct. 'Significant' is an adjective, 'significance' is a noun, and 'signify' is a verb, so none of them can modify 'reduced'.",
+    "grammar_category": "word form"
+  },
+  {
+    "id": "toeic_part5_158",
+    "sentence": "Several guests complained to the hotel manager about the slow internet _______ in the east wing of the building.",
+    "options": [
+      "connect",
+      "connection",
+      "connected",
+      "connective"
+    ],
+    "answer": "connection",
+    "explanation": "A noun is needed after 'the slow internet' to complete the noun phrase, so 'connection' is correct. 'Connect' is a verb, and 'connected' and 'connective' are adjectives that leave the phrase without a head noun.",
+    "grammar_category": "word form"
+  },
+  {
+    "id": "toeic_part5_159",
+    "sentence": "Please read the attached service agreement _______ before signing it and returning it to our legal department.",
+    "options": [
+      "careful",
+      "care",
+      "carefully",
+      "carefulness"
+    ],
+    "answer": "carefully",
+    "explanation": "An adverb is needed to describe how the agreement should be read, so 'carefully' is correct. 'Careful' is an adjective, while 'care' and 'carefulness' are nouns, so none of them can modify the verb 'read'.",
+    "grammar_category": "word form"
+  },
+  {
+    "id": "toeic_part5_160",
+    "sentence": "The revised parking policy will be _______ to all staff who work at the Orrindale Dairy processing plant.",
+    "options": [
+      "apply",
+      "application",
+      "applicably",
+      "applicable"
+    ],
+    "answer": "applicable",
+    "explanation": "After 'will be', an adjective is needed, and 'applicable to' means that the policy covers the staff. 'Apply' is a base form verb that cannot follow 'be', 'application' is a noun, and 'applicably' is an adverb.",
+    "grammar_category": "word form"
+  },
+  {
+    "id": "toeic_part5_161",
+    "sentence": "The shipping department _______ its handheld scanners every two years to keep up with software updates.",
+    "options": [
+      "replace",
+      "replaces",
+      "had replaced",
+      "will have replaced"
+    ],
+    "answer": "replaces",
+    "explanation": "'Every two years' describes a regular habit, so the simple present 'replaces' is correct for the singular subject. 'Replace' does not agree with 'department', 'had replaced' needs a past reference point, and 'will have replaced' needs a future deadline such as 'by'.",
+    "grammar_category": "verb tense"
+  },
+  {
+    "id": "toeic_part5_162",
+    "sentence": "Ms. Delacroix _______ the training materials yesterday afternoon, so they are ready for today's session.",
+    "options": [
+      "finishes",
+      "will finish",
+      "finished",
+      "has finished"
+    ],
+    "answer": "finished",
+    "explanation": "'Yesterday afternoon' marks a finished time in the past, so the simple past 'finished' is correct. 'Has finished' cannot be used with a specific past time, 'finishes' is present, and 'will finish' is future.",
+    "grammar_category": "verb tense"
+  },
+  {
+    "id": "toeic_part5_163",
+    "sentence": "Mr. Rahimi _______ at Draxmoor Logistics for twelve years when he was promoted to regional director in 2019.",
+    "options": [
+      "has worked",
+      "works",
+      "will work",
+      "had worked"
+    ],
+    "answer": "had worked",
+    "explanation": "The twelve years happened before another past event, his promotion in 2019, so the past perfect 'had worked' is correct. 'Has worked' connects to the present, not to 2019, and 'works' and 'will work' do not fit the past time frame.",
+    "grammar_category": "verb tense"
+  },
+  {
+    "id": "toeic_part5_164",
+    "sentence": "Next Thursday, the board of directors _______ the proposals submitted by the three architectural firms.",
+    "options": [
+      "will review",
+      "reviewed",
+      "has reviewed",
+      "had reviewed"
+    ],
+    "answer": "will review",
+    "explanation": "'Next Thursday' refers to the future, so 'will review' is correct. 'Reviewed' and 'had reviewed' are past forms, and 'has reviewed' describes something already completed.",
+    "grammar_category": "verb tense"
+  },
+  {
+    "id": "toeic_part5_165",
+    "sentence": "By the end of this year, Solvane Energy _______ solar panels on the roofs of more than two hundred public schools.",
+    "options": [
+      "has installed",
+      "will have installed",
+      "installed",
+      "had installed"
+    ],
+    "answer": "will have installed",
+    "explanation": "'By the end of this year' sets a future deadline, so the future perfect 'will have installed' is correct. 'Had installed' refers to a past deadline, while 'has installed' and 'installed' do not look ahead to the end of the year.",
+    "grammar_category": "verb tense"
+  },
+  {
+    "id": "toeic_part5_166",
+    "sentence": "So far this year, Zephyrine Airlines _______ four new routes to cities in Southeast Asia.",
+    "options": [
+      "launches",
+      "will launch",
+      "has launched",
+      "had launched"
+    ],
+    "answer": "has launched",
+    "explanation": "'So far this year' covers a period that continues up to now, so the present perfect 'has launched' is correct. 'Launches' describes a habit and does not count results up to now, 'had launched' needs a past reference point, and 'will launch' is future.",
+    "grammar_category": "verb tense"
+  },
+  {
+    "id": "toeic_part5_167",
+    "sentence": "When the fire alarm sounded, the sales team _______ a video call with a client in Toronto.",
+    "options": [
+      "holds",
+      "has held",
+      "will hold",
+      "was holding"
+    ],
+    "answer": "was holding",
+    "explanation": "An action in progress at the moment a past event interrupted it takes the past progressive, so 'was holding' is correct. 'Holds' is present, 'has held' is present perfect, and 'will hold' is future, so none of them fit the past time of the alarm.",
+    "grammar_category": "verb tense"
+  },
+  {
+    "id": "toeic_part5_168",
+    "sentence": "The technician _______ the main printer right now, so please use the one on the second floor until noon.",
+    "options": [
+      "is repairing",
+      "repaired",
+      "has repaired",
+      "had repaired"
+    ],
+    "answer": "is repairing",
+    "explanation": "'Right now' signals an action in progress at the present moment, so 'is repairing' is correct. 'Repaired' and 'had repaired' are past forms, and 'has repaired' means the work is finished, which conflicts with 'until noon'.",
+    "grammar_category": "verb tense"
+  },
+  {
+    "id": "toeic_part5_169",
+    "sentence": "If the weather remains clear, the outdoor product demonstration _______ in the courtyard as planned on Saturday morning.",
+    "options": [
+      "took place",
+      "will take place",
+      "has taken place",
+      "had taken place"
+    ],
+    "answer": "will take place",
+    "explanation": "A real condition in the present tense ('remains') is followed by a future result, so 'will take place' is correct. 'Took place', 'has taken place', and 'had taken place' describe the past, which does not match 'Saturday morning' as a coming event.",
+    "grammar_category": "verb tense"
+  },
+  {
+    "id": "toeic_part5_170",
+    "sentence": "Ms. Banerjee _______ the client's office before the contracts arrived, so the courier had to deliver them the next day.",
+    "options": [
+      "leaves",
+      "will leave",
+      "had left",
+      "has left"
+    ],
+    "answer": "had left",
+    "explanation": "She left before another past event, the arrival of the contracts, so the past perfect 'had left' is correct. 'Has left' links to the present, and 'leaves' and 'will leave' do not fit the past story.",
+    "grammar_category": "verb tense"
+  },
+  {
+    "id": "toeic_part5_171",
+    "sentence": "This time tomorrow, Mr. Novak _______ to Singapore to meet the company's new distribution partners.",
+    "options": [
+      "flew",
+      "has flown",
+      "had flown",
+      "will be flying"
+    ],
+    "answer": "will be flying",
+    "explanation": "'This time tomorrow' refers to an action in progress at a specific future moment, so the future progressive 'will be flying' is correct. 'Flew', 'has flown', and 'had flown' all refer to the past.",
+    "grammar_category": "verb tense"
+  },
+  {
+    "id": "toeic_part5_172",
+    "sentence": "The design team _______ on the new website layout for three weeks now and hopes to finish it by the end of the month.",
+    "options": [
+      "has been working",
+      "worked",
+      "will work",
+      "had worked"
+    ],
+    "answer": "has been working",
+    "explanation": "'For three weeks now' and 'hopes to finish' show that the work started in the past and is still going on, so 'has been working' is correct. 'Worked' and 'had worked' suggest the work is over, and 'will work' does not fit a period that runs up to now.",
+    "grammar_category": "verb tense"
+  },
+  {
+    "id": "toeic_part5_173",
+    "sentence": "Hollisgarde Dental Supply _______ its first product catalog more than thirty years ago in a small rented office.",
+    "options": [
+      "has published",
+      "published",
+      "publishes",
+      "will have published"
+    ],
+    "answer": "published",
+    "explanation": "'Thirty years ago' marks a finished past time, so the simple past 'published' is correct. 'Has published' cannot be used with 'ago', 'publishes' is present, and 'will have published' is future.",
+    "grammar_category": "verb tense"
+  },
+  {
+    "id": "toeic_part5_174",
+    "sentence": "As soon as the delivery truck _______, the warehouse staff will begin unloading the pallets of office furniture.",
+    "options": [
+      "will arrive",
+      "arrived",
+      "arrives",
+      "had arrived"
+    ],
+    "answer": "arrives",
+    "explanation": "In a time clause that refers to the future, English uses the simple present, so 'arrives' is correct. 'Will arrive' is not used after 'as soon as' in this pattern, and 'arrived' and 'had arrived' are past forms that do not match 'will begin'.",
+    "grammar_category": "verb tense"
+  },
+  {
+    "id": "toeic_part5_175",
+    "sentence": "At a staff meeting last spring, the head chef announced that the new seasonal menu _______ available the following week.",
+    "options": [
+      "will be",
+      "is",
+      "has been",
+      "would be"
+    ],
+    "answer": "would be",
+    "explanation": "The announcement was made last spring, so 'the following week' is also in the past and 'would be' is correct. 'Will be' and 'is' would place the new menu after the present moment, and 'has been' describes a state continuing up to now.",
+    "grammar_category": "verb tense"
+  },
+  {
+    "id": "toeic_part5_176",
+    "sentence": "The contractors _______ the lobby renovation last month, and guests have since praised its brighter design.",
+    "options": [
+      "completed",
+      "complete",
+      "will complete",
+      "have completed"
+    ],
+    "answer": "completed",
+    "explanation": "'Last month' marks a finished past time, so the simple past 'completed' is correct. 'Have completed' cannot be used with 'last month', 'complete' is present, and 'will complete' is future.",
+    "grammar_category": "verb tense"
+  },
+  {
+    "id": "toeic_part5_177",
+    "sentence": "Please _______ the attached registration form and return it to the human resources office by Friday.",
+    "options": [
+      "perform",
+      "achieve",
+      "complete",
+      "succeed"
+    ],
+    "answer": "complete",
+    "explanation": "'Complete a form' is the standard way to say fill in a form, so 'complete' is correct. You 'perform' a task, 'achieve' a goal, and 'succeed' needs 'in' and does not take a form as its object.",
+    "grammar_category": "vocabulary"
+  },
+  {
+    "id": "toeic_part5_178",
+    "sentence": "The Ostrevan Grand Hotel provides free airport _______ to guests who stay three nights or longer.",
+    "options": [
+      "transitions",
+      "transactions",
+      "transmissions",
+      "transfers"
+    ],
+    "answer": "transfers",
+    "explanation": "An 'airport transfer' is a ride between the airport and the hotel, so 'transfers' is correct. 'Transitions' are changes from one state to another, 'transactions' are business deals or payments, and 'transmissions' are signals or broadcasts.",
+    "grammar_category": "vocabulary"
+  },
+  {
+    "id": "toeic_part5_179",
+    "sentence": "Ms. Takahashi was _______ to chief financial officer after the previous director retired in December.",
+    "options": [
+      "promoted",
+      "proposed",
+      "provided",
+      "produced"
+    ],
+    "answer": "promoted",
+    "explanation": "To be 'promoted to' a position means to be moved up to a higher job, so 'promoted' is correct. 'Proposed' means suggested, 'provided' means supplied, and 'produced' means made, and none of them take 'to' plus a job title in this way.",
+    "grammar_category": "vocabulary"
+  },
+  {
+    "id": "toeic_part5_180",
+    "sentence": "Due to _______ demand for its sourdough bread, the Tamsilo Bakery has opened a second shop downtown.",
+    "options": [
+      "tall",
+      "high",
+      "deep",
+      "wide"
+    ],
+    "answer": "high",
+    "explanation": "'High demand' is the standard collocation for a large number of customers wanting something, so 'high' is correct. 'Tall' describes height of people or buildings, while 'deep' and 'wide' do not collocate with 'demand'.",
+    "grammar_category": "vocabulary"
+  },
+  {
+    "id": "toeic_part5_181",
+    "sentence": "The accounting office will _______ all approved travel expenses within ten business days of receiving the original receipts.",
+    "options": [
+      "restore",
+      "retrieve",
+      "reimburse",
+      "resume"
+    ],
+    "answer": "reimburse",
+    "explanation": "To 'reimburse' expenses means to pay back money an employee has spent, so it is correct. 'Restore' means to return something to an earlier condition, 'retrieve' means to get something back, and 'resume' means to start again.",
+    "grammar_category": "vocabulary"
+  },
+  {
+    "id": "toeic_part5_182",
+    "sentence": "Mr. Ferreira has extensive _______ in managing large construction projects in several countries.",
+    "options": [
+      "expense",
+      "expansion",
+      "exception",
+      "experience"
+    ],
+    "answer": "experience",
+    "explanation": "'Experience in managing' describes knowledge gained from doing the work, so 'experience' is correct. 'Expense' is a cost, 'expansion' is growth, and 'exception' is a case outside a rule, and none of them fit 'in managing projects'.",
+    "grammar_category": "vocabulary"
+  },
+  {
+    "id": "toeic_part5_183",
+    "sentence": "Tickets for the annual industry awards dinner are _______ only through the event's official website.",
+    "options": [
+      "available",
+      "capable",
+      "eligible",
+      "suitable"
+    ],
+    "answer": "available",
+    "explanation": "'Available' means able to be obtained, which fits tickets that can be bought online. 'Capable' and 'eligible' describe people, and 'suitable' means appropriate, which does not fit 'only through the website'.",
+    "grammar_category": "vocabulary"
+  },
+  {
+    "id": "toeic_part5_184",
+    "sentence": "The printing company asked its staff to work overtime in order to _______ the deadline for the annual report.",
+    "options": [
+      "join",
+      "meet",
+      "gain",
+      "earn"
+    ],
+    "answer": "meet",
+    "explanation": "'Meet a deadline' is the standard collocation meaning to finish on time, so 'meet' is correct. You 'join' a group, 'gain' experience, and 'earn' money, and none of these combine with 'deadline'.",
+    "grammar_category": "vocabulary"
+  },
+  {
+    "id": "toeic_part5_185",
+    "sentence": "The new branch manager plans to _______ a short meeting with each team leader during her first week.",
+    "options": [
+      "keep",
+      "bear",
+      "hold",
+      "grip"
+    ],
+    "answer": "hold",
+    "explanation": "'Hold a meeting' is the standard collocation for organizing and running a meeting, so 'hold' is correct. 'Keep' is used with promises or records, 'bear' with costs or weight, and 'grip' means to hold something tightly with the hand.",
+    "grammar_category": "vocabulary"
+  },
+  {
+    "id": "toeic_part5_186",
+    "sentence": "Customers can check the _______ of their orders online by entering the tracking number in their confirmation email.",
+    "options": [
+      "stature",
+      "statue",
+      "statute",
+      "status"
+    ],
+    "answer": "status",
+    "explanation": "The 'status' of an order is its current situation, such as shipped or delayed, so it is correct. 'Stature' means height or reputation, a 'statue' is a sculpture, and a 'statute' is a written law.",
+    "grammar_category": "vocabulary"
+  },
+  {
+    "id": "toeic_part5_187",
+    "sentence": "At the start of the meeting, Mr. Kowalczyk was asked to _______ the client's concerns about the delayed shipment.",
+    "options": [
+      "address",
+      "adjust",
+      "adopt",
+      "admit"
+    ],
+    "answer": "address",
+    "explanation": "To 'address concerns' means to deal with them directly, so 'address' is correct. 'Adjust' means to change slightly, 'adopt' means to take up a plan or method, and 'admit' means to accept as true, which do not fit 'concerns' here.",
+    "grammar_category": "vocabulary"
+  },
+  {
+    "id": "toeic_part5_188",
+    "sentence": "All visitors must _______ in at the reception desk and wear a badge while they are inside the laboratory.",
+    "options": [
+      "write",
+      "sign",
+      "mark",
+      "note"
+    ],
+    "answer": "sign",
+    "explanation": "'Sign in' is the phrasal verb for recording your arrival, so 'sign' is correct. The verbs 'write', 'mark', and 'note' do not combine with 'in' to mean registering at a reception desk.",
+    "grammar_category": "vocabulary"
+  },
+  {
+    "id": "toeic_part5_189",
+    "sentence": "Since it opened in October, the museum's new maritime exhibit has _______ more than ten thousand visitors.",
+    "options": [
+      "attended",
+      "attached",
+      "attracted",
+      "attempted"
+    ],
+    "answer": "attracted",
+    "explanation": "An exhibit 'attracts' visitors by drawing them in, so 'attracted' is correct. Visitors attend an exhibit, so the exhibit cannot have 'attended' them, and 'attached' and 'attempted' do not take visitors as an object.",
+    "grammar_category": "vocabulary"
+  },
+  {
+    "id": "toeic_part5_190",
+    "sentence": "The equipment lease with Brennavik Office Supply will _______ at the end of June unless both parties agree to renew it.",
+    "options": [
+      "exceed",
+      "expand",
+      "exhaust",
+      "expire"
+    ],
+    "answer": "expire",
+    "explanation": "A lease or contract 'expires' when it reaches its end date, which matches 'unless both parties agree to renew it'. 'Exceed' means to go beyond, 'expand' means to grow, and 'exhaust' means to use up completely.",
+    "grammar_category": "vocabulary"
+  },
+  {
+    "id": "toeic_part5_191",
+    "sentence": "_______ refreshments will be served in the lobby during the afternoon break of the investor conference.",
+    "options": [
+      "Complimentary",
+      "Complementary",
+      "Competitive",
+      "Compulsory"
+    ],
+    "answer": "Complimentary",
+    "explanation": "'Complimentary' means free of charge, which fits refreshments offered to attendees. 'Complementary' means completing or matching something else, 'competitive' relates to competition, and 'compulsory' means required.",
+    "grammar_category": "vocabulary"
+  },
+  {
+    "id": "toeic_part5_192",
+    "sentence": "Audience members are kindly asked to _______ from using their mobile phones during the evening performance.",
+    "options": [
+      "avoid",
+      "refrain",
+      "prevent",
+      "prohibit"
+    ],
+    "answer": "refrain",
+    "explanation": "'Refrain from' means to stop yourself from doing something, so 'refrain' is correct. 'Avoid' takes a gerund directly without 'from', and 'prevent' and 'prohibit' need an object before 'from', as in 'prevent someone from'.",
+    "grammar_category": "vocabulary"
+  },
+  {
+    "id": "toeic_part5_193",
+    "sentence": "It is essential that every passenger _______ a valid photo ID at the boarding gate before the flight departs.",
+    "options": [
+      "presenting",
+      "presented",
+      "will present",
+      "present"
+    ],
+    "answer": "present",
+    "explanation": "After 'It is essential that', the clause takes the base form of the verb, so 'present' is correct. 'Presenting' is a participle and cannot be the main verb of the clause, 'presented' is past tense, and 'will present' adds a modal that this pattern does not use.",
+    "grammar_category": "subjunctive"
+  },
+  {
+    "id": "toeic_part5_194",
+    "sentence": "If Ms. Mokoena _______ in charge of the department budget, she would approve the request for new laboratory equipment.",
+    "options": [
+      "were",
+      "is",
+      "has been",
+      "will be"
+    ],
+    "answer": "were",
+    "explanation": "The result clause 'she would approve' shows an imaginary present situation, so 'were' is correct. 'Is', 'has been', and 'will be' describe real situations and do not match 'would' in the main clause.",
+    "grammar_category": "subjunctive"
+  },
+  {
+    "id": "toeic_part5_195",
+    "sentence": "_______ the replacement parts arrived on time, the factory would have met the client's original delivery date.",
+    "options": [
+      "Did",
+      "Had",
+      "Should",
+      "Were"
+    ],
+    "answer": "Had",
+    "explanation": "The result 'would have met' refers to an unreal past, so the inverted form 'Had the parts arrived' is correct. 'Did' is used to form questions and cannot open a conditional clause before 'arrived', and 'Should' and 'Were' cannot be followed by the past form 'arrived'.",
+    "grammar_category": "subjunctive"
+  },
+  {
+    "id": "toeic_part5_196",
+    "sentence": "The project manager wishes she _______ more time to review the floor plans before tomorrow's meeting with the architects.",
+    "options": [
+      "has",
+      "will have",
+      "had",
+      "having"
+    ],
+    "answer": "had",
+    "explanation": "After 'wishes', a past form is used to express a present situation that is not true, so 'had' is correct. 'Has' and 'will have' describe real situations, and 'having' cannot serve as the main verb of the clause.",
+    "grammar_category": "subjunctive"
+  },
+  {
+    "id": "toeic_part5_197",
+    "sentence": "Ms. Abernathy prefers to book her business flights _______ rather than rely on the company's travel agency.",
+    "options": [
+      "her",
+      "herself",
+      "hers",
+      "she"
+    ],
+    "answer": "herself",
+    "explanation": "The reflexive 'herself' emphasizes that she does the booking without help, so it is correct. 'Her' and 'she' cannot stand alone after the object 'flights' in this way, and 'hers' is a possessive pronoun meaning something that belongs to her.",
+    "grammar_category": "pronoun"
+  },
+  {
+    "id": "toeic_part5_198",
+    "sentence": "Because the two black umbrellas at the entrance looked identical, the receptionist asked Mr. Lindgren which one was _______.",
+    "options": [
+      "him",
+      "he",
+      "his",
+      "himself"
+    ],
+    "answer": "his",
+    "explanation": "The possessive pronoun 'his' means 'his umbrella', which answers 'which one', so it is correct. 'Him' and 'he' would identify the umbrella as the person, and 'himself' is a reflexive pronoun that has no matching action here.",
+    "grammar_category": "pronoun"
+  },
+  {
+    "id": "toeic_part5_199",
+    "sentence": "If you have questions about the new benefits plan, please contact _______ at the human resources office on the fifth floor.",
+    "options": [
+      "we",
+      "our",
+      "ourselves",
+      "us"
+    ],
+    "answer": "us",
+    "explanation": "An object pronoun is needed after the verb 'contact', so 'us' is correct. 'We' is a subject pronoun, 'our' must be followed by a noun, and 'ourselves' needs a subject that refers to the same people.",
+    "grammar_category": "pronoun"
+  },
+  {
+    "id": "toeic_part5_200",
+    "sentence": "After reviewing the applications, Mr. Adeyemi and Ms. Sorensen agreed that _______ would interview the top five candidates together.",
+    "options": [
+      "they",
+      "them",
+      "their",
+      "themselves"
+    ],
+    "answer": "they",
+    "explanation": "The clause after 'that' needs a subject, so the subject pronoun 'they' is correct. 'Them' is an object pronoun, 'their' must be followed by a noun, and 'themselves' cannot be the subject of a clause.",
+    "grammar_category": "pronoun"
   }
 ]

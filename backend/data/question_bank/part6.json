@@ -1739,5 +1739,821 @@
         "explanation": "Because recordings remain available, missing a session causes no difficulty, so 'not a problem' fits. 'Distance' refers to physical separation and cannot describe the effect of missing a class, and 'receipt' is proof of payment. 'Sculpture' is a work of art and is unrelated to an online course."
       }
     ]
+  },
+  {
+    "id": "toeic_part6_036",
+    "passage_type": "email",
+    "passage": "To: Bjorn Lindqvist\nFrom: Rafaela Duarte, Quillmoor Print Works\nSubject: Your brochure order\n\nDear Mr. Lindqvist,\n\nI am writing about the 2,000 product brochures your company ordered from us on 3 May. _(1)_ Our usual mill has run short of the coated paper you selected, and its next delivery is not expected until 20 May.\n\nWe can still meet your original deadline if you are willing to accept a similar paper from another supplier. I have attached a photo of a sample sheet so that you can compare the two. The alternative is slightly _(2)_ than the original, but most customers cannot see any difference in print quality.\n\n_(3)_, if you prefer to wait for your first choice, we will reduce the total price by ten percent to make up for the delay. Please let me know which option you prefer by Friday. Once I hear from you, I will schedule the job and send _(4)_ a final proof.\n\nKind regards,\nRafaela Duarte\nProduction Coordinator",
+    "questions": [
+      {
+        "blank_number": 1,
+        "options": [
+          "Unfortunately, we will not be able to print them on the paper you requested.",
+          "We are pleased to confirm that your brochures were delivered this morning.",
+          "Thank you for recommending our services to your colleagues last month.",
+          "As requested, we have changed the color of the cover to dark blue."
+        ],
+        "answer": "Unfortunately, we will not be able to print them on the paper you requested.",
+        "explanation": "The next sentence explains that the mill has run short of the chosen coated paper, so the missing sentence must introduce a problem with the requested paper. The sentence about brochures being delivered this morning contradicts the rest of the email, which says the job has not yet been scheduled, and the sentences about recommending services or changing the cover color do not lead into the paper shortage."
+      },
+      {
+        "blank_number": 2,
+        "options": [
+          "lighter",
+          "lightly",
+          "lightness",
+          "lighten"
+        ],
+        "answer": "lighter",
+        "explanation": "After 'slightly' and before 'than', a comparative adjective is needed to describe the paper, so 'slightly lighter than the original' is correct. 'Lightly' is an adverb and cannot follow the linking verb 'is' here, 'lightness' is a noun, and 'lighten' is a verb."
+      },
+      {
+        "blank_number": 3,
+        "options": [
+          "Alternatively",
+          "As a result",
+          "For example",
+          "Similarly"
+        ],
+        "answer": "Alternatively",
+        "explanation": "The writer has just offered one choice (a different paper) and now offers a second choice (waiting with a discount), so 'Alternatively' is correct. 'As a result' would make waiting a consequence of the first offer, and 'For example' would wrongly present the second choice as an illustration of the first. 'Similarly' suggests the two choices are alike, but they are opposite options."
+      },
+      {
+        "blank_number": 4,
+        "options": [
+          "yours",
+          "your",
+          "yourself",
+          "you"
+        ],
+        "answer": "you",
+        "explanation": "'Send' takes an indirect object here (send someone a proof), so the object pronoun 'you' is correct. 'Yours' is a possessive pronoun that would mean 'your thing', 'your' must be followed by a noun, and 'yourself' is reflexive and is only used when the subject and object are the same person."
+      }
+    ]
+  },
+  {
+    "id": "toeic_part6_037",
+    "passage_type": "letter",
+    "passage": "Dear Ms. Gallagher,\n\nThank you for renewing your Family Membership with the Halvorsen Maritime Museum for another year. Your continued support _(1)_ us to keep our galleries open seven days a week.\n\nThis year, members will enjoy several new benefits. _(2)_ In addition, you will receive a fifteen percent discount on all purchases in the museum shop and cafe.\n\nYour new membership card is enclosed with this letter. Please _(3)_ your old card, as it will stop working at the entrance gates on 1 July. If you misplace the new one, simply bring photo identification to the front desk, and our staff will print a replacement at no additional _(4)_.\n\nWe look forward to welcoming you and your family back soon.\n\nSincerely,\n\nIngrid Solberg\nMembership Manager",
+    "questions": [
+      {
+        "blank_number": 1,
+        "options": [
+          "allow",
+          "allowing",
+          "allows",
+          "to allow"
+        ],
+        "answer": "allows",
+        "explanation": "The subject 'Your continued support' is singular and the clause needs a main verb, so 'allows' is correct. 'Allow' does not agree with a singular subject, and 'allowing' and 'to allow' are not finite verbs, so the sentence would have no main verb."
+      },
+      {
+        "blank_number": 2,
+        "options": [
+          "For the first time, members may attend our evening lectures without buying a ticket.",
+          "Unfortunately, the museum will be closed to visitors for the entire summer.",
+          "Our gift shop is located next to the main entrance on the ground floor.",
+          "Membership fees have increased this year because of rising energy costs."
+        ],
+        "answer": "For the first time, members may attend our evening lectures without buying a ticket.",
+        "explanation": "The paragraph lists new member benefits, and 'In addition' introduces a second one, so the blank must describe a first benefit such as free entry to evening lectures. The sentence saying the museum will be closed all summer contradicts the galleries being open seven days a week, and the location of the gift shop or the increase in membership fees is not a benefit."
+      },
+      {
+        "blank_number": 3,
+        "options": [
+          "renew",
+          "discard",
+          "display",
+          "activate"
+        ],
+        "answer": "discard",
+        "explanation": "The old card 'will stop working', so the reader is asked to throw it away; 'discard' is correct. 'Renew' and 'activate' would make the old card usable again, which contradicts the reason given, and 'display' would mean showing a card that no longer opens the gates."
+      },
+      {
+        "blank_number": 4,
+        "options": [
+          "value",
+          "credit",
+          "charge",
+          "balance"
+        ],
+        "answer": "charge",
+        "explanation": "'At no additional charge' is the fixed expression meaning free of cost, which fits a replacement card printed for a member. 'Value' and 'credit' do not form this expression, and 'balance' refers to money remaining in an account rather than a fee."
+      }
+    ]
+  },
+  {
+    "id": "toeic_part6_038",
+    "passage_type": "memo",
+    "passage": "MEMO\nTo: All Staff\nFrom: Mehmet Arslan, Facilities Manager\nSubject: New visitor registration system\nDate: 4 March\n\nStarting Monday, 11 March, all visitors to the Velbrook Engineering offices must register at the tablet kiosk in the main lobby. The kiosk will print a badge showing the visitor's name, a photo, and the name of the employee _(1)_ they are meeting.\n\nTo save time, please register your guests in advance through the staff portal. Visitors who have been registered beforehand _(2)_ only to scan the code in their invitation email. _(3)_\n\nBadges must be worn at all times and returned to reception at the end of each visit. The kiosk records every arrival and departure automatically. _(4)_, the security desk will no longer keep a paper visitor log after 11 March.\n\nPlease direct any questions about the new system to me at extension 214.",
+    "questions": [
+      {
+        "blank_number": 1,
+        "options": [
+          "whom",
+          "whose",
+          "which",
+          "what"
+        ],
+        "answer": "whom",
+        "explanation": "The relative pronoun refers to 'the employee', a person, and acts as the object of 'are meeting', so 'whom' is correct. 'Whose' must be followed by a noun, 'which' is used for things rather than people, and 'what' cannot follow a noun as a relative pronoun."
+      },
+      {
+        "blank_number": 2,
+        "options": [
+          "needing",
+          "has needed",
+          "to need",
+          "will need"
+        ],
+        "answer": "will need",
+        "explanation": "The subject 'Visitors' needs a main verb, and the system starts in the future, so 'will need' is correct. 'Needing' and 'to need' are not finite verbs, and 'has needed' does not agree with the plural subject and refers to the past."
+      },
+      {
+        "blank_number": 3,
+        "options": [
+          "The new tablets were donated to the company by a local charity last year.",
+          "Please remember that the lobby will be repainted next weekend.",
+          "Unregistered guests will have to type in their details by hand, which takes longer.",
+          "Registered visitors must still complete a paper form at the security desk."
+        ],
+        "answer": "Unregistered guests will have to type in their details by hand, which takes longer.",
+        "explanation": "The paragraph explains that registering in advance saves time, so the missing sentence should describe what happens to guests who are not registered. The sentence saying registered visitors must still complete a paper form contradicts 'only to scan the code' and the end of the paper log, while the sentences about donated tablets and the lobby being repainted are unrelated to saving time."
+      },
+      {
+        "blank_number": 4,
+        "options": [
+          "Nevertheless",
+          "Otherwise",
+          "Therefore",
+          "Meanwhile"
+        ],
+        "answer": "Therefore",
+        "explanation": "Because the kiosk now records arrivals automatically, the paper log is no longer needed; 'Therefore' expresses this cause and result. 'Nevertheless' would signal a contrast that is not there, 'Otherwise' would mean 'if not', and 'Meanwhile' only shows that two things happen at the same time."
+      }
+    ]
+  },
+  {
+    "id": "toeic_part6_039",
+    "passage_type": "notice",
+    "passage": "NOTICE TO ALL TENANTS OF PELLHAM INDUSTRIAL PARK\n\nThe city water authority will replace a section of the main supply pipe along Quarry Lane on Wednesday, 16 April. Water service to Units 1 through 24 will be _(1)_ from 8:00 A.M. until approximately 4:00 P.M. on that day.\n\nDuring this period, toilets and sinks in the affected units cannot be used. Portable restrooms _(2)_ in the visitor parking area the evening before the work begins. Tenants whose production lines depend on water for cooling should plan _(3)_ and reduce output or shut down equipment in advance.\n\nWhen service returns, the water may look slightly cloudy for a short time. _(4)_\n\nWe apologize for the inconvenience and thank you for your cooperation.\n\nPellham Industrial Park Management Office",
+    "questions": [
+      {
+        "blank_number": 1,
+        "options": [
+          "extended",
+          "suspended",
+          "delivered",
+          "inspected"
+        ],
+        "answer": "suspended",
+        "explanation": "The next paragraph says toilets and sinks cannot be used during the work, so water service will be stopped for the day; 'suspended' is correct. 'Extended' and 'delivered' suggest more or normal service, and 'inspected' would not explain why the water cannot be used."
+      },
+      {
+        "blank_number": 2,
+        "options": [
+          "have placed",
+          "placing",
+          "will be placed",
+          "were placed"
+        ],
+        "answer": "will be placed",
+        "explanation": "The restrooms will be set up 'the evening before the work begins', which is in the future, and they receive the action, so the future passive 'will be placed' is correct. 'Were placed' puts the action in the past, 'have placed' is active and makes the restrooms do the placing, and 'placing' is not a finite verb."
+      },
+      {
+        "blank_number": 3,
+        "options": [
+          "according",
+          "accord",
+          "accordingly",
+          "accordance"
+        ],
+        "answer": "accordingly",
+        "explanation": "An adverb is needed to modify the verb 'plan', so 'plan accordingly' is correct. 'According' must be followed by 'to', 'accord' is a noun or verb, and 'accordance' is a noun used in the phrase 'in accordance with'."
+      },
+      {
+        "blank_number": 4,
+        "options": [
+          "Units 25 through 40 are also expected to lose electricity that afternoon.",
+          "The pipe replacement has therefore been postponed until next spring.",
+          "Tenants should continue to use the restrooms inside their units as usual.",
+          "Running the tap for a few minutes should clear it completely."
+        ],
+        "answer": "Running the tap for a few minutes should clear it completely.",
+        "explanation": "The previous sentence warns that the water may look cloudy, and the missing sentence tells tenants how to deal with that, with 'it' referring to the cloudy water. The sentence about the pipe replacement being postponed contradicts the notice, the sentence about restrooms inside their units contradicts the portable restrooms, and losing electricity is a separate topic."
+      }
+    ]
+  },
+  {
+    "id": "toeic_part6_040",
+    "passage_type": "advertisement",
+    "passage": "NEED IT THERE TODAY? CALL BRISKWHEEL COURIERS\n\nBriskwheel Couriers has been delivering documents and small parcels across the city center for more than eleven years. Our riders use cargo bicycles and electric scooters, so _(1)_ can move through heavy traffic far faster than delivery vans.\n\nEvery package is tracked from pickup to drop-off. _(2)_ You will also receive a text message with the recipient's signature the moment your item is delivered.\n\nBusiness customers who send more than twenty packages a month qualify for our corporate rate, which is _(3)_ cheaper than our standard price. New corporate clients also receive their first five deliveries free.\n\nTo open an account, visit any of our three branch offices or call 555-0148. Same-day delivery is guaranteed for all orders received _(4)_ 2:00 P.M.",
+    "questions": [
+      {
+        "blank_number": 1,
+        "options": [
+          "it",
+          "they",
+          "them",
+          "their"
+        ],
+        "answer": "they",
+        "explanation": "The pronoun refers back to 'Our riders' and is the subject of 'can move', so the plural subject pronoun 'they' is correct. 'It' is singular and does not match 'riders', 'them' is an object pronoun, and 'their' must be followed by a noun."
+      },
+      {
+        "blank_number": 2,
+        "options": [
+          "Our online map shows exactly where your rider is at any moment.",
+          "Tracking is available only to customers who pay an extra monthly fee.",
+          "Our riders are not currently able to carry parcels of any kind.",
+          "Our vans are parked overnight in a secure garage near the station."
+        ],
+        "answer": "Our online map shows exactly where your rider is at any moment.",
+        "explanation": "The paragraph is about tracking, and the next sentence adds another way of following a delivery with 'also', so a sentence about the online map fits. The sentence saying tracking costs an extra fee contradicts 'Every package is tracked', the sentence saying riders cannot carry parcels contradicts the whole service, and the company uses bicycles and scooters, not vans."
+      },
+      {
+        "blank_number": 3,
+        "options": [
+          "considerable",
+          "considerably",
+          "consider",
+          "consideration"
+        ],
+        "answer": "considerably",
+        "explanation": "An adverb is needed to modify the comparative adjective 'cheaper', so 'considerably cheaper' is correct. 'Considerable' is an adjective and cannot modify another adjective, 'consider' is a verb, and 'consideration' is a noun."
+      },
+      {
+        "blank_number": 4,
+        "options": [
+          "since",
+          "during",
+          "among",
+          "before"
+        ],
+        "answer": "before",
+        "explanation": "Same-day delivery depends on the order arriving early enough in the day, so 'received before 2:00 P.M.' is correct. 'Since' would need a perfect tense and a starting point, 'during' is used with a period of time rather than a clock time, and 'among' is used with groups of people or things."
+      }
+    ]
+  },
+  {
+    "id": "toeic_part6_041",
+    "passage_type": "article",
+    "passage": "LOCAL POTTERY STUDIO TO SUPPLY HOTEL GROUP\n\nBluefen Ceramics, a small studio on Mill Street, has signed a two-year agreement to supply handmade tableware to the Solvane Rest hotel group. The deal, _(1)_ was announced on Tuesday, covers plates, bowls, and cups for the group's fourteen hotels.\n\nFounder Nalani Kahale started the studio in her garage nine years ago. Since then, she _(2)_ her work mainly through weekend craft markets and a small online shop. _(3)_ To meet the demand, Ms. Kahale plans to hire six more potters and move into a larger workshop by the end of the year.\n\n\"Every piece will still be shaped by hand,\" she said. \"We are growing, but we are not changing the way we work.\"\n\nSolvane Rest's purchasing director, Tobias Wendt, said the group chose Bluefen after testing sample pieces at two of its hotels last spring. Guests at those hotels often asked where they could buy the cups _(4)_ at breakfast.",
+    "questions": [
+      {
+        "blank_number": 1,
+        "options": [
+          "who",
+          "which",
+          "what",
+          "where"
+        ],
+        "answer": "which",
+        "explanation": "A non-defining relative pronoun is needed to refer to 'The deal', a thing, and to act as the subject of 'was announced', so 'which' is correct. 'Who' refers to people, 'what' cannot follow a noun as a relative pronoun, and 'where' refers to places."
+      },
+      {
+        "blank_number": 2,
+        "options": [
+          "will sell",
+          "is selling",
+          "sells",
+          "has sold"
+        ],
+        "answer": "has sold",
+        "explanation": "'Since then' describes a period that began nine years ago and continues to now, which requires the present perfect 'has sold'. 'Will sell' refers to the future, and 'is selling' and 'sells' do not combine with 'Since then'."
+      },
+      {
+        "blank_number": 3,
+        "options": [
+          "The studio has decided to close its online shop at the end of the month.",
+          "Ms. Kahale will now focus on teaching pottery classes for beginners.",
+          "The hotel order is larger than everything the studio produced last year combined.",
+          "Most of the studio's customers have complained about long waiting times."
+        ],
+        "answer": "The hotel order is larger than everything the studio produced last year combined.",
+        "explanation": "The next sentence begins 'To meet the demand', so the missing sentence must show that the new order creates much more work than before. The sentence about Ms. Kahale focusing on teaching pottery classes contradicts her plan to grow, closing the online shop does not create demand, and complaints about waiting times are not mentioned anywhere else in the article."
+      },
+      {
+        "blank_number": 4,
+        "options": [
+          "serving",
+          "serves",
+          "to serve",
+          "served"
+        ],
+        "answer": "served",
+        "explanation": "The cups are the things being served, so the past participle 'served' forms a reduced passive clause: 'the cups (that were) served at breakfast'. 'Serving' would mean the cups serve something, 'serves' is a finite verb that would leave two verbs without a connector, and 'to serve' would describe a purpose rather than what guests saw."
+      }
+    ]
+  },
+  {
+    "id": "toeic_part6_042",
+    "passage_type": "announcement",
+    "passage": "ANNOUNCEMENT: RIVERBANK CLEAN-UP DAY\n\nOn Saturday, 14 June, Ranstell Software will hold its third annual volunteer day along the Sallow River. Employees and their families are all welcome to join. Last year, more than ninety volunteers _(1)_ over two tons of litter from the riverbank in a single morning.\n\nThis year we will also plant two hundred young trees together with the city parks department. Gloves, tools, and drinking water will be provided, but participants should wear sturdy shoes and clothing that they do not mind getting _(2)_.\n\nLunch will be served at noon in the picnic area near Gate 3. _(3)_, a shuttle bus will run between our office and the river every thirty minutes from 7:30 A.M.\n\nTo sign up, add your name to the list on the intranet by 6 June. _(4)_",
+    "questions": [
+      {
+        "blank_number": 1,
+        "options": [
+          "collect",
+          "have collected",
+          "collected",
+          "will collect"
+        ],
+        "answer": "collected",
+        "explanation": "'Last year' places the action at a finished time in the past, so the simple past 'collected' is correct. 'Have collected' cannot be used with a finished past time expression, 'will collect' refers to the future, and 'collect' is present tense."
+      },
+      {
+        "blank_number": 2,
+        "options": [
+          "dirt",
+          "dirtily",
+          "dirty",
+          "dirtiness"
+        ],
+        "answer": "dirty",
+        "explanation": "After 'getting' in the sense of 'becoming', an adjective is needed, so 'getting dirty' is correct. 'Dirt' and 'dirtiness' are nouns, and 'dirtily' is an adverb that cannot describe the clothing."
+      },
+      {
+        "blank_number": 3,
+        "options": [
+          "Instead",
+          "In addition",
+          "Otherwise",
+          "Even so"
+        ],
+        "answer": "In addition",
+        "explanation": "The shuttle bus is another arrangement offered to volunteers, so 'In addition' correctly adds it to the lunch. 'Instead' would mean the bus replaces lunch, 'Otherwise' would mean 'if not', and 'Even so' signals a contrast that is not present."
+      },
+      {
+        "blank_number": 4,
+        "options": [
+          "Volunteers from last year's event each received a certificate of thanks.",
+          "This will help us order enough lunches and tools for everyone.",
+          "Unfortunately, family members are not permitted to take part this year.",
+          "The tree planting has been canceled because of the dry weather."
+        ],
+        "answer": "This will help us order enough lunches and tools for everyone.",
+        "explanation": "The sentence before asks people to sign up by 6 June, and 'This' in the correct sentence refers back to signing up and explains why it is needed. The sentence saying family members are not permitted contradicts the invitation to families, the tree planting being canceled contradicts the second paragraph, and the certificate from last year does not follow from the sign-up request."
+      }
+    ]
+  },
+  {
+    "id": "toeic_part6_043",
+    "passage_type": "web_page",
+    "passage": "SALTMARSH HARBOR INN: MEETING AND EVENT ROOMS\n\n_(1)_ Our four rooms on the second floor can be arranged for anything from a small board meeting to a training session for sixty people.\n\nEach room comes with a projector, a sound system, and high-speed wireless internet at no extra cost. Our event coordinator will meet you before your booking to discuss seating and catering, and she will remain on site throughout the day in case you need _(2)_.\n\nGroups that book a room for a full day receive a buffet lunch and two coffee breaks _(3)_ in the price. Half-day bookings include one coffee break only.\n\nTo check availability, complete the request form below, and a member of our team will reply within one business day. Please note that bookings for December fill up quickly, so we _(4)_ reserving at least two months ahead.",
+    "questions": [
+      {
+        "blank_number": 1,
+        "options": [
+          "Our restaurant is closed on Mondays so that staff can attend training.",
+          "Thank you for staying with us, and we hope you enjoyed your visit.",
+          "Guests may check out of their bedrooms until noon at no charge.",
+          "Looking for a quiet place by the sea to hold your next business event?"
+        ],
+        "answer": "Looking for a quiet place by the sea to hold your next business event?",
+        "explanation": "The page advertises meeting rooms, and the following sentence describes 'Our four rooms' for business events, so an opening question about finding a place for a business event fits. The sentence about the restaurant being closed on Mondays and the one about checking out of bedrooms are about other hotel services, and thanking guests for staying belongs at the end of a stay rather than on a booking page."
+      },
+      {
+        "blank_number": 2,
+        "options": [
+          "assist",
+          "assistant",
+          "assistance",
+          "assisted"
+        ],
+        "answer": "assistance",
+        "explanation": "The verb 'need' takes a noun object here, and an uncountable noun can stand without an article, so 'in case you need assistance' is correct. 'Assistant' is a countable noun and would need 'an', 'assist' is a base verb, and 'assisted' is a past form."
+      },
+      {
+        "blank_number": 3,
+        "options": [
+          "included",
+          "including",
+          "inclusion",
+          "includes"
+        ],
+        "answer": "included",
+        "explanation": "The lunch and coffee breaks are included by the inn, so the past participle 'included' correctly describes them: 'two coffee breaks included in the price'. 'Including' would need an object after it, 'inclusion' is a noun, and 'includes' is a finite verb that cannot follow 'receive ... breaks' directly."
+      },
+      {
+        "blank_number": 4,
+        "options": [
+          "recommend",
+          "deny",
+          "prevent",
+          "postpone"
+        ],
+        "answer": "recommend",
+        "explanation": "Because December fills up quickly, the inn advises guests to book early, so 'we recommend reserving' is correct. 'Deny' and 'prevent' would mean the inn stops guests from booking early, and 'postpone' would mean delaying the booking, the opposite of the advice given."
+      }
+    ]
+  },
+  {
+    "id": "toeic_part6_044",
+    "passage_type": "email",
+    "passage": "To: Kwame Asante\nFrom: Service Desk, Fernhill Computer Repair\nSubject: Repair update for ticket 30872\n\nDear Mr. Asante,\n\nOur technician has finished examining the laptop you dropped off on Monday. The screen problem is caused by a loose cable rather than a faulty display, so the repair will be much _(1)_ than our first estimate.\n\nReplacing the cable normally costs $45, including labor. _(2)_, because your laptop is still under the manufacturer's warranty, this charge will be covered in full. _(3)_ We will simply ask you to sign the warranty claim form when you collect the computer.\n\nThe repair should be completed by Thursday afternoon, and we will call you as soon as it is ready. Please bring your original receipt with you, as _(4)_ need it to process the claim.\n\nBest regards,\nFernhill Computer Repair",
+    "questions": [
+      {
+        "blank_number": 1,
+        "options": [
+          "cheaply",
+          "cheapen",
+          "cheapness",
+          "cheaper"
+        ],
+        "answer": "cheaper",
+        "explanation": "After 'much' and before 'than', a comparative adjective is needed to describe 'the repair', so 'much cheaper' is correct. 'Cheaply' is an adverb, 'cheapen' is a verb, and 'cheapness' is a noun, and none of them can follow the linking verb 'will be' in a comparison."
+      },
+      {
+        "blank_number": 2,
+        "options": [
+          "However",
+          "Moreover",
+          "For instance",
+          "Likewise"
+        ],
+        "answer": "However",
+        "explanation": "The email first states that the repair costs $45 and then says the customer will not pay it, so a contrast word is needed; 'However' is correct. 'Moreover' and 'Likewise' add similar information, and 'For instance' introduces an example, so none of them show the contrast."
+      },
+      {
+        "blank_number": 3,
+        "options": [
+          "Please pay the full amount at the front counter before Thursday.",
+          "This means you will not need to pay anything for the repair.",
+          "Unfortunately, the display itself will have to be replaced as well.",
+          "We have ordered a new screen, which should arrive next month."
+        ],
+        "answer": "This means you will not need to pay anything for the repair.",
+        "explanation": "The sentence before says the warranty covers the full charge, and the sentence after says the customer will only sign a form, so the missing sentence should state that nothing is owed. The request to pay the full amount at the front counter contradicts the warranty coverage, and the sentences about the display being replaced or a new screen being ordered contradict the finding that only a loose cable was at fault."
+      },
+      {
+        "blank_number": 4,
+        "options": [
+          "it",
+          "its",
+          "ours",
+          "we"
+        ],
+        "answer": "we",
+        "explanation": "The repair shop is writing and needs the receipt to process the claim, so the subject pronoun 'we' is correct. 'It' has no clear antecedent and would not match 'need', 'its' must be followed by a noun, and 'ours' is a possessive pronoun that cannot be the subject here."
+      }
+    ]
+  },
+  {
+    "id": "toeic_part6_045",
+    "passage_type": "letter",
+    "passage": "Dear Dr. Mehta,\n\nOn behalf of the program committee, I am delighted to inform you that your proposal for the Coastal Logistics Forum has been _(1)_. Your talk, \"Reducing Empty Truck Miles with Shared Routing,\" will be part of the session on transport planning on the morning of 9 October.\n\nEach speaker is given twenty-five minutes, followed by ten minutes for questions. Please send your slides to us no later than 25 September so that our technical team can test _(2)_ on the venue's equipment.\n\nAs a speaker, you will receive free registration for both days of the forum. _(3)_, we will pay for two nights at the Harborline Hotel, which is a short walk from the venue.\n\n_(4)_ If you have any special requirements, please let us know when you reply.\n\nSincerely,\n\nElena Petrescu\nProgram Chair, Coastal Logistics Forum",
+    "questions": [
+      {
+        "blank_number": 1,
+        "options": [
+          "accepted",
+          "rejected",
+          "withdrawn",
+          "delayed"
+        ],
+        "answer": "accepted",
+        "explanation": "The writer is 'delighted' and the next sentence gives the time of Dr. Mehta's talk, so the proposal has been approved; 'accepted' is correct. 'Rejected' and 'withdrawn' would mean the talk is not taking place, and 'delayed' does not fit a talk that already has a fixed session."
+      },
+      {
+        "blank_number": 2,
+        "options": [
+          "it",
+          "they",
+          "theirs",
+          "them"
+        ],
+        "answer": "them",
+        "explanation": "The pronoun refers back to 'your slides', which is plural, and it is the object of 'test', so 'them' is correct. 'It' is singular, 'they' is a subject pronoun and cannot be the object of 'test', and 'theirs' is a possessive pronoun."
+      },
+      {
+        "blank_number": 3,
+        "options": [
+          "Nonetheless",
+          "In contrast",
+          "Furthermore",
+          "Otherwise"
+        ],
+        "answer": "Furthermore",
+        "explanation": "The hotel stay is a second benefit added to free registration, so 'Furthermore' is correct. 'Nonetheless' and 'In contrast' signal a contrast between the two benefits, which does not exist, and 'Otherwise' would mean 'if not'."
+      },
+      {
+        "blank_number": 4,
+        "options": [
+          "Unfortunately, we cannot provide accommodation for any of our speakers.",
+          "Kindly confirm by 15 August that you are still able to attend.",
+          "We were sorry to hear that you will not be able to join us.",
+          "Your talk has now been moved to the afternoon of 10 October."
+        ],
+        "answer": "Kindly confirm by 15 August that you are still able to attend.",
+        "explanation": "The following sentence says 'when you reply', so the missing sentence must ask Dr. Mehta for a reply; asking the speaker to confirm attendance does this. The sentence saying the forum cannot provide accommodation contradicts the paid hotel nights, the sentence about the speaker not being able to join contradicts the acceptance, and the talk being moved to 10 October contradicts the date given in the first paragraph."
+      }
+    ]
+  },
+  {
+    "id": "toeic_part6_046",
+    "passage_type": "memo",
+    "passage": "MEMO\nTo: All Third-Floor Staff\nFrom: Yusuf Demir, Office Manager\nSubject: Kitchen refrigerator\nDate: Monday, 2 September\n\n_(1)_ Over the past few weeks, several of you have told me that the shelves are full of old containers and that there is often no room for fresh lunches.\n\nStarting this week, the refrigerator will be emptied every Friday at 4:00 P.M. Any food that is not clearly labeled with the owner's name and the date will be thrown away. Labeled items will be left in place _(2)_ they have passed their expiry date.\n\nLabels and markers _(3)_ in the top drawer next to the coffee machine. Please also wipe up any spills right away so that the shelves stay clean for _(4)_.\n\nThank you for helping to keep our shared kitchen pleasant.",
+    "questions": [
+      {
+        "blank_number": 1,
+        "options": [
+          "I am writing about the refrigerator in our third-floor kitchen.",
+          "Thank you all for keeping the kitchen so tidy this month.",
+          "The new coffee machine will be installed on Friday afternoon.",
+          "Please note that the kitchen will be closed until further notice."
+        ],
+        "answer": "I am writing about the refrigerator in our third-floor kitchen.",
+        "explanation": "The memo's subject is the kitchen refrigerator and the next sentence refers to 'the shelves', so the opening must introduce the refrigerator. Thanking staff for keeping the kitchen tidy contradicts the complaints about old containers, the coffee machine is a different topic, and closing the kitchen contradicts the new weekly cleaning plan."
+      },
+      {
+        "blank_number": 2,
+        "options": [
+          "unless",
+          "because",
+          "so that",
+          "whereas"
+        ],
+        "answer": "unless",
+        "explanation": "Labeled food stays in the refrigerator except when it is past its expiry date, so 'unless' is correct. 'Because' would mean food is kept since it has expired, which makes no sense, 'so that' expresses purpose, and 'whereas' compares two facts rather than stating a condition."
+      },
+      {
+        "blank_number": 3,
+        "options": [
+          "can be found",
+          "have found",
+          "are finding",
+          "to find"
+        ],
+        "answer": "can be found",
+        "explanation": "The labels and markers are the things located by staff, so the passive 'can be found' is correct. 'Have found' and 'are finding' are active and would mean the labels found something, and 'to find' is not a finite verb, leaving the sentence without a main verb."
+      },
+      {
+        "blank_number": 4,
+        "options": [
+          "itself",
+          "everyone",
+          "each other",
+          "themselves"
+        ],
+        "answer": "everyone",
+        "explanation": "The shelves are shared by all staff, so 'stay clean for everyone' is correct. 'Itself' does not match the plural 'shelves', and 'each other' and 'themselves' would refer back to the shelves, which cannot benefit from being clean."
+      }
+    ]
+  },
+  {
+    "id": "toeic_part6_047",
+    "passage_type": "notice",
+    "passage": "NOTICE: SPORTS HALL CLOSURE\n\nThe sports hall at the Brackenmoor Community Center will be closed from 3 to 21 November while the wooden floor is _(1)_ and resealed. The work is part of a planned upgrade funded by the city council.\n\n_(2)_ The yoga and pilates classes normally held in the hall will move to Studio B on the first floor. Basketball and badminton sessions, however, cannot take place in the smaller rooms and will be canceled for the three weeks.\n\nMembers who have paid for a block of badminton sessions will have their passes _(3)_ by three weeks at no cost. Those who would prefer a refund can request one at the front desk.\n\nWe expect the hall to reopen on 22 November. The new surface will be safer and far more _(4)_ than the old one, which had become slippery and worn in several places.\n\nBrackenmoor Community Center Management",
+    "questions": [
+      {
+        "blank_number": 1,
+        "options": [
+          "rented",
+          "purchased",
+          "sanded",
+          "demolished"
+        ],
+        "answer": "sanded",
+        "explanation": "The floor will be 'resealed' afterward and the hall will reopen with a new surface, so the floor is being smoothed and refinished; 'sanded' is correct. 'Rented' and 'purchased' do not describe work done on an existing floor, and 'demolished' would mean the floor is destroyed, which does not match resealing it."
+      },
+      {
+        "blank_number": 2,
+        "options": [
+          "All classes at the center will be canceled until the end of the year.",
+          "Some regular activities will continue during this period in other rooms.",
+          "The hall will remain open in the evenings for basketball practice.",
+          "Members are asked to bring their own badminton rackets to each session."
+        ],
+        "answer": "Some regular activities will continue during this period in other rooms.",
+        "explanation": "The sentences that follow describe yoga and pilates moving to Studio B, so the missing sentence should say that some activities continue elsewhere. The sentence saying all classes will be canceled contradicts the move to Studio B, keeping the hall open for basketball contradicts the closure, and bringing rackets to each session does not fit when badminton is canceled."
+      },
+      {
+        "blank_number": 3,
+        "options": [
+          "extensive",
+          "extended",
+          "extension",
+          "extending"
+        ],
+        "answer": "extended",
+        "explanation": "In the pattern 'have something done', a past participle is needed, so 'have their passes extended' is correct. 'Extensive' is an adjective meaning large in amount, 'extension' is a noun, and 'extending' would wrongly mean the passes are extending something themselves."
+      },
+      {
+        "blank_number": 4,
+        "options": [
+          "durability",
+          "durable",
+          "durably",
+          "endure"
+        ],
+        "answer": "durable",
+        "explanation": "After 'far more' and the linking verb 'will be', a comparative adjective is needed to describe the surface, so 'far more durable' is correct. 'Durability' is a noun, 'durably' is an adverb, and 'endure' is a verb."
+      }
+    ]
+  },
+  {
+    "id": "toeic_part6_048",
+    "passage_type": "advertisement",
+    "passage": "PROFESSIONAL PORTRAITS FOR BUSY TEAMS\n\nFirst impressions often happen online. A clear, friendly photo on your company website or networking profile tells clients that you take your work _(1)_.\n\nAt Marrowby Portrait Studio, we come to you. Our photographers set up lights and a backdrop in any meeting room, and each employee needs only ten minutes in front of the camera. A team of twenty can usually be photographed in a single morning, so your staff _(2)_ hardly any time away from their desks.\n\nEvery person chooses a favorite image from a private online gallery, and we deliver the edited files within five working days. _(3)_ the edited photos are delivered, you are free to use them on any website, brochure, or name badge.\n\n_(4)_ Book a session before the end of March and receive a second session later in the year at half price.",
+    "questions": [
+      {
+        "blank_number": 1,
+        "options": [
+          "seriously",
+          "serious",
+          "seriousness",
+          "series"
+        ],
+        "answer": "seriously",
+        "explanation": "In the expression 'take something seriously', an adverb is needed to describe how the work is taken, so 'seriously' is correct. 'Serious' is an adjective, 'seriousness' is a noun, and 'series' is an unrelated noun meaning a set of things."
+      },
+      {
+        "blank_number": 2,
+        "options": [
+          "spent",
+          "has spent",
+          "will spend",
+          "spending"
+        ],
+        "answer": "will spend",
+        "explanation": "The advertisement describes what will happen when a team books a session, so the future 'will spend' is correct. 'Spent' and 'has spent' describe past time, which does not suit a future booking, and 'spending' is not a finite verb."
+      },
+      {
+        "blank_number": 3,
+        "options": [
+          "Unless",
+          "Although",
+          "Once",
+          "Until"
+        ],
+        "answer": "Once",
+        "explanation": "Customers may use the photos after they receive them, so 'Once' (meaning 'as soon as') is correct. 'Until' would mean the right to use the photos ends at delivery, 'Unless' would make use depend on the photos not being delivered, and 'Although' signals a contrast that does not exist."
+      },
+      {
+        "blank_number": 4,
+        "options": [
+          "Unfortunately, we no longer travel to our clients' offices.",
+          "Individual portraits are taken only on weekends at our studio.",
+          "Our photographers will be on holiday for the whole of March.",
+          "Our spring offer is now open to companies of any size."
+        ],
+        "answer": "Our spring offer is now open to companies of any size.",
+        "explanation": "The next sentence gives the terms of a special deal that ends in March, so a sentence introducing the offer fits. The sentence saying the studio no longer travels to clients' offices contradicts 'we come to you', portraits taken only on weekends at the studio contradicts the same point, and photographers on holiday for all of March would make booking before the end of March pointless."
+      }
+    ]
+  },
+  {
+    "id": "toeic_part6_049",
+    "passage_type": "article",
+    "passage": "NEW ELECTRIC BUS ROUTE FOR EASTGATE\n\n_(1)_ Starting on 5 May, the city transit authority will operate a new electric bus route connecting Harwick Station with the Eastgate Business Park.\n\nThe route, numbered E7, will run every ten minutes during the morning and evening rush hours and every twenty minutes at other times. Before the route was planned, workers at the business park _(2)_ on private cars or on a single bus that came only once an hour.\n\nTransit officials expect the service to remove as many as 800 cars from the roads each weekday. _(3)_, companies in the park will no longer need to rent extra parking spaces for their employees.\n\n\"This is exactly what our tenants have been asking for,\" said Oluwaseun Adeyemi, who manages the business park. Several firms there are also considering _(4)_ their staff free monthly passes for the new route.",
+    "questions": [
+      {
+        "blank_number": 1,
+        "options": [
+          "The transit authority has announced that bus fares will double next year.",
+          "Getting to work in the eastern part of the city is about to become easier.",
+          "Harwick Station will close permanently at the end of this month.",
+          "Commuters have complained that the new route takes too long to reach the park."
+        ],
+        "answer": "Getting to work in the eastern part of the city is about to become easier.",
+        "explanation": "The article opens a story about a new bus service that will make the trip to Eastgate faster, so a lead sentence saying travel is about to become easier fits. The sentence saying Harwick Station will close contradicts the route starting there, commuters cannot already complain about a route that has not started, and doubling bus fares is not what the article reports."
+      },
+      {
+        "blank_number": 2,
+        "options": [
+          "relied",
+          "will rely",
+          "relying",
+          "have been relied"
+        ],
+        "answer": "relied",
+        "explanation": "The clause 'Before the route was planned' places the action in the past, so the simple past 'relied' is correct. 'Will rely' refers to the future, 'relying' is not a finite verb, and 'have been relied' is a passive form that cannot take the workers as the people doing the relying."
+      },
+      {
+        "blank_number": 3,
+        "options": [
+          "On the other hand",
+          "For example",
+          "Even so",
+          "As a result"
+        ],
+        "answer": "As a result",
+        "explanation": "Fewer cars on the road leads directly to companies not needing extra parking, so 'As a result' expresses this consequence. 'On the other hand' and 'Even so' introduce contrasts, and 'For example' would present the parking change as an illustration rather than an effect."
+      },
+      {
+        "blank_number": 4,
+        "options": [
+          "to offer",
+          "offering",
+          "offer",
+          "offered"
+        ],
+        "answer": "offering",
+        "explanation": "The verb 'consider' is followed by a gerund, so 'considering offering' is correct. 'To offer' is an infinitive, which 'consider' does not take, and 'offer' and 'offered' are not gerunds and cannot follow 'considering' in this pattern."
+      }
+    ]
+  },
+  {
+    "id": "toeic_part6_050",
+    "passage_type": "announcement",
+    "passage": "ANNOUNCEMENT\n\nWe are proud to share that Ostervik Foods has won this year's Regional Green Business Award in the manufacturing category. The award recognizes companies that have made _(1)_ progress in reducing waste and energy use.\n\n_(2)_ In 2024, we installed solar panels on the roof of our packing plant, and last year we switched to fully recyclable packaging for our frozen vegetable line. Together, these changes have cut our electricity bills by nearly a third.\n\nThe award will be presented at a ceremony in Lindgate on 18 September. Chief Executive Greta Vogel will accept it _(3)_ behalf of all our employees.\n\nWe would like to thank everyone who _(4)_ ideas to our sustainability program over the past few years. This achievement belongs to you as much as to the management team.",
+    "questions": [
+      {
+        "blank_number": 1,
+        "options": [
+          "significance",
+          "significantly",
+          "significant",
+          "signify"
+        ],
+        "answer": "significant",
+        "explanation": "An adjective is needed to describe the noun 'progress', so 'significant progress' is correct. 'Significance' is a noun, 'significantly' is an adverb that cannot modify a noun, and 'signify' is a verb."
+      },
+      {
+        "blank_number": 2,
+        "options": [
+          "The judges pointed in particular to two projects completed over the past few years.",
+          "Unfortunately, our application arrived too late to be considered this year.",
+          "Next year, we plan to open a second packing plant in the north.",
+          "The ceremony was held last week in front of a large audience."
+        ],
+        "answer": "The judges pointed in particular to two projects completed over the past few years.",
+        "explanation": "The sentences that follow describe two projects, the solar panels and the recyclable packaging, so the missing sentence must introduce them. The sentence about the application arriving too late contradicts the award win, the ceremony being held last week contradicts the date of 18 September, and plans for a second packing plant do not lead into the two completed projects."
+      },
+      {
+        "blank_number": 3,
+        "options": [
+          "in",
+          "at",
+          "on",
+          "by"
+        ],
+        "answer": "on",
+        "explanation": "The fixed expression 'on behalf of' means representing someone, so 'on' is correct. 'In', 'at', and 'by' do not combine with 'behalf of' in standard English."
+      },
+      {
+        "blank_number": 4,
+        "options": [
+          "consumed",
+          "declined",
+          "resembled",
+          "contributed"
+        ],
+        "answer": "contributed",
+        "explanation": "The company is thanking employees for ideas that helped it win the award, so 'everyone who contributed ideas' is correct. 'Consumed' would mean the ideas were used up, 'declined' would mean employees refused to give ideas, which would not earn thanks, and 'resembled' means looked like and makes no sense with 'ideas to our program'."
+      }
+    ]
+  },
+  {
+    "id": "toeic_part6_051",
+    "passage_type": "web_page",
+    "passage": "THREADHOUSE FABRICS: RETURNS AND EXCHANGES\n\nWe want you to be completely happy with every order. If you are not satisfied, you may return uncut fabric within thirty days of delivery for a full refund or an exchange.\n\nPlease note that fabric which has been cut, washed, or sewn _(1)_ be returned. Because we cut every length to order, we are unable to resell pieces that have been altered in any way.\n\nTo start a return, log in to your account and select the order from your purchase _(2)_. _(3)_ Print it, attach it to the outside of your parcel, and drop the parcel off at any post office.\n\nRefunds are issued to the original payment method _(4)_ five business days of our receiving the item. Alternatively, if you would like a different color or pattern, we can ship the replacement as soon as your return has been scanned at the post office, so you do not have to wait for it to reach us.",
+    "questions": [
+      {
+        "blank_number": 1,
+        "options": [
+          "must",
+          "cannot",
+          "should",
+          "will"
+        ],
+        "answer": "cannot",
+        "explanation": "The next sentence explains that altered pieces cannot be resold, so such fabric is not returnable; 'cannot be returned' is correct. 'Must', 'should', and 'will' would all mean that cut or washed fabric is expected to be sent back, which contradicts the reason given."
+      },
+      {
+        "blank_number": 2,
+        "options": [
+          "balance",
+          "schedule",
+          "margin",
+          "history"
+        ],
+        "answer": "history",
+        "explanation": "Past orders are listed in an account's 'purchase history', so 'history' is correct. 'Balance' refers to money remaining, 'schedule' to planned future events, and 'margin' to profit or the edge of a page, and none of these list past orders."
+      },
+      {
+        "blank_number": 3,
+        "options": [
+          "Our customer service team is available by phone on weekdays.",
+          "Unfortunately, we do not accept returns of any kind at this time.",
+          "Cut fabric may also be exchanged for a different color at no cost.",
+          "A prepaid return label will then be emailed to you."
+        ],
+        "answer": "A prepaid return label will then be emailed to you.",
+        "explanation": "The next sentence says 'Print it, attach it to the outside of your parcel', so the missing sentence must introduce something printable, such as a return label. The sentence saying returns are not accepted contradicts the whole page, cut fabric being exchanged contradicts the rule in the second paragraph, and a phone team cannot be printed and attached to a parcel."
+      },
+      {
+        "blank_number": 4,
+        "options": [
+          "among",
+          "onto",
+          "across",
+          "within"
+        ],
+        "answer": "within",
+        "explanation": "A time limit for issuing refunds is being stated, so 'within five business days' (no later than five days) is correct. 'Among' is used with groups of people or things, 'onto' expresses movement to a surface, and 'across' expresses movement from one side to another, so none of them can introduce a period of time here."
+      }
+    ]
   }
 ]

@@ -25,7 +25,7 @@ Originally extracted from [ai-english-tutor](https://github.com/seikaikyo/ai-eng
 - **Practice mode**: Part 5/6/7 or mixed, choose 5/10/15 questions, instant correct/incorrect feedback with grammar explanations
 - **Mock test mode**: 100 questions in the official TOEIC reading layout, 75-minute countdown timer, Part 5/6/7 section tabs with question navigation dots, deferred grading, TOEIC score range estimation (450-495 down to Below 300)
 - **Score tracking**: SQLite-backed session history, per-Part accuracy, weak grammar category identification (< 60% on 3+ attempts)
-- **124 questions**: 30 Part 5 sentences, 15 Part 6 passages (56 blanks), 15 Part 7 passages (38 comprehension questions)
+- **636 reading questions**: 200 Part 5 sentences, 51 Part 6 passages (200 blanks), 65 Part 7 sets (236 questions: 47 single passages, 8 double and 10 triple multi-passage sets, including sentence-insertion items)
 - **6,228-word vocabulary**: flashcards with English definitions, Traditional Chinese glosses, phonetics, inflected forms and two workplace example sentences each, filterable by source list and difficulty band, plus a four-choice vocabulary quiz that feeds the same score tracking
 - **Pronunciation in six voices**: American, British and Australian, male and female, generated once and served as audio so every listener hears the same thing regardless of their device
 - **Listening Part 2**: 25 question-response items played once with nothing on screen, the way the real section works; the prompt, the options and the answer stay server-side until the round is over

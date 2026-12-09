@@ -43,6 +43,13 @@ SENTENCE_MAX_WORDS = 35
 EXPLANATION_MIN = 40
 PASSAGE_MIN_WORDS = 80
 PASSAGE_MAX_WORDS = 220
+# 多篇閱讀（Part 7 雙篇、三篇）：每篇可以短到一張帳單或表單，題組固定 5 題。
+DOCUMENT_MIN_WORDS = 25
+DOCUMENT_MAX_WORDS = 220
+MULTI_TYPES = {2: "double", 3: "triple"}
+MULTI_QUESTIONS = 5
+DOCUMENT_SEPARATOR = "\n\n* * *\n\n"
+INSERTION_OPTIONS = ["[1]", "[2]", "[3]", "[4]"]
 
 
 def normalize(sentence: str) -> str:
@@ -106,9 +113,13 @@ def check_passage_item(item: dict, seen_ids: set[str]) -> list[str]:
     seen_ids.add(qid)
 
     passage = item.get("passage", "")
-    words = len(passage.split())
-    if not PASSAGE_MIN_WORDS <= words <= PASSAGE_MAX_WORDS:
-        problems.append(f"文章長度 {words} 字，應在 {PASSAGE_MIN_WORDS} 到 {PASSAGE_MAX_WORDS} 之間")
+    documents = item.get("passages")
+    if documents is not None:
+        problems += check_documents(item, documents, passage)
+    else:
+        words = len(passage.split())
+        if not PASSAGE_MIN_WORDS <= words <= PASSAGE_MAX_WORDS:
+            problems.append(f"文章長度 {words} 字，應在 {PASSAGE_MIN_WORDS} 到 {PASSAGE_MAX_WORDS} 之間")
     for ch in passage:
         if ord(ch) > 0x2019:
             problems.append(f"文章出現非英文字元：{ch!r}")
@@ -136,6 +147,43 @@ def check_passage_item(item: dict, seen_ids: set[str]) -> list[str]:
         )
         if not blanks and not q.get("question"):
             problems.append(f"{where} 缺題目文字")
+        if "[1]" in q.get("question", ""):
+            problems += check_insertion(q, passage, where)
+    return problems
+
+
+def check_documents(item: dict, documents, passage: str) -> list[str]:
+    """Part 7 多篇閱讀：2 或 3 篇、逐篇字數、頂層 passage 是各篇串起來的全文。"""
+    problems: list[str] = []
+    if not isinstance(documents, list) or len(documents) not in MULTI_TYPES:
+        return [f"passages 要 2 或 3 篇，找到 {len(documents) if isinstance(documents, list) else documents!r}"]
+    expected_type = MULTI_TYPES[len(documents)]
+    if item.get("passage_type") != expected_type:
+        problems.append(f"{len(documents)} 篇的 passage_type 應為 {expected_type}，找到 {item.get('passage_type')!r}")
+    for n, doc in enumerate(documents, 1):
+        if not doc.get("passage_type"):
+            problems.append(f"第 {n} 篇缺 passage_type")
+        words = len(doc.get("passage", "").split())
+        if not DOCUMENT_MIN_WORDS <= words <= DOCUMENT_MAX_WORDS:
+            problems.append(f"第 {n} 篇長度 {words} 字，應在 {DOCUMENT_MIN_WORDS} 到 {DOCUMENT_MAX_WORDS} 之間")
+    joined = DOCUMENT_SEPARATOR.join(doc.get("passage", "") for doc in documents)
+    if passage != joined:
+        problems.append("頂層 passage 要等於各篇以 '\\n\\n* * *\\n\\n' 串起來的全文")
+    if len(item.get("questions", [])) != MULTI_QUESTIONS:
+        problems.append(f"多篇題組要 {MULTI_QUESTIONS} 題，找到 {len(item.get('questions', []))} 題")
+    return problems
+
+
+def check_insertion(q: dict, passage: str, where: str) -> list[str]:
+    """句子插入題：選項固定 [1] 到 [4]，文章依序出現這四個標記各一次。"""
+    problems: list[str] = []
+    if q.get("options") != INSERTION_OPTIONS:
+        problems.append(f"{where} 句子插入題的選項應為 {INSERTION_OPTIONS}")
+    positions = [passage.find(mark) for mark in INSERTION_OPTIONS]
+    if any(p < 0 for p in positions) or positions != sorted(positions):
+        problems.append(f"{where} 句子插入題的文章要依序出現 [1] 到 [4]")
+    elif any(passage.count(mark) != 1 for mark in INSERTION_OPTIONS):
+        problems.append(f"{where} 句子插入題的 [1] 到 [4] 各只能出現一次")
     return problems
 
 

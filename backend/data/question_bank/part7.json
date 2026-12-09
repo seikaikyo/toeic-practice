@@ -1321,5 +1321,1953 @@
         "explanation": "Abandonment falls below fifteen percent when a single owner with real authority runs the project. The median first-year spend of 31,000 dollars contradicts the option about six-figure budgets."
       }
     ]
+  },
+  {
+    "id": "toeic_part7_036",
+    "passage_type": "double",
+    "passages": [
+      {
+        "passage_type": "email",
+        "passage": "From: Farida Mensah <f.mensah@corlandtextiles.com>\nTo: orders@bluefinchprint.com\nDate: September 22\nSubject: Invoice BF-3318\n\nHello,\n\nThank you for delivering our trade fair materials on time. The banners and brochures look excellent, and our booth drew a lot of attention in Lisbon last week.\n\nHowever, I noticed two problems with invoice BF-3318. When I placed the order on September 2, your sales representative, Mr. Quintero, told me that the rush production fee is waived on any order of more than 1,000 brochures. That fee still appears on the invoice. In addition, we ordered four table covers, not five.\n\nCould you please issue a corrected invoice? Our accounts department pays all supplier invoices on the last Friday of the month, so I would appreciate receiving it before then.\n\nBest regards,\nFarida Mensah\nMarketing Coordinator, Corland Textiles"
+      },
+      {
+        "passage_type": "invoice",
+        "passage": "BLUEFINCH PRINT STUDIO\n14 Harbor Lane, Porto Vale\n\nInvoice number: BF-3318\nDate issued: September 18\nCustomer: Corland Textiles (attn. Farida Mensah)\nOrder date: September 2\n\nItem | Quantity | Unit price | Amount\nVinyl banner, 2 m x 1 m | 3 | $85.00 | $255.00\nTri-fold brochure | 1,500 | $0.40 | $600.00\nPrinted table cover | 5 | $60.00 | $300.00\nRush production fee | 1 | $90.00 | $90.00\n\nTotal due: $1,245.00\n\nPayment is due within 30 days of the issue date. For questions about this invoice, contact Rafael Quintero, Sales, at 555-0148."
+      }
+    ],
+    "passage": "From: Farida Mensah <f.mensah@corlandtextiles.com>\nTo: orders@bluefinchprint.com\nDate: September 22\nSubject: Invoice BF-3318\n\nHello,\n\nThank you for delivering our trade fair materials on time. The banners and brochures look excellent, and our booth drew a lot of attention in Lisbon last week.\n\nHowever, I noticed two problems with invoice BF-3318. When I placed the order on September 2, your sales representative, Mr. Quintero, told me that the rush production fee is waived on any order of more than 1,000 brochures. That fee still appears on the invoice. In addition, we ordered four table covers, not five.\n\nCould you please issue a corrected invoice? Our accounts department pays all supplier invoices on the last Friday of the month, so I would appreciate receiving it before then.\n\nBest regards,\nFarida Mensah\nMarketing Coordinator, Corland Textiles\n\n* * *\n\nBLUEFINCH PRINT STUDIO\n14 Harbor Lane, Porto Vale\n\nInvoice number: BF-3318\nDate issued: September 18\nCustomer: Corland Textiles (attn. Farida Mensah)\nOrder date: September 2\n\nItem | Quantity | Unit price | Amount\nVinyl banner, 2 m x 1 m | 3 | $85.00 | $255.00\nTri-fold brochure | 1,500 | $0.40 | $600.00\nPrinted table cover | 5 | $60.00 | $300.00\nRush production fee | 1 | $90.00 | $90.00\n\nTotal due: $1,245.00\n\nPayment is due within 30 days of the issue date. For questions about this invoice, contact Rafael Quintero, Sales, at 555-0148.",
+    "questions": [
+      {
+        "question": "Why did Ms. Mensah send the e-mail?",
+        "options": [
+          "To complain about the quality of some brochures",
+          "To place an additional order for a trade fair",
+          "To ask why a delivery arrived late",
+          "To request that a bill be corrected"
+        ],
+        "answer": 4,
+        "explanation": "Ms. Mensah points out two errors on invoice BF-3318 and asks, \"Could you please issue a corrected invoice?\" The option about complaining about the quality of some brochures is wrong because she says the banners and brochures look excellent, and the late delivery option is wrong because she thanks the company for delivering on time."
+      },
+      {
+        "question": "If the invoice is corrected as Ms. Mensah requests, what will the new total most likely be?",
+        "options": [
+          "$1,035.00",
+          "$1,095.00",
+          "$1,155.00",
+          "$1,185.00"
+        ],
+        "answer": 2,
+        "explanation": "The invoice total is $1,245.00. The e-mail says the $90.00 rush fee was supposed to be waived and that only four table covers were ordered, so one $60.00 cover must also come off: 1,245 - 90 - 60 = 1,095. \"$1,155.00\" removes only the rush fee, and \"$1,185.00\" removes only the extra table cover."
+      },
+      {
+        "question": "What is suggested about Corland Textiles' brochure order?",
+        "options": [
+          "It was large enough to qualify for having the rush fee removed.",
+          "It was printed in two different sizes.",
+          "It was delivered after the trade fair had started.",
+          "It was charged at a higher unit price than agreed."
+        ],
+        "answer": 1,
+        "explanation": "The e-mail says the rush fee would be waived for orders of more than 1,000 brochures, and the invoice shows 1,500 brochures, so the order qualified. The option saying it was delivered after the trade fair had started is wrong because Ms. Mensah thanks Bluefinch for delivering the materials on time."
+      },
+      {
+        "question": "Who most likely is Rafael Quintero?",
+        "options": [
+          "An accountant at Corland Textiles",
+          "A delivery driver for Bluefinch Print Studio",
+          "The employee who took Ms. Mensah's order",
+          "The organizer of a trade fair in Lisbon"
+        ],
+        "answer": 3,
+        "explanation": "The e-mail says Mr. Quintero was the sales representative Ms. Mensah spoke to when she placed the order, and the invoice lists Rafael Quintero under Sales. The option calling him an accountant at Corland Textiles is wrong because he works for Bluefinch, not for Ms. Mensah's company."
+      },
+      {
+        "question": "In the e-mail, the word \"issue\" in paragraph 3, line 1, is closest in meaning to",
+        "options": [
+          "discuss",
+          "provide",
+          "publish",
+          "complain"
+        ],
+        "answer": 2,
+        "explanation": "Ms. Mensah wants Bluefinch to \"issue a corrected invoice,\" meaning to provide or send her a new one. \"publish\" is wrong because an invoice is sent privately to a customer, not released to the public, and \"discuss\" does not fit because she wants a new document, not a conversation."
+      }
+    ]
+  },
+  {
+    "id": "toeic_part7_037",
+    "passage_type": "double",
+    "passages": [
+      {
+        "passage_type": "advertisement",
+        "passage": "Carraway Woodcraft - Furniture Restoration and Repair\nWorkshop: 52 Millbrook Road, Ashby Cross\n\nIs a favorite chair wobbling, or is a family table covered in scratches? Our team of four cabinetmakers can bring it back to life.\n\nServices\n- Surface refinishing: from $120 per piece\n- Joint and leg repair: from $75 per piece\n- Upholstery replacement: from $150 per piece (fabric extra)\n\nFree pickup and return delivery for addresses within 15 km of our workshop. A delivery charge of $40 applies to addresses farther away.\n\nEvery repair comes with a two-year guarantee. Book a free estimate at carrawaywood.com or call 555-0193. New customers who mention this advertisement when booking receive 10 percent off their first job."
+      },
+      {
+        "passage_type": "review",
+        "passage": "Rating: 4 out of 5\nReviewed by: Tobias Lindqvist, Fenwick (22 km from Ashby Cross)\nPosted: May 30\n\nI hired Carraway to restore my grandmother's oak dining table, which had deep water stains, along with two chairs whose legs had come loose. Sunita Rao from Carraway came to my house for the estimate and explained each step clearly. The work took three weeks, one week longer than I was promised, but the result is beautiful. The stains are completely gone, and the chairs are solid again.\n\nMy only complaint is about the bill. I had mentioned the advertisement when I booked, but the discount was not applied at first. When I called the office, they corrected it right away and apologized. I also paid a charge for delivery, which I expected given where I live. Overall, I would recommend Carraway to anyone with old furniture worth saving."
+      }
+    ],
+    "passage": "Carraway Woodcraft - Furniture Restoration and Repair\nWorkshop: 52 Millbrook Road, Ashby Cross\n\nIs a favorite chair wobbling, or is a family table covered in scratches? Our team of four cabinetmakers can bring it back to life.\n\nServices\n- Surface refinishing: from $120 per piece\n- Joint and leg repair: from $75 per piece\n- Upholstery replacement: from $150 per piece (fabric extra)\n\nFree pickup and return delivery for addresses within 15 km of our workshop. A delivery charge of $40 applies to addresses farther away.\n\nEvery repair comes with a two-year guarantee. Book a free estimate at carrawaywood.com or call 555-0193. New customers who mention this advertisement when booking receive 10 percent off their first job.\n\n* * *\n\nRating: 4 out of 5\nReviewed by: Tobias Lindqvist, Fenwick (22 km from Ashby Cross)\nPosted: May 30\n\nI hired Carraway to restore my grandmother's oak dining table, which had deep water stains, along with two chairs whose legs had come loose. Sunita Rao from Carraway came to my house for the estimate and explained each step clearly. The work took three weeks, one week longer than I was promised, but the result is beautiful. The stains are completely gone, and the chairs are solid again.\n\nMy only complaint is about the bill. I had mentioned the advertisement when I booked, but the discount was not applied at first. When I called the office, they corrected it right away and apologized. I also paid a charge for delivery, which I expected given where I live. Overall, I would recommend Carraway to anyone with old furniture worth saving.",
+    "questions": [
+      {
+        "question": "What does the advertisement indicate about Carraway Woodcraft?",
+        "options": [
+          "It has been in business for more than twenty years.",
+          "It also sells newly built furniture.",
+          "Its repair work is covered by a guarantee.",
+          "It gives estimates only over the telephone."
+        ],
+        "answer": 3,
+        "explanation": "The advertisement states that every repair comes with a two-year guarantee. The option saying it gives estimates only over the telephone is wrong because customers can book a free estimate on the Web site or by phone, and the business's age is never mentioned."
+      },
+      {
+        "question": "Which service listed in the advertisement did Mr. Lindqvist NOT use?",
+        "options": [
+          "Upholstery replacement",
+          "Surface refinishing",
+          "Joint and leg repair",
+          "Return delivery"
+        ],
+        "answer": 1,
+        "explanation": "The advertisement lists refinishing, joint and leg repair, and upholstery replacement. Mr. Lindqvist had water stains removed from a table (refinishing), had loose chair legs fixed (joint and leg repair), and paid for delivery, but he never mentions new upholstery. \"Return delivery\" is wrong because he says he paid a delivery charge."
+      },
+      {
+        "question": "Why most likely did Mr. Lindqvist pay a delivery charge?",
+        "options": [
+          "He asked for the work to be finished early.",
+          "He ordered upholstery fabric separately.",
+          "He requested an evening delivery time.",
+          "His home is outside the free delivery area."
+        ],
+        "answer": 4,
+        "explanation": "The advertisement offers free delivery only within 15 km of the workshop and charges $40 beyond that, and the review shows Mr. Lindqvist lives in Fenwick, 22 km from Ashby Cross. The option about asking for the work to be finished early is wrong because the job actually took a week longer than promised."
+      },
+      {
+        "question": "What is suggested about Mr. Lindqvist's bill?",
+        "options": [
+          "It included a charge for a second estimate.",
+          "It was lowered by 10 percent after he called the office.",
+          "It was paid in full before the work began.",
+          "It increased because the work took an extra week."
+        ],
+        "answer": 2,
+        "explanation": "The advertisement gives new customers who mention it 10 percent off their first job, and Mr. Lindqvist says the discount was missing until he called and the office corrected it. The option saying the bill increased because the work took an extra week is wrong because he mentions the delay but not any extra cost."
+      },
+      {
+        "question": "What does Mr. Lindqvist say about the project?",
+        "options": [
+          "It was finished ahead of schedule.",
+          "It cost less than the original estimate.",
+          "It required a second visit to his home.",
+          "It took longer than he had been told."
+        ],
+        "answer": 4,
+        "explanation": "Mr. Lindqvist writes that the work took three weeks, one week longer than he was promised. The option saying it was finished ahead of schedule is the opposite of what he reports, and nothing in the review compares the final cost with the estimate."
+      }
+    ]
+  },
+  {
+    "id": "toeic_part7_038",
+    "passage_type": "double",
+    "passages": [
+      {
+        "passage_type": "memo",
+        "passage": "MEMO\nTo: Production and Quality Staff, Tessaro Components\nFrom: Lena Kowalczyk, Operations Director\nDate: Monday, March 9\nRe: Customer visit next week\n\nNext week, five engineers from Sorvane Electric, our largest customer, will spend two days at our Dunmore plant. They are deciding whether to move production of their new sensor housing to us, so this visit matters a great deal.\n\nThe itinerary is attached. Please note the following:\n- Hamid Rostami will lead the tour of the molding floor. Production staff on the morning shift should keep their stations clean and be ready to answer questions about cycle times.\n- The quality laboratory will be closed to all other visitors on the afternoon of the second day.\n- The visitors' lunch on the first day will be served in the main conference room, so that room cannot be booked that day.\n\nIf you have a conflict with your assigned session, please tell your supervisor by Thursday."
+      },
+      {
+        "passage_type": "schedule",
+        "passage": "Sorvane Electric Visit - Itinerary\nTessaro Components, Dunmore Plant\n\nTuesday, March 17\n9:00 A.M. Welcome and company overview (Lena Kowalczyk), Main Conference Room\n10:30 A.M. Tour of the molding floor (Hamid Rostami)\n12:30 P.M. Lunch, Main Conference Room\n2:00 P.M. Review of current orders (Grace Adeyemi, Sales)\n\nWednesday, March 18\n9:00 A.M. Visit to the packaging and shipping area (Mateo Ferrante)\n11:00 A.M. Presentation on the sensor housing prototype (Engineering team)\n1:30 P.M. Quality laboratory demonstration (Keiko Arakawa)\n4:00 P.M. Closing discussion and departure"
+      }
+    ],
+    "passage": "MEMO\nTo: Production and Quality Staff, Tessaro Components\nFrom: Lena Kowalczyk, Operations Director\nDate: Monday, March 9\nRe: Customer visit next week\n\nNext week, five engineers from Sorvane Electric, our largest customer, will spend two days at our Dunmore plant. They are deciding whether to move production of their new sensor housing to us, so this visit matters a great deal.\n\nThe itinerary is attached. Please note the following:\n- Hamid Rostami will lead the tour of the molding floor. Production staff on the morning shift should keep their stations clean and be ready to answer questions about cycle times.\n- The quality laboratory will be closed to all other visitors on the afternoon of the second day.\n- The visitors' lunch on the first day will be served in the main conference room, so that room cannot be booked that day.\n\nIf you have a conflict with your assigned session, please tell your supervisor by Thursday.\n\n* * *\n\nSorvane Electric Visit - Itinerary\nTessaro Components, Dunmore Plant\n\nTuesday, March 17\n9:00 A.M. Welcome and company overview (Lena Kowalczyk), Main Conference Room\n10:30 A.M. Tour of the molding floor (Hamid Rostami)\n12:30 P.M. Lunch, Main Conference Room\n2:00 P.M. Review of current orders (Grace Adeyemi, Sales)\n\nWednesday, March 18\n9:00 A.M. Visit to the packaging and shipping area (Mateo Ferrante)\n11:00 A.M. Presentation on the sensor housing prototype (Engineering team)\n1:30 P.M. Quality laboratory demonstration (Keiko Arakawa)\n4:00 P.M. Closing discussion and departure",
+    "questions": [
+      {
+        "question": "What is the main purpose of the memo?",
+        "options": [
+          "To prepare staff for a visit by a customer's engineers",
+          "To announce the opening of a new plant",
+          "To introduce a new quality control procedure",
+          "To ask for volunteers to give a product presentation"
+        ],
+        "answer": 1,
+        "explanation": "The memo tells staff that five engineers from Sorvane Electric will spend two days at the plant and explains how employees should prepare. The option about announcing the opening of a new plant is wrong because the visit takes place at the existing Dunmore plant."
+      },
+      {
+        "question": "When should morning-shift production staff be ready to answer questions?",
+        "options": [
+          "Tuesday at 9:00 A.M.",
+          "Wednesday at 9:00 A.M.",
+          "Tuesday at 10:30 A.M.",
+          "Wednesday at 11:00 A.M."
+        ],
+        "answer": 3,
+        "explanation": "The memo says production staff should be ready to answer questions during Hamid Rostami's tour of the molding floor, and the itinerary places that tour on Tuesday at 10:30 A.M. \"Tuesday at 9:00 A.M.\" is the welcome and company overview, and \"Wednesday at 9:00 A.M.\" is the packaging and shipping visit."
+      },
+      {
+        "question": "When will the quality laboratory be closed to other visitors?",
+        "options": [
+          "On Tuesday morning",
+          "On Wednesday afternoon",
+          "On Tuesday afternoon",
+          "On Wednesday morning"
+        ],
+        "answer": 2,
+        "explanation": "The memo says the laboratory will be closed on the afternoon of the second day, and the itinerary shows the second day is Wednesday, with the laboratory demonstration at 1:30 P.M. \"On Tuesday afternoon\" is wrong because Tuesday is the first day of the visit."
+      },
+      {
+        "question": "What is indicated about Sorvane Electric?",
+        "options": [
+          "It is a new customer of Tessaro Components.",
+          "It recently opened a plant in Dunmore.",
+          "It will send ten engineers to the plant.",
+          "It may have Tessaro manufacture one of its new parts."
+        ],
+        "answer": 4,
+        "explanation": "The memo says the visitors are deciding whether to move production of their new sensor housing to Tessaro. The option calling Sorvane a new customer is wrong because the memo calls it Tessaro's largest customer, and the visit involves five engineers, not ten."
+      },
+      {
+        "question": "On which date can employees NOT reserve the main conference room?",
+        "options": [
+          "March 17",
+          "March 18",
+          "March 9",
+          "March 12"
+        ],
+        "answer": 1,
+        "explanation": "The memo says the room cannot be booked on the first day of the visit because the visitors' lunch will be served there, and the itinerary shows that the first day, with lunch in the Main Conference Room, is Tuesday, March 17. \"March 18\" is the second day, and \"March 9\" is only the date of the memo."
+      }
+    ]
+  },
+  {
+    "id": "toeic_part7_039",
+    "passage_type": "double",
+    "passages": [
+      {
+        "passage_type": "web_page",
+        "passage": "Quillon Science Museum - Group Visits\nwww.quillonmuseum.org/groups\n\nGroups of 12 or more can book a guided visit at a reduced rate. All group visits must be booked at least ten days in advance.\n\nGroup rates (per person)\n- School groups (students under 18): $6\n- Adult groups of 12 to 24 people: $11\n- Adult groups of 25 or more people: $9\n\nAdd-ons (per person)\n- Planetarium show (45 minutes): $4\n- Hands-on robotics workshop (90 minutes, maximum 20 participants): $7\n\nGuided visits start at 10:00 A.M. or 1:00 P.M., Tuesday through Saturday. The museum is closed on Mondays.\n\nTo book, e-mail groups@quillonmuseum.org with your preferred date and start time, the size of your group, and any add-ons you would like."
+      },
+      {
+        "passage_type": "email",
+        "passage": "To: groups@quillonmuseum.org\nFrom: Aisha Bello <a.bello@pemberlyinsurance.com>\nDate: April 3\nSubject: Group booking request\n\nHello,\n\nI would like to book a guided visit for 26 members of our customer service team, including myself, on Friday, April 17, starting at 1:00 P.M.\n\nWe would like everyone to attend the planetarium show. Some of my colleagues are also interested in the robotics workshop, so please let me know how many places are still open that afternoon.\n\nOur company will pay the full amount on a single invoice, since this is a team event. Could you also tell me whether there is parking near the museum for a minibus?\n\nThank you,\nAisha Bello\nPemberly Insurance"
+      }
+    ],
+    "passage": "Quillon Science Museum - Group Visits\nwww.quillonmuseum.org/groups\n\nGroups of 12 or more can book a guided visit at a reduced rate. All group visits must be booked at least ten days in advance.\n\nGroup rates (per person)\n- School groups (students under 18): $6\n- Adult groups of 12 to 24 people: $11\n- Adult groups of 25 or more people: $9\n\nAdd-ons (per person)\n- Planetarium show (45 minutes): $4\n- Hands-on robotics workshop (90 minutes, maximum 20 participants): $7\n\nGuided visits start at 10:00 A.M. or 1:00 P.M., Tuesday through Saturday. The museum is closed on Mondays.\n\nTo book, e-mail groups@quillonmuseum.org with your preferred date and start time, the size of your group, and any add-ons you would like.\n\n* * *\n\nTo: groups@quillonmuseum.org\nFrom: Aisha Bello <a.bello@pemberlyinsurance.com>\nDate: April 3\nSubject: Group booking request\n\nHello,\n\nI would like to book a guided visit for 26 members of our customer service team, including myself, on Friday, April 17, starting at 1:00 P.M.\n\nWe would like everyone to attend the planetarium show. Some of my colleagues are also interested in the robotics workshop, so please let me know how many places are still open that afternoon.\n\nOur company will pay the full amount on a single invoice, since this is a team event. Could you also tell me whether there is parking near the museum for a minibus?\n\nThank you,\nAisha Bello\nPemberly Insurance",
+    "questions": [
+      {
+        "question": "What is the purpose of the e-mail?",
+        "options": [
+          "To ask about becoming a museum member",
+          "To cancel a reservation made earlier",
+          "To complain about a previous visit",
+          "To make arrangements for a group outing"
+        ],
+        "answer": 4,
+        "explanation": "Ms. Bello asks to book a guided visit for 26 members of her team and gives the date, time, and add-ons. The option about cancelling a reservation made earlier is wrong because she is making a new booking, and nothing in the e-mail mentions a previous visit."
+      },
+      {
+        "question": "How much will each person in Ms. Bello's group most likely pay for admission and the planetarium show?",
+        "options": [
+          "$10",
+          "$13",
+          "$15",
+          "$20"
+        ],
+        "answer": 2,
+        "explanation": "Ms. Bello's group has 26 adults, so the Web page's rate for adult groups of 25 or more applies: $9, plus $4 for the planetarium show, for $13. \"$15\" uses the $11 rate for groups of 12 to 24, and \"$10\" uses the school group rate."
+      },
+      {
+        "question": "What is indicated about Ms. Bello's request?",
+        "options": [
+          "It asks for a start time the museum does not offer.",
+          "It is for a day when the museum is closed.",
+          "It meets the museum's advance booking rule.",
+          "It includes a larger group than the museum accepts."
+        ],
+        "answer": 3,
+        "explanation": "The Web page requires group visits to be booked at least ten days ahead, and Ms. Bello wrote on April 3 for a visit on April 17, fourteen days later. The option about a day when the museum is closed is wrong because the museum closes only on Mondays and she asks for a Friday."
+      },
+      {
+        "question": "What does Ms. Bello ask the museum about?",
+        "options": [
+          "Parking for a minibus",
+          "Discounts for return visits",
+          "Lunch options near the museum",
+          "Directions from the train station"
+        ],
+        "answer": 1,
+        "explanation": "In her last paragraph Ms. Bello asks whether there is parking near the museum for a minibus. The option about lunch options near the museum is wrong because she never mentions food, and she does not ask for directions or for discounts on return visits."
+      },
+      {
+        "question": "In the e-mail, the word \"full\" in paragraph 3, line 1, is closest in meaning to",
+        "options": [
+          "crowded",
+          "satisfied",
+          "entire",
+          "busy"
+        ],
+        "answer": 3,
+        "explanation": "To \"pay the full amount\" means to pay the entire amount, with one invoice covering the whole group. \"crowded\" and \"busy\" describe a place with many people, and \"satisfied\" describes someone who has had enough, so none of them fits a payment."
+      }
+    ]
+  },
+  {
+    "id": "toeic_part7_040",
+    "passage_type": "double",
+    "passages": [
+      {
+        "passage_type": "notice",
+        "passage": "NOTICE TO ALL TENANTS - Ashgrove Business Park\nNew Parking Permit System Begins June 1\n\nStarting June 1, every vehicle parked in Lots A, B, and C must display a numbered permit hanging from the rear-view mirror. Vehicles without a permit will receive a warning during the first week and will be towed after June 8.\n\nPermits are free for employees of tenant companies, and each employee may register up to two vehicles. Visitors do not need permits; they should park in Lot D, which is marked with blue signs near the main gate.\n\nApplications must reach the park management office in Building 2 by May 22. Owners of electric vehicles who would like a space with a charging station should check the box on the form. Charging spaces are located only in Lot C and are limited to 30 vehicles.\n\nQuestions may be directed to Yusuf Demir, Parking Coordinator, at 555-0127."
+      },
+      {
+        "passage_type": "form",
+        "passage": "Ashgrove Business Park - Parking Permit Application\n\nName: Marguerite Dulac\nCompany: Fennimore Architects, Building 5, Suite 210\nPhone: 555-0164\nDate submitted: May 19\n\nVehicle 1: Grey hatchback, plate KTR 4821\nVehicle 2: White van, plate KTR 9907\n\n[X] I would like a space with an electric vehicle charging station (Vehicle 1 only).\n\nPreferred lot: Lot A\n\nApplicant's comment: The van is used only on Fridays to carry building models to client presentations. If possible, I would like it to be allowed to park in the loading area behind Building 5 on those days."
+      }
+    ],
+    "passage": "NOTICE TO ALL TENANTS - Ashgrove Business Park\nNew Parking Permit System Begins June 1\n\nStarting June 1, every vehicle parked in Lots A, B, and C must display a numbered permit hanging from the rear-view mirror. Vehicles without a permit will receive a warning during the first week and will be towed after June 8.\n\nPermits are free for employees of tenant companies, and each employee may register up to two vehicles. Visitors do not need permits; they should park in Lot D, which is marked with blue signs near the main gate.\n\nApplications must reach the park management office in Building 2 by May 22. Owners of electric vehicles who would like a space with a charging station should check the box on the form. Charging spaces are located only in Lot C and are limited to 30 vehicles.\n\nQuestions may be directed to Yusuf Demir, Parking Coordinator, at 555-0127.\n\n* * *\n\nAshgrove Business Park - Parking Permit Application\n\nName: Marguerite Dulac\nCompany: Fennimore Architects, Building 5, Suite 210\nPhone: 555-0164\nDate submitted: May 19\n\nVehicle 1: Grey hatchback, plate KTR 4821\nVehicle 2: White van, plate KTR 9907\n\n[X] I would like a space with an electric vehicle charging station (Vehicle 1 only).\n\nPreferred lot: Lot A\n\nApplicant's comment: The van is used only on Fridays to carry building models to client presentations. If possible, I would like it to be allowed to park in the loading area behind Building 5 on those days.",
+    "questions": [
+      {
+        "question": "What is the purpose of the notice?",
+        "options": [
+          "To announce that a parking lot will close",
+          "To explain a new rule for parking at the business park",
+          "To introduce a newly hired parking coordinator",
+          "To inform tenants of a new monthly parking fee"
+        ],
+        "answer": 2,
+        "explanation": "The notice explains that from June 1 every vehicle in Lots A, B, and C must display a numbered permit. The option about a new monthly parking fee is wrong because the notice says permits are free for employees of tenant companies, and no lot is said to be closing."
+      },
+      {
+        "question": "According to the notice, what will happen to vehicles without a permit after June 8?",
+        "options": [
+          "They may be towed away.",
+          "They will be charged a fine.",
+          "They will be moved to Lot D.",
+          "They will receive a warning."
+        ],
+        "answer": 1,
+        "explanation": "The notice says vehicles without a permit will be towed after June 8. \"They will receive a warning.\" is wrong because warnings are given only during the first week of the new system, before June 8, and Lot D is for visitors, not for moved vehicles."
+      },
+      {
+        "question": "What is suggested about Ms. Dulac's application?",
+        "options": [
+          "It lists more vehicles than the park allows.",
+          "It requests a permit for a visitor.",
+          "It is missing the applicant's phone number.",
+          "It was submitted before the application deadline."
+        ],
+        "answer": 4,
+        "explanation": "The notice says applications must reach the management office by May 22, and the form shows Ms. Dulac submitted hers on May 19. The option saying it lists more vehicles than the park allows is wrong because she registered two vehicles, which is the maximum the notice permits."
+      },
+      {
+        "question": "Where will Ms. Dulac's hatchback most likely be parked?",
+        "options": [
+          "In Lot A",
+          "In Lot B",
+          "In Lot C",
+          "In Lot D"
+        ],
+        "answer": 3,
+        "explanation": "On the form Ms. Dulac requests a charging space for Vehicle 1, her hatchback, and the notice says charging spaces are located only in Lot C. \"In Lot A\" is her preferred lot, but it has no charging stations, and \"In Lot D\" is reserved for visitors."
+      },
+      {
+        "question": "What does Ms. Dulac request in her comment?",
+        "options": [
+          "That her van be allowed to use a loading area",
+          "That her permit be mailed to her office",
+          "That she be given a second charging space",
+          "That clients visiting her firm be able to use Lot A"
+        ],
+        "answer": 1,
+        "explanation": "Her comment asks that the van be allowed to park in the loading area behind Building 5 on Fridays. The option about a second charging space is wrong because she requests charging for Vehicle 1 only, and she says nothing about mailing the permit."
+      }
+    ]
+  },
+  {
+    "id": "toeic_part7_041",
+    "passage_type": "double",
+    "passages": [
+      {
+        "passage_type": "article",
+        "passage": "Velmont Ceramics to Open Second Factory\nBy Jonas Achterberg, Coastal Business Review\n\nVelmont Ceramics, the tableware maker founded in Brackley Bay in 1998, will open a second factory in the town of Orrin Falls this autumn. The new plant will produce the company's Tidewater line of glazed plates and bowls, which has sold out repeatedly since it was introduced two years ago.\n\n\"Our current factory runs six days a week at full capacity, and customers are still waiting up to eight weeks for orders,\" said chief executive Delphine Marchetti. The Orrin Falls site, a former textile warehouse, will employ about 60 people once production begins in October.\n\nVelmont buys most of its clay from local suppliers, and Ms. Marchetti said that will not change. \"Working with nearby suppliers keeps our transport costs low, and it is part of who we are,\" she said. The company also plans to add a small shop and visitor center at the new site next year."
+      },
+      {
+        "passage_type": "letter",
+        "passage": "Velmont Ceramics\n40 Quarry Street, Brackley Bay\n\nAugust 14\n\nMr. Callum Strand\nStrand Clay Works\n7 Moorfield Road, Orrin Falls\n\nDear Mr. Strand,\n\nThank you for meeting with our purchasing team last week. As you may have read, we are opening a production site in your town, and we would like Strand Clay Works to become one of its main suppliers.\n\nStarting in the month that production begins there, we expect to need around 18 tons of white stoneware clay per month. This is roughly three times the amount we currently order from you for our Brackley Bay factory. Please let us know whether you can supply this volume, and send us a price quotation by August 31.\n\nI look forward to continuing our partnership.\n\nSincerely,\nDelphine Marchetti\nChief Executive Officer"
+      }
+    ],
+    "passage": "Velmont Ceramics to Open Second Factory\nBy Jonas Achterberg, Coastal Business Review\n\nVelmont Ceramics, the tableware maker founded in Brackley Bay in 1998, will open a second factory in the town of Orrin Falls this autumn. The new plant will produce the company's Tidewater line of glazed plates and bowls, which has sold out repeatedly since it was introduced two years ago.\n\n\"Our current factory runs six days a week at full capacity, and customers are still waiting up to eight weeks for orders,\" said chief executive Delphine Marchetti. The Orrin Falls site, a former textile warehouse, will employ about 60 people once production begins in October.\n\nVelmont buys most of its clay from local suppliers, and Ms. Marchetti said that will not change. \"Working with nearby suppliers keeps our transport costs low, and it is part of who we are,\" she said. The company also plans to add a small shop and visitor center at the new site next year.\n\n* * *\n\nVelmont Ceramics\n40 Quarry Street, Brackley Bay\n\nAugust 14\n\nMr. Callum Strand\nStrand Clay Works\n7 Moorfield Road, Orrin Falls\n\nDear Mr. Strand,\n\nThank you for meeting with our purchasing team last week. As you may have read, we are opening a production site in your town, and we would like Strand Clay Works to become one of its main suppliers.\n\nStarting in the month that production begins there, we expect to need around 18 tons of white stoneware clay per month. This is roughly three times the amount we currently order from you for our Brackley Bay factory. Please let us know whether you can supply this volume, and send us a price quotation by August 31.\n\nI look forward to continuing our partnership.\n\nSincerely,\nDelphine Marchetti\nChief Executive Officer",
+    "questions": [
+      {
+        "question": "What is the article mainly about?",
+        "options": [
+          "The founding of a tableware company",
+          "A shortage of clay in the region",
+          "A company's plan to increase its production",
+          "The closing of a textile warehouse"
+        ],
+        "answer": 3,
+        "explanation": "The article reports that Velmont Ceramics will open a second factory because its current plant runs at full capacity and customers wait up to eight weeks. The option about the founding of a tableware company is wrong because the 1998 founding is only background, and the article never mentions a clay shortage."
+      },
+      {
+        "question": "What is NOT mentioned in the article about the new factory?",
+        "options": [
+          "It is in a building that was once a warehouse.",
+          "It will employ about 60 people.",
+          "It will make the Tidewater product line.",
+          "It will be larger than the current factory."
+        ],
+        "answer": 4,
+        "explanation": "The article says the site is a former textile warehouse, that it will employ about 60 people, and that it will produce the Tidewater line, but it never compares its size with the current factory. The option saying it will employ about 60 people is wrong because that figure is stated directly."
+      },
+      {
+        "question": "When does Velmont expect to start ordering about 18 tons of clay per month?",
+        "options": [
+          "In October",
+          "In August",
+          "In September",
+          "In November"
+        ],
+        "answer": 1,
+        "explanation": "The letter says the larger orders begin in the month that production starts at the new site, and the article says production in Orrin Falls begins in October. \"In August\" is wrong because August is when the letter was written and when the quotation is due."
+      },
+      {
+        "question": "Why most likely did Velmont ask Strand Clay Works to supply the new factory?",
+        "options": [
+          "Its prices are lower than those of other suppliers.",
+          "Velmont prefers to buy from suppliers near its factories.",
+          "It is the only clay producer in the region.",
+          "It owns the building that Velmont will use."
+        ],
+        "answer": 2,
+        "explanation": "The article quotes Ms. Marchetti saying Velmont works with nearby suppliers to keep transport costs low, and the letter shows Strand Clay Works is located in Orrin Falls, the same town as the new factory. The option about lower prices is wrong because Velmont has not yet received Strand's price quotation."
+      },
+      {
+        "question": "What is Mr. Strand asked to do by August 31?",
+        "options": [
+          "Visit the Brackley Bay factory",
+          "Sign a long-term supply contract",
+          "Meet with the purchasing team again",
+          "Submit a price quotation"
+        ],
+        "answer": 4,
+        "explanation": "The letter asks Mr. Strand to confirm whether he can supply the volume and to send a price quotation by August 31. The option about meeting with the purchasing team again is wrong because that meeting already took place last week, and no contract is mentioned."
+      }
+    ]
+  },
+  {
+    "id": "toeic_part7_042",
+    "passage_type": "double",
+    "passages": [
+      {
+        "passage_type": "advertisement",
+        "passage": "Brightwater Solar Services - Now Hiring: Field Service Technician\n\nBrightwater installs and maintains solar panel systems for homes and small businesses across the Kessling Valley. Because of growing demand, we are adding two technicians to our maintenance team.\n\nResponsibilities\n- Inspect and clean panel systems at customer sites\n- Diagnose and repair faulty inverters and wiring\n- Write a short service report after each visit\n\nRequirements\n- At least two years of experience in electrical work\n- A valid driver's license (a company van is provided)\n- Comfort working on rooftops\n\nPreferred: a certificate in solar installation. Candidates without one will complete our paid six-week training course after hiring.\n\nThis is a full-time position, Monday to Friday, plus one Saturday per month. Start date: Monday, September 7.\n\nSend a resume and a short cover letter to Ruth Abernathy at hiring@brightwatersolar.com by August 10."
+      },
+      {
+        "passage_type": "email",
+        "passage": "To: hiring@brightwatersolar.com\nFrom: Sunil Varghese <s.varghese@quickpost.net>\nDate: August 4\nSubject: Field Service Technician application\n\nDear Ms. Abernathy,\n\nPlease find attached my resume and cover letter for the Field Service Technician position advertised on your Web site.\n\nFor the past three years, I have worked as an electrician for a building maintenance company, repairing lighting and wiring in office towers. I have not yet earned a solar installation certificate, but I would be glad to take the training you offer.\n\nI am committed to a project with my current employer until Friday, September 18. If I were offered the position, could my start date be moved to the following Monday?\n\nThank you for considering my application.\n\nSincerely,\nSunil Varghese"
+      }
+    ],
+    "passage": "Brightwater Solar Services - Now Hiring: Field Service Technician\n\nBrightwater installs and maintains solar panel systems for homes and small businesses across the Kessling Valley. Because of growing demand, we are adding two technicians to our maintenance team.\n\nResponsibilities\n- Inspect and clean panel systems at customer sites\n- Diagnose and repair faulty inverters and wiring\n- Write a short service report after each visit\n\nRequirements\n- At least two years of experience in electrical work\n- A valid driver's license (a company van is provided)\n- Comfort working on rooftops\n\nPreferred: a certificate in solar installation. Candidates without one will complete our paid six-week training course after hiring.\n\nThis is a full-time position, Monday to Friday, plus one Saturday per month. Start date: Monday, September 7.\n\nSend a resume and a short cover letter to Ruth Abernathy at hiring@brightwatersolar.com by August 10.\n\n* * *\n\nTo: hiring@brightwatersolar.com\nFrom: Sunil Varghese <s.varghese@quickpost.net>\nDate: August 4\nSubject: Field Service Technician application\n\nDear Ms. Abernathy,\n\nPlease find attached my resume and cover letter for the Field Service Technician position advertised on your Web site.\n\nFor the past three years, I have worked as an electrician for a building maintenance company, repairing lighting and wiring in office towers. I have not yet earned a solar installation certificate, but I would be glad to take the training you offer.\n\nI am committed to a project with my current employer until Friday, September 18. If I were offered the position, could my start date be moved to the following Monday?\n\nThank you for considering my application.\n\nSincerely,\nSunil Varghese",
+    "questions": [
+      {
+        "question": "What is indicated about the technician position?",
+        "options": [
+          "It is a part-time position.",
+          "It includes some work on Saturdays.",
+          "It is based in an office tower.",
+          "It requires employees to use their own vehicles."
+        ],
+        "answer": 2,
+        "explanation": "The advertisement says the job is Monday to Friday plus one Saturday per month. The option saying employees must use their own vehicles is wrong because a company van is provided, and the part-time option is wrong because the position is full-time."
+      },
+      {
+        "question": "What is suggested about Mr. Varghese?",
+        "options": [
+          "He has worked for Brightwater Solar Services before.",
+          "He already holds a solar installation certificate.",
+          "He has more than the minimum experience required.",
+          "He learned about the position from a newspaper."
+        ],
+        "answer": 3,
+        "explanation": "The advertisement requires at least two years of electrical experience, and Mr. Varghese has worked as an electrician for three years. The option about holding a solar installation certificate is wrong because he says he has not yet earned one, and he found the job on the company's Web site, not in a newspaper."
+      },
+      {
+        "question": "What will Mr. Varghese most likely do if he is hired?",
+        "options": [
+          "Complete a six-week paid training course",
+          "Spend most of his time repairing office lighting",
+          "Provide his own vehicle for site visits",
+          "Supervise two newly hired technicians"
+        ],
+        "answer": 1,
+        "explanation": "Mr. Varghese has no solar installation certificate, and the advertisement says candidates without one will complete a paid six-week training course after hiring. The option about repairing office lighting describes his current job, not the new one."
+      },
+      {
+        "question": "How much later than the advertised start date does Mr. Varghese hope to begin work?",
+        "options": [
+          "One week",
+          "Two weeks",
+          "Eleven days",
+          "Three weeks"
+        ],
+        "answer": 2,
+        "explanation": "The advertisement gives a start date of Monday, September 7, and Mr. Varghese asks to start on the Monday after Friday, September 18, which is September 21, two weeks later. \"Eleven days\" is the gap between September 7 and September 18, not his requested start date."
+      },
+      {
+        "question": "In the e-mail, the word \"committed\" in paragraph 3, line 1, is closest in meaning to",
+        "options": [
+          "permitted",
+          "reported",
+          "transferred",
+          "obligated"
+        ],
+        "answer": 4,
+        "explanation": "Being \"committed to a project\" until September 18 means Mr. Varghese is obligated to stay on it until then. \"permitted\" is wrong because it suggests he is merely allowed to finish, which would not explain why he needs a later start date."
+      }
+    ]
+  },
+  {
+    "id": "toeic_part7_043",
+    "passage_type": "double",
+    "passages": [
+      {
+        "passage_type": "announcement",
+        "passage": "Lakemont Home and Garden Expo - Exhibitor Announcement\nPosted October 2\n\nBecause of renovation work at the Lakemont Convention Hall, this year's expo, November 13 to 15, will be held in two buildings. Hall East will host furniture, lighting, and kitchenware exhibitors. Hall West will host garden equipment, plants, and outdoor building materials.\n\nExhibitor setup will take place on November 12 from 8:00 A.M. to 6:00 P.M. Hall West has no loading dock this year, so exhibitors there must unload at the north entrance and bring their goods in on hand carts, which will be provided.\n\nBooth fees remain unchanged. Exhibitors who wish to switch to a larger booth must contact the expo office by October 16. A free shuttle bus will run between the two halls every 15 minutes during opening hours."
+      },
+      {
+        "passage_type": "chat",
+        "passage": "Greenvale Planters - Team Chat, October 2\n\nRenata Silva [9:41 A.M.]\nDid everyone see the expo announcement? We're in Hall West this year.\n\nKwame Asante [9:43 A.M.]\nThat's going to be a problem. Our large stone planters weigh over 40 kilograms each.\n\nRenata Silva [9:44 A.M.]\nI know. I've asked the warehouse to pack them in smaller crates so we can move them on carts.\n\nJoon-ho Baek [9:46 A.M.]\nShould we still ask for the bigger booth? Last year we ran out of space by the second day.\n\nRenata Silva [9:47 A.M.]\nYes. Joon-ho, can you send the request this afternoon?\n\nJoon-ho Baek [9:48 A.M.]\nLeave it to me.\n\nKwame Asante [9:50 A.M.]\nThen I'll reserve the van for the 12th."
+      }
+    ],
+    "passage": "Lakemont Home and Garden Expo - Exhibitor Announcement\nPosted October 2\n\nBecause of renovation work at the Lakemont Convention Hall, this year's expo, November 13 to 15, will be held in two buildings. Hall East will host furniture, lighting, and kitchenware exhibitors. Hall West will host garden equipment, plants, and outdoor building materials.\n\nExhibitor setup will take place on November 12 from 8:00 A.M. to 6:00 P.M. Hall West has no loading dock this year, so exhibitors there must unload at the north entrance and bring their goods in on hand carts, which will be provided.\n\nBooth fees remain unchanged. Exhibitors who wish to switch to a larger booth must contact the expo office by October 16. A free shuttle bus will run between the two halls every 15 minutes during opening hours.\n\n* * *\n\nGreenvale Planters - Team Chat, October 2\n\nRenata Silva [9:41 A.M.]\nDid everyone see the expo announcement? We're in Hall West this year.\n\nKwame Asante [9:43 A.M.]\nThat's going to be a problem. Our large stone planters weigh over 40 kilograms each.\n\nRenata Silva [9:44 A.M.]\nI know. I've asked the warehouse to pack them in smaller crates so we can move them on carts.\n\nJoon-ho Baek [9:46 A.M.]\nShould we still ask for the bigger booth? Last year we ran out of space by the second day.\n\nRenata Silva [9:47 A.M.]\nYes. Joon-ho, can you send the request this afternoon?\n\nJoon-ho Baek [9:48 A.M.]\nLeave it to me.\n\nKwame Asante [9:50 A.M.]\nThen I'll reserve the van for the 12th.",
+    "questions": [
+      {
+        "question": "What is the main purpose of the announcement?",
+        "options": [
+          "To invite companies to apply for exhibition space",
+          "To report that the expo has been postponed",
+          "To describe arrangements affected by renovation work",
+          "To advertise a new shuttle bus service"
+        ],
+        "answer": 3,
+        "explanation": "The announcement explains that renovation work means the expo will use two halls and that Hall West has no loading dock this year. The option about the expo being postponed is wrong because the dates, November 13 to 15, are unchanged, and the shuttle bus is only one detail."
+      },
+      {
+        "question": "Why is Mr. Asante concerned about the planters?",
+        "options": [
+          "They will have to be moved in without a loading dock.",
+          "They are too large to fit in a standard booth.",
+          "They will not arrive until the expo has opened.",
+          "They are too heavy to carry on the shuttle bus."
+        ],
+        "answer": 1,
+        "explanation": "In the chat, Mr. Asante reacts to the news that the company is in Hall West by noting that the planters weigh over 40 kilograms, and the announcement says Hall West has no loading dock, so goods must be brought in on hand carts. The option about the shuttle bus is wrong because the bus carries people between the halls, not exhibitors' goods."
+      },
+      {
+        "question": "On what date will Mr. Asante most likely need the van?",
+        "options": [
+          "October 12",
+          "October 16",
+          "November 12",
+          "November 13"
+        ],
+        "answer": 3,
+        "explanation": "Mr. Asante says he will reserve the van for \"the 12th,\" and the announcement shows that exhibitor setup takes place on November 12. \"October 12\" is wrong because the chat is dated October 2 and nothing happens on that date, and \"November 13\" is the opening day, not the setup day."
+      },
+      {
+        "question": "At 9:48 A.M., what does Mr. Baek most likely mean when he writes, \"Leave it to me\"?",
+        "options": [
+          "He wants Ms. Silva to make the final decision.",
+          "He believes the deadline has already passed.",
+          "He will help pack the planters at the warehouse.",
+          "He will take care of the booth request."
+        ],
+        "answer": 4,
+        "explanation": "Ms. Silva has just asked Mr. Baek to send the request for a bigger booth that afternoon, and he replies that he will handle it. The option about packing the planters at the warehouse is wrong because Ms. Silva has already asked the warehouse to do that."
+      },
+      {
+        "question": "By what date must the expo office be contacted about Mr. Baek's request?",
+        "options": [
+          "October 2",
+          "October 16",
+          "November 12",
+          "November 15"
+        ],
+        "answer": 2,
+        "explanation": "Mr. Baek is asking for a bigger booth, and the announcement says exhibitors who want a larger booth must contact the expo office by October 16. \"October 2\" is the date of the announcement and the chat, and \"November 12\" is the setup day."
+      }
+    ]
+  },
+  {
+    "id": "toeic_part7_044",
+    "passage_type": "triple",
+    "passages": [
+      {
+        "passage_type": "web_page",
+        "passage": "Fennick Print Studio - Services and Pricing\n\nBusiness cards (500): $48\nTri-fold brochures (500): $95\nTri-fold brochures (1,000): $165\nVinyl banners (per square meter): $22\n\nStandard orders are ready in five business days. Rush service, for orders needed within two business days, adds 30 percent to the order price.\n\nDelivery is free for orders over $150 within the city limits. Smaller orders can be collected at our Pelham Street shop or delivered for a flat fee of $12.\n\nPlease upload print files in PDF format only. Files sent in other formats may delay production while our staff convert them."
+      },
+      {
+        "passage_type": "email",
+        "passage": "From: Haruto Ishikawa <h.ishikawa@bellreachdental.com>\nTo: orders@fennickprint.com\nDate: Monday, May 4\nSubject: Brochure order\n\nHello,\n\nOur clinic is opening a second location this week, and we would like 1,000 tri-fold brochures to hand out at the opening. I have attached the design our office manager prepared.\n\nThe opening event is on Wednesday afternoon. If the brochures can only be ready by then with rush service, please go ahead with it, as I am willing to pay the extra charge. Please deliver them to our new location at 18 Callow Road, which is inside the city limits.\n\nCould you also confirm whether you can match the blue in our logo? It appears slightly darker on screen than it did on our old printed materials.\n\nThank you,\nHaruto Ishikawa\nBellreach Dental"
+      },
+      {
+        "passage_type": "review",
+        "passage": "Review of Fennick Print Studio\nPosted by Haruto I., May 11\nRating: 4 out of 5\n\nI ordered brochures for the opening of our clinic's second location and needed them within two days. When I called to follow up on my email, the staff explained that they had an open slot on the press that afternoon, so the order could be finished in time without rush service. I paid only the standard price, which I appreciated.\n\nThe brochures arrived on Tuesday evening, a day before our event, and the paper quality is excellent. My only complaint is that our logo came out a shade lighter than we wanted, even though I had raised this point in advance. The staff also mentioned that converting our file from the format we sent took extra time, so I will follow their file instructions next time. Overall, I would use them again."
+      }
+    ],
+    "passage": "Fennick Print Studio - Services and Pricing\n\nBusiness cards (500): $48\nTri-fold brochures (500): $95\nTri-fold brochures (1,000): $165\nVinyl banners (per square meter): $22\n\nStandard orders are ready in five business days. Rush service, for orders needed within two business days, adds 30 percent to the order price.\n\nDelivery is free for orders over $150 within the city limits. Smaller orders can be collected at our Pelham Street shop or delivered for a flat fee of $12.\n\nPlease upload print files in PDF format only. Files sent in other formats may delay production while our staff convert them.\n\n* * *\n\nFrom: Haruto Ishikawa <h.ishikawa@bellreachdental.com>\nTo: orders@fennickprint.com\nDate: Monday, May 4\nSubject: Brochure order\n\nHello,\n\nOur clinic is opening a second location this week, and we would like 1,000 tri-fold brochures to hand out at the opening. I have attached the design our office manager prepared.\n\nThe opening event is on Wednesday afternoon. If the brochures can only be ready by then with rush service, please go ahead with it, as I am willing to pay the extra charge. Please deliver them to our new location at 18 Callow Road, which is inside the city limits.\n\nCould you also confirm whether you can match the blue in our logo? It appears slightly darker on screen than it did on our old printed materials.\n\nThank you,\nHaruto Ishikawa\nBellreach Dental\n\n* * *\n\nReview of Fennick Print Studio\nPosted by Haruto I., May 11\nRating: 4 out of 5\n\nI ordered brochures for the opening of our clinic's second location and needed them within two days. When I called to follow up on my email, the staff explained that they had an open slot on the press that afternoon, so the order could be finished in time without rush service. I paid only the standard price, which I appreciated.\n\nThe brochures arrived on Tuesday evening, a day before our event, and the paper quality is excellent. My only complaint is that our logo came out a shade lighter than we wanted, even though I had raised this point in advance. The staff also mentioned that converting our file from the format we sent took extra time, so I will follow their file instructions next time. Overall, I would use them again.",
+    "questions": [
+      {
+        "question": "Why did Mr. Ishikawa write the email?",
+        "options": [
+          "To complain about a previous print job",
+          "To ask for a refund on damaged brochures",
+          "To place an order for printed materials",
+          "To announce the opening date of a new clinic to customers"
+        ],
+        "answer": 3,
+        "explanation": "The email says the clinic would like 1,000 tri-fold brochures for its opening and attaches the design, so Mr. Ishikawa is placing an order. The option about complaining about a previous print job is wrong because the email does not mention any earlier order from Fennick Print Studio."
+      },
+      {
+        "question": "How much did Bellreach Dental most likely pay for its order?",
+        "options": [
+          "$95.00",
+          "$165.00",
+          "$177.00",
+          "$214.50"
+        ],
+        "answer": 2,
+        "explanation": "The web page lists 1,000 tri-fold brochures at $165 and offers free delivery for orders over $150 within the city; the email says the delivery address is inside the city limits, and the review says rush service was not needed, so only the standard price was paid. $214.50 would include the 30 percent rush charge, which the review says was not applied, and $177.00 wrongly adds the $12 delivery fee."
+      },
+      {
+        "question": "What is suggested about the file Mr. Ishikawa sent?",
+        "options": [
+          "It was not in PDF format.",
+          "It contained the wrong delivery address.",
+          "It was sent after the order deadline.",
+          "It was designed by the print studio."
+        ],
+        "answer": 1,
+        "explanation": "The web page accepts PDF files only and warns that other formats may delay production while staff convert them, and the review says the staff had to convert the file from the format Mr. Ishikawa sent. The option saying it was designed by the print studio is wrong because the email says the clinic's office manager prepared the design."
+      },
+      {
+        "question": "What is indicated about the color of the clinic's logo?",
+        "options": [
+          "It was printed darker than it appears on screen.",
+          "It was changed at the studio's suggestion.",
+          "It was printed exactly as Mr. Ishikawa had requested.",
+          "Mr. Ishikawa's concern about it was not fully resolved."
+        ],
+        "answer": 4,
+        "explanation": "In the email Mr. Ishikawa asks whether the studio can match the blue in the logo, and the review says the logo still came out a shade lighter even though he raised the point in advance. The option saying it was printed darker is wrong because the review says the result was lighter."
+      },
+      {
+        "question": "In the review, the word \"raised\" in the sentence beginning \"My only complaint\" is closest in meaning to",
+        "options": [
+          "lifted",
+          "mentioned",
+          "increased",
+          "grown"
+        ],
+        "answer": 2,
+        "explanation": "Raised this point in advance means Mr. Ishikawa brought up, or mentioned, the color issue earlier in his email. The choice increased is wrong because nothing was made larger; the word refers to bringing a topic into the discussion."
+      }
+    ]
+  },
+  {
+    "id": "toeic_part7_045",
+    "passage_type": "triple",
+    "passages": [
+      {
+        "passage_type": "advertisement",
+        "passage": "Saltgrove Culinary Workshops - Cook Together, Work Better\n\nLooking for a team activity that everyone will enjoy? Our chefs guide your group through a complete meal, and then everyone sits down to eat what they have made.\n\nWorkshops for teams\nPasta from Scratch (2 hours): $55 per person\nKnife Skills and Quick Sauces (2 hours): $60 per person\nHandmade Dumplings (3 hours): $70 per person, minimum 8 participants\n\nSessions run Tuesday to Thursday evenings and on Saturday afternoons. Saturday sessions carry an additional charge of $10 per person. Groups of 12 or more receive 10 percent off the total price.\n\nPlease tell us about allergies or dietary needs at least seven days before your workshop so that our chefs can adjust the ingredients. Book online at the Saltgrove website or call our events team."
+      },
+      {
+        "passage_type": "form",
+        "passage": "Saltgrove Culinary Workshops - Group Booking Form\n\nOrganization: Oakhurst Insurance Brokers\nContact name: Valentina Moreau\nPhone: 555-0127\nWorkshop: Handmade Dumplings\nPreferred date: Saturday, June 13\nNumber of participants: 10\nAllergies or dietary needs: Two participants do not eat meat.\nHow did you hear about us? A colleague recommended you.\nDate submitted: June 2"
+      },
+      {
+        "passage_type": "email",
+        "passage": "From: Teodor Vrana <events@saltgrove-kitchen.com>\nTo: Valentina Moreau\nDate: June 4\nSubject: Your dumpling workshop\n\nDear Ms. Moreau,\n\nThank you for booking with Saltgrove. As we discussed on the phone yesterday, I have increased your group from 10 to 12 participants, and the price has been adjusted accordingly. Your workshop on June 13 will be led by Chef Leilani Barbosa, who has taught our dumpling classes for six years.\n\nOur chefs will prepare a vegetable filling for the two participants you mentioned on the form. If either of the two new participants has any allergies or dietary needs, please let me know by June 6 so that we can plan for them.\n\nStreet parking near our studio is limited on Saturdays, so we suggest that your group use the public garage on Wren Street.\n\nBest regards,\nTeodor Vrana\nEvents Coordinator"
+      }
+    ],
+    "passage": "Saltgrove Culinary Workshops - Cook Together, Work Better\n\nLooking for a team activity that everyone will enjoy? Our chefs guide your group through a complete meal, and then everyone sits down to eat what they have made.\n\nWorkshops for teams\nPasta from Scratch (2 hours): $55 per person\nKnife Skills and Quick Sauces (2 hours): $60 per person\nHandmade Dumplings (3 hours): $70 per person, minimum 8 participants\n\nSessions run Tuesday to Thursday evenings and on Saturday afternoons. Saturday sessions carry an additional charge of $10 per person. Groups of 12 or more receive 10 percent off the total price.\n\nPlease tell us about allergies or dietary needs at least seven days before your workshop so that our chefs can adjust the ingredients. Book online at the Saltgrove website or call our events team.\n\n* * *\n\nSaltgrove Culinary Workshops - Group Booking Form\n\nOrganization: Oakhurst Insurance Brokers\nContact name: Valentina Moreau\nPhone: 555-0127\nWorkshop: Handmade Dumplings\nPreferred date: Saturday, June 13\nNumber of participants: 10\nAllergies or dietary needs: Two participants do not eat meat.\nHow did you hear about us? A colleague recommended you.\nDate submitted: June 2\n\n* * *\n\nFrom: Teodor Vrana <events@saltgrove-kitchen.com>\nTo: Valentina Moreau\nDate: June 4\nSubject: Your dumpling workshop\n\nDear Ms. Moreau,\n\nThank you for booking with Saltgrove. As we discussed on the phone yesterday, I have increased your group from 10 to 12 participants, and the price has been adjusted accordingly. Your workshop on June 13 will be led by Chef Leilani Barbosa, who has taught our dumpling classes for six years.\n\nOur chefs will prepare a vegetable filling for the two participants you mentioned on the form. If either of the two new participants has any allergies or dietary needs, please let me know by June 6 so that we can plan for them.\n\nStreet parking near our studio is limited on Saturdays, so we suggest that your group use the public garage on Wren Street.\n\nBest regards,\nTeodor Vrana\nEvents Coordinator",
+    "questions": [
+      {
+        "question": "What is stated about the Handmade Dumplings workshop?",
+        "options": [
+          "It requires a minimum number of participants.",
+          "It is the shortest workshop offered.",
+          "It is available only on weekday evenings.",
+          "It includes a recipe book to take home."
+        ],
+        "answer": 1,
+        "explanation": "The advertisement lists Handmade Dumplings with a minimum of 8 participants. The option about weekday evenings only is wrong because the advertisement says sessions also run on Saturday afternoons, and it is also the longest workshop, not the shortest."
+      },
+      {
+        "question": "How much will Oakhurst Insurance Brokers most likely be charged for the workshop?",
+        "options": [
+          "$700.00",
+          "$840.00",
+          "$864.00",
+          "$960.00"
+        ],
+        "answer": 3,
+        "explanation": "The form books Handmade Dumplings ($70 per person) on a Saturday, which adds $10 per person, and the email raises the group to 12, which qualifies for 10 percent off: 12 x $80 = $960, minus 10 percent, is $864. $960.00 forgets the group discount, and $700.00 uses the original 10 participants without the Saturday charge."
+      },
+      {
+        "question": "What is indicated about Ms. Moreau's booking form?",
+        "options": [
+          "It requested a weekday session.",
+          "It listed twelve participants.",
+          "It was submitted early enough for dietary requests.",
+          "It was completed by a colleague of Ms. Moreau."
+        ],
+        "answer": 3,
+        "explanation": "The advertisement asks for dietary needs at least seven days before the workshop, and the form, submitted on June 2 for a June 13 workshop, already lists the two participants who do not eat meat. The option about a weekday session is wrong because the form asks for Saturday, June 13."
+      },
+      {
+        "question": "Why most likely does Mr. Vrana ask Ms. Moreau to reply by June 6?",
+        "options": [
+          "It is the last day to change the number of participants.",
+          "It is the deadline for reporting dietary needs.",
+          "It is the date when payment is due.",
+          "It is the day Chef Barbosa returns from leave."
+        ],
+        "answer": 2,
+        "explanation": "The advertisement requires dietary needs at least seven days before a workshop, and June 6 is seven days before the June 13 session, so Mr. Vrana is applying that rule to the two new participants. The option about changing the number of participants is wrong because he has already increased the group and sets no deadline for further changes."
+      },
+      {
+        "question": "What does Mr. Vrana recommend?",
+        "options": [
+          "Parking in a public garage",
+          "Arriving before the class begins",
+          "Bringing aprons from the office",
+          "Booking a weekday session instead"
+        ],
+        "answer": 1,
+        "explanation": "The email suggests that the group use the public garage on Wren Street because street parking is limited on Saturdays. The option about arriving before the class begins is wrong because the email gives no advice about arrival times."
+      }
+    ]
+  },
+  {
+    "id": "toeic_part7_046",
+    "passage_type": "triple",
+    "passages": [
+      {
+        "passage_type": "schedule",
+        "passage": "Pellridge Components - Plant 2 Safety Training Day\nThursday, October 8\n\n8:30 - 9:30 A.M.     Fire Safety Refresher        Room A          Rosa Delgado\n9:45 - 10:45 A.M.    Forklift Operation           Loading Bay 3   Viktor Halme\n11:00 A.M. - 12:00 P.M.  First Aid Basics         Room A          Dr. Parisa Karimi\n12:00 - 1:00 P.M.    Lunch                        Cafeteria\n1:00 - 2:30 P.M.     Chemical Handling            Room B          Viktor Halme\n2:45 - 3:30 P.M.     Questions and Certificates   Room A          Gareth Owusu"
+      },
+      {
+        "passage_type": "memo",
+        "passage": "MEMO\nTo: All Plant 2 Employees\nFrom: Gareth Owusu, Plant Manager\nDate: October 1\nSubject: Safety Training Day, October 8\n\nProduction in Plant 2 will stop for the whole of Thursday, October 8, so that everyone can attend our annual safety training. The schedule is attached.\n\nAll employees must attend the fire safety and first aid sessions. The forklift session is only for employees who hold a current forklift license. The chemical handling session is required for staff on the Paint Line and in the Warehouse. Everyone else will spend the afternoon cleaning and organizing their work areas.\n\nPlease note that Room B is being repainted this week. Any session listed in Room B will take place in the cafeteria instead, once lunch has been cleared.\n\nEveryone who completes the required sessions will receive a certificate at the final session of the day."
+      },
+      {
+        "passage_type": "text_message",
+        "passage": "Text message from Viktor Halme to Gareth Owusu\nThursday, October 8, 9:05 A.M.\n\nGareth, my train is stuck outside Kelby station and I am about an hour behind, so I will miss my first session. Could Parisa and I swap our morning sessions? I should be at the plant by 10:40, and I can still do my afternoon session as planned. Sorry about this. - Viktor"
+      }
+    ],
+    "passage": "Pellridge Components - Plant 2 Safety Training Day\nThursday, October 8\n\n8:30 - 9:30 A.M.     Fire Safety Refresher        Room A          Rosa Delgado\n9:45 - 10:45 A.M.    Forklift Operation           Loading Bay 3   Viktor Halme\n11:00 A.M. - 12:00 P.M.  First Aid Basics         Room A          Dr. Parisa Karimi\n12:00 - 1:00 P.M.    Lunch                        Cafeteria\n1:00 - 2:30 P.M.     Chemical Handling            Room B          Viktor Halme\n2:45 - 3:30 P.M.     Questions and Certificates   Room A          Gareth Owusu\n\n* * *\n\nMEMO\nTo: All Plant 2 Employees\nFrom: Gareth Owusu, Plant Manager\nDate: October 1\nSubject: Safety Training Day, October 8\n\nProduction in Plant 2 will stop for the whole of Thursday, October 8, so that everyone can attend our annual safety training. The schedule is attached.\n\nAll employees must attend the fire safety and first aid sessions. The forklift session is only for employees who hold a current forklift license. The chemical handling session is required for staff on the Paint Line and in the Warehouse. Everyone else will spend the afternoon cleaning and organizing their work areas.\n\nPlease note that Room B is being repainted this week. Any session listed in Room B will take place in the cafeteria instead, once lunch has been cleared.\n\nEveryone who completes the required sessions will receive a certificate at the final session of the day.\n\n* * *\n\nText message from Viktor Halme to Gareth Owusu\nThursday, October 8, 9:05 A.M.\n\nGareth, my train is stuck outside Kelby station and I am about an hour behind, so I will miss my first session. Could Parisa and I swap our morning sessions? I should be at the plant by 10:40, and I can still do my afternoon session as planned. Sorry about this. - Viktor",
+    "questions": [
+      {
+        "question": "Where will the chemical handling session most likely be held?",
+        "options": [
+          "Room A",
+          "Room B",
+          "Loading Bay 3",
+          "The cafeteria"
+        ],
+        "answer": 4,
+        "explanation": "The schedule lists Chemical Handling in Room B, but the memo says Room B is being repainted and that any session listed there will take place in the cafeteria. Room B is therefore wrong, and Room A is used for other sessions such as fire safety."
+      },
+      {
+        "question": "According to the memo, what will employees who do not work on the Paint Line or in the Warehouse do after lunch?",
+        "options": [
+          "Attend the chemical handling session",
+          "Operate the production line",
+          "Clean and organize their work areas",
+          "Take the rest of the day off"
+        ],
+        "answer": 3,
+        "explanation": "The memo says chemical handling is required only for Paint Line and Warehouse staff and that everyone else will spend the afternoon cleaning and organizing their work areas. The option about operating the production line is wrong because the memo says production will stop for the whole day."
+      },
+      {
+        "question": "What does Mr. Halme suggest?",
+        "options": [
+          "Canceling the chemical handling session",
+          "Holding the forklift session at 11:00 A.M.",
+          "Asking Ms. Delgado to teach his class",
+          "Starting the training day an hour later"
+        ],
+        "answer": 2,
+        "explanation": "Mr. Halme asks to swap morning sessions with Parisa, and the schedule shows his Forklift Operation session at 9:45 and Dr. Parisa Karimi's First Aid Basics at 11:00, so the forklift session would move to 11:00 A.M. Canceling the chemical handling session is wrong because he says he can still do his afternoon session as planned."
+      },
+      {
+        "question": "What is suggested about Dr. Karimi?",
+        "options": [
+          "She will lead the forklift session.",
+          "She is traveling by train with Mr. Halme.",
+          "She will hand out the certificates.",
+          "She may be asked to start her session earlier than planned."
+        ],
+        "answer": 4,
+        "explanation": "The schedule shows Dr. Parisa Karimi teaching First Aid Basics at 11:00 A.M. and Mr. Halme teaching at 9:45, so the swap he proposes in his text would move her session earlier. The option about handing out certificates is wrong because the final session is led by Gareth Owusu."
+      },
+      {
+        "question": "Why did Mr. Halme send the text message?",
+        "options": [
+          "He expects to arrive later than planned.",
+          "He has lost his copy of the schedule.",
+          "He wants to cancel the chemical handling session.",
+          "He needs a larger room for his session."
+        ],
+        "answer": 1,
+        "explanation": "Mr. Halme writes that his train is stuck and he is about an hour behind, so he will miss his first session. The option about wanting to cancel the chemical handling session is wrong because he says he can still teach his afternoon session as planned."
+      }
+    ]
+  },
+  {
+    "id": "toeic_part7_047",
+    "passage_type": "triple",
+    "passages": [
+      {
+        "passage_type": "article",
+        "passage": "Evening Certificate Aims to Fill Refrigeration Jobs\nBy Mariam Qureshi, Dorrington Business Journal\n\nBrackenfield Technical Institute will launch an evening certificate in commercial refrigeration this autumn, responding to what local employers describe as a serious shortage of qualified technicians. Supermarkets, food warehouses and restaurants across the region rely on cooling systems that must run around the clock.\n\nThe twelve-week course begins on September 7 and meets on Tuesday and Thursday evenings. Tuition is $1,200 per student, and each student must also buy a $150 tool and textbook kit. Students who already hold the institute's Basic Electrical Safety certificate may skip the first module, which lowers their tuition by $200.\n\nTo encourage employers to train their own staff, the institute will reduce tuition by 20 percent for any company that enrolls three or more employees. The reduction does not apply to the kit.\n\n\"Most of our students will be people who already work in the industry,\" said program director Henrik Aasland. \"They cannot stop working for a year, so evening classes make sense for them.\""
+      },
+      {
+        "passage_type": "letter",
+        "passage": "August 12\n\nAdmissions Office\nBrackenfield Technical Institute\n40 Thistle Road\nDorrington\n\nDear Admissions Officer,\n\nAfter reading about your new evening certificate in commercial refrigeration, I would like to enroll three members of our maintenance staff at Greenmarsh Foods: Tomasz Wierzbicki, Amina Bellamy and Dov Halpern. This is the first time our company has sponsored employees at your institute.\n\nMs. Bellamy completed your Basic Electrical Safety certificate two years ago, and I have enclosed a copy. The other two have not taken any courses with you.\n\nOur stores close at 9:00 P.M., so we will release all three from their shifts early on Tuesday and Thursday evenings. Please send the invoice to me directly, as our company will pay all costs.\n\nSincerely,\nOdalys Carmona\nFacilities Manager, Greenmarsh Foods"
+      },
+      {
+        "passage_type": "invoice",
+        "passage": "Brackenfield Technical Institute\nInvoice No. BTI-0815\nDate: August 20\nBill to: Odalys Carmona, Greenmarsh Foods\n\nCommercial Refrigeration Certificate (starts September 7)\nTuition, 3 students at $1,200: $3,600.00\nEmployer discount (20% of tuition): -$720.00\nTool and textbook kits, 3 at $150: $450.00\nTotal due: $3,330.00\n\nPayment is due by September 1. Please contact the Finance Office at extension 214 with any questions."
+      }
+    ],
+    "passage": "Evening Certificate Aims to Fill Refrigeration Jobs\nBy Mariam Qureshi, Dorrington Business Journal\n\nBrackenfield Technical Institute will launch an evening certificate in commercial refrigeration this autumn, responding to what local employers describe as a serious shortage of qualified technicians. Supermarkets, food warehouses and restaurants across the region rely on cooling systems that must run around the clock.\n\nThe twelve-week course begins on September 7 and meets on Tuesday and Thursday evenings. Tuition is $1,200 per student, and each student must also buy a $150 tool and textbook kit. Students who already hold the institute's Basic Electrical Safety certificate may skip the first module, which lowers their tuition by $200.\n\nTo encourage employers to train their own staff, the institute will reduce tuition by 20 percent for any company that enrolls three or more employees. The reduction does not apply to the kit.\n\n\"Most of our students will be people who already work in the industry,\" said program director Henrik Aasland. \"They cannot stop working for a year, so evening classes make sense for them.\"\n\n* * *\n\nAugust 12\n\nAdmissions Office\nBrackenfield Technical Institute\n40 Thistle Road\nDorrington\n\nDear Admissions Officer,\n\nAfter reading about your new evening certificate in commercial refrigeration, I would like to enroll three members of our maintenance staff at Greenmarsh Foods: Tomasz Wierzbicki, Amina Bellamy and Dov Halpern. This is the first time our company has sponsored employees at your institute.\n\nMs. Bellamy completed your Basic Electrical Safety certificate two years ago, and I have enclosed a copy. The other two have not taken any courses with you.\n\nOur stores close at 9:00 P.M., so we will release all three from their shifts early on Tuesday and Thursday evenings. Please send the invoice to me directly, as our company will pay all costs.\n\nSincerely,\nOdalys Carmona\nFacilities Manager, Greenmarsh Foods\n\n* * *\n\nBrackenfield Technical Institute\nInvoice No. BTI-0815\nDate: August 20\nBill to: Odalys Carmona, Greenmarsh Foods\n\nCommercial Refrigeration Certificate (starts September 7)\nTuition, 3 students at $1,200: $3,600.00\nEmployer discount (20% of tuition): -$720.00\nTool and textbook kits, 3 at $150: $450.00\nTotal due: $3,330.00\n\nPayment is due by September 1. Please contact the Finance Office at extension 214 with any questions.",
+    "questions": [
+      {
+        "question": "What is the article mainly about?",
+        "options": [
+          "A new training program for technicians",
+          "A shortage of supermarkets in the region",
+          "The retirement of a program director",
+          "A company that repairs cooling systems"
+        ],
+        "answer": 1,
+        "explanation": "The article reports that Brackenfield Technical Institute will launch an evening certificate in commercial refrigeration to train technicians. The option about a shortage of supermarkets is wrong because the shortage described is of qualified technicians, and supermarkets are mentioned only as employers that need them."
+      },
+      {
+        "question": "According to the article, why are the classes held in the evening?",
+        "options": [
+          "The institute's workshops are busy during the day.",
+          "Employers asked for shorter courses.",
+          "Evening tuition is lower than daytime tuition.",
+          "Most students are expected to be working."
+        ],
+        "answer": 4,
+        "explanation": "Mr. Aasland says most students will already work in the industry and cannot stop working, so evening classes make sense for them. The option about lower evening tuition is wrong because the article gives only one tuition price and never compares it with daytime classes."
+      },
+      {
+        "question": "What is most likely true about Invoice No. BTI-0815?",
+        "options": [
+          "It applies the employer discount to the kits.",
+          "It lists the wrong number of students.",
+          "It does not reflect one student's earlier certificate.",
+          "It shows an incorrect course start date."
+        ],
+        "answer": 3,
+        "explanation": "The article says students who hold the Basic Electrical Safety certificate skip the first module and pay $200 less, and the letter says Ms. Bellamy holds that certificate and encloses a copy, yet the invoice charges the full $1,200 for all three students. The option about the kits is wrong because the invoice applies the 20 percent discount to tuition only and lists the kits at the full $150 each."
+      },
+      {
+        "question": "What is suggested about Greenmarsh Foods?",
+        "options": [
+          "It has sponsored students at the institute before.",
+          "It qualifies for the reduced tuition rate.",
+          "It wants its staff to attend weekend classes.",
+          "It plans to pay only part of the costs."
+        ],
+        "answer": 2,
+        "explanation": "The article offers 20 percent off tuition to any company that enrolls three or more employees, and Ms. Carmona's letter enrolls three staff members. The option about sponsoring students before is wrong because the letter says this is the first time the company has sponsored employees at the institute."
+      },
+      {
+        "question": "In the letter, the word \"release\" in the sentence beginning \"Our stores close\" is closest in meaning to",
+        "options": [
+          "allow to leave",
+          "publish",
+          "announce",
+          "drop"
+        ],
+        "answer": 1,
+        "explanation": "Ms. Carmona will release the three employees from their shifts early, meaning the company will allow them to leave work before the shift ends so they can attend class. The choice publish is wrong because nothing is being made public; the word is about letting people go."
+      }
+    ]
+  },
+  {
+    "id": "toeic_part7_048",
+    "passage_type": "triple",
+    "passages": [
+      {
+        "passage_type": "notice",
+        "passage": "NOTICE TO ALL TENANTS - Corbel Tower Elevator Upgrade\n\nBeginning Monday, March 2, the three elevators in Corbel Tower will be replaced one at a time with faster, more energy-efficient models. Only one elevator will be out of service at any point, so the building will remain fully accessible.\n\nPlease note that Elevator C is the only elevator large enough for furniture and bulky equipment. All deliveries of this kind must use Elevator C and must be booked through the management office at least 48 hours in advance. While Elevator C itself is being replaced, the building cannot accept such deliveries.\n\nWork will take place between 7:00 A.M. and 6:00 P.M. on weekdays. Some noise is expected on the floors nearest the machine room, which are floors 20 and 21.\n\nThe full schedule is posted in the lobby and is attached to this notice. Questions may be sent to Dmitri Sorokin, Building Manager."
+      },
+      {
+        "passage_type": "schedule",
+        "passage": "Corbel Tower Elevator Upgrade - Schedule\n\nPhase 1: March 2 to March 13 - Elevator A out of service\nPhase 2: March 16 to March 27 - Elevator B out of service\nPhase 3: March 30 to April 10 - Elevator C out of service\nFinal inspection: April 13 - All elevators in service by noon\n\nDates may change if parts arrive late. Tenants will be notified by email of any change at least five business days in advance."
+      },
+      {
+        "passage_type": "email",
+        "passage": "From: Lucia Benedetti <l.benedetti@haldaneprice.com>\nTo: Dmitri Sorokin\nDate: March 18\nSubject: Furniture delivery\n\nDear Mr. Sorokin,\n\nOur firm on the 14th floor is replacing the furniture in its two meeting rooms. The supplier has offered to deliver eight tables and twenty-four chairs on Thursday, April 2, and I would like to book Elevator C for that morning.\n\nI also wanted to let you know that the noise on our floor has been louder than I expected, particularly in the early afternoon. Is this likely to continue?\n\nThank you for your help.\n\nLucia Benedetti\nOffice Manager, Haldane and Price"
+      }
+    ],
+    "passage": "NOTICE TO ALL TENANTS - Corbel Tower Elevator Upgrade\n\nBeginning Monday, March 2, the three elevators in Corbel Tower will be replaced one at a time with faster, more energy-efficient models. Only one elevator will be out of service at any point, so the building will remain fully accessible.\n\nPlease note that Elevator C is the only elevator large enough for furniture and bulky equipment. All deliveries of this kind must use Elevator C and must be booked through the management office at least 48 hours in advance. While Elevator C itself is being replaced, the building cannot accept such deliveries.\n\nWork will take place between 7:00 A.M. and 6:00 P.M. on weekdays. Some noise is expected on the floors nearest the machine room, which are floors 20 and 21.\n\nThe full schedule is posted in the lobby and is attached to this notice. Questions may be sent to Dmitri Sorokin, Building Manager.\n\n* * *\n\nCorbel Tower Elevator Upgrade - Schedule\n\nPhase 1: March 2 to March 13 - Elevator A out of service\nPhase 2: March 16 to March 27 - Elevator B out of service\nPhase 3: March 30 to April 10 - Elevator C out of service\nFinal inspection: April 13 - All elevators in service by noon\n\nDates may change if parts arrive late. Tenants will be notified by email of any change at least five business days in advance.\n\n* * *\n\nFrom: Lucia Benedetti <l.benedetti@haldaneprice.com>\nTo: Dmitri Sorokin\nDate: March 18\nSubject: Furniture delivery\n\nDear Mr. Sorokin,\n\nOur firm on the 14th floor is replacing the furniture in its two meeting rooms. The supplier has offered to deliver eight tables and twenty-four chairs on Thursday, April 2, and I would like to book Elevator C for that morning.\n\nI also wanted to let you know that the noise on our floor has been louder than I expected, particularly in the early afternoon. Is this likely to continue?\n\nThank you for your help.\n\nLucia Benedetti\nOffice Manager, Haldane and Price",
+    "questions": [
+      {
+        "question": "What is the purpose of the notice?",
+        "options": [
+          "To announce new fees for deliveries",
+          "To explain why the building will close",
+          "To inform tenants about planned work on the elevators",
+          "To ask tenants to choose a contractor"
+        ],
+        "answer": 3,
+        "explanation": "The notice explains that the three elevators will be replaced one at a time beginning March 2. The option about the building closing is wrong because the notice says the building will remain fully accessible during the work."
+      },
+      {
+        "question": "Why will Ms. Benedetti's request most likely be declined?",
+        "options": [
+          "The elevator she needs will be out of service that day.",
+          "She did not book 48 hours in advance.",
+          "Deliveries are not allowed on Thursdays.",
+          "Her floor is too close to the machine room."
+        ],
+        "answer": 1,
+        "explanation": "The notice says furniture must go up in Elevator C and that no such deliveries are accepted while Elevator C is being replaced; the schedule shows Elevator C out of service from March 30 to April 10, and the email asks for April 2. The option about booking 48 hours in advance is wrong because she wrote on March 18, more than two weeks before the delivery."
+      },
+      {
+        "question": "What is suggested about the noise Ms. Benedetti mentions?",
+        "options": [
+          "It occurs outside the stated working hours.",
+          "It has been reported by several other tenants.",
+          "It affects a floor the notice did not identify as likely to be disturbed.",
+          "It will end when Phase 1 is complete."
+        ],
+        "answer": 3,
+        "explanation": "The notice expects noise on floors 20 and 21, near the machine room, but Ms. Benedetti's firm is on the 14th floor. The option about noise outside working hours is wrong because she says it is loudest in the early afternoon, which falls within the 7:00 A.M. to 6:00 P.M. work period."
+      },
+      {
+        "question": "According to the schedule, by what date should all elevators be back in service?",
+        "options": [
+          "March 30",
+          "April 2",
+          "April 10",
+          "April 13"
+        ],
+        "answer": 4,
+        "explanation": "The schedule says all elevators will be in service by noon on April 13, after the final inspection. April 10 is wrong because that is the last day Elevator C is out of service, before the inspection takes place."
+      },
+      {
+        "question": "Which elevator was out of service on the day Ms. Benedetti wrote her email?",
+        "options": [
+          "Elevator A",
+          "Elevator B",
+          "Elevator C",
+          "None of them"
+        ],
+        "answer": 2,
+        "explanation": "Ms. Benedetti wrote on March 18, which falls in Phase 2 (March 16 to March 27), when Elevator B is out of service. Elevator A is wrong because its phase ended on March 13."
+      }
+    ]
+  },
+  {
+    "id": "toeic_part7_049",
+    "passage_type": "triple",
+    "passages": [
+      {
+        "passage_type": "announcement",
+        "passage": "Eastward Packaging Forum - October 14 and 15, Harlow Exhibition Hall\n\nThe two-day forum brings together designers, engineers and buyers to discuss lighter materials, recycled content and new labeling rules.\n\nRegistration fees\nEarly registration (received by August 31): $320\nStandard registration (from September 1): $395\nMembers of the Sustainable Packaging Guild receive $50 off either rate.\n\nOptional workshop: On the afternoon of October 15, consultant Thandiwe Mabaso will lead a hands-on workshop on testing recycled board. The workshop costs an additional $85 and is limited to 30 participants, who will be accepted in the order their registrations are received.\n\nLunch is provided on both days. Hotel rooms near the hall are available at a reduced rate until September 20 by quoting the code EPF27."
+      },
+      {
+        "passage_type": "form",
+        "passage": "Eastward Packaging Forum - Registration Form\n\nName: Ji-woo Han\nCompany: Brisdale Box and Carton\nJob title: Packaging Engineer\nGuild member: Yes (Member No. 4471)\nOptional workshop (October 15): Yes\nDietary requirements: None\nDate submitted: September 3\n\nPayment will be charged to the card on file once your registration has been reviewed."
+      },
+      {
+        "passage_type": "email",
+        "passage": "From: Registration Office <register@eastwardforum.org>\nTo: Ji-woo Han\nDate: September 5\nSubject: Your registration\n\nDear Ms. Han,\n\nThank you for registering for the Eastward Packaging Forum. Your place at the main event is confirmed.\n\nUnfortunately, the optional workshop reached its limit on September 2, so we were unable to add you to it. We have placed you on a waiting list, and you will not be charged for the workshop unless a place becomes available. The card on file has been charged for your registration only.\n\nPlease note that the hotel rate mentioned in our announcement is still available. If you plan to stay nearby, we recommend booking soon.\n\nKind regards,\nEsteban Montalvo\nRegistration Office"
+      }
+    ],
+    "passage": "Eastward Packaging Forum - October 14 and 15, Harlow Exhibition Hall\n\nThe two-day forum brings together designers, engineers and buyers to discuss lighter materials, recycled content and new labeling rules.\n\nRegistration fees\nEarly registration (received by August 31): $320\nStandard registration (from September 1): $395\nMembers of the Sustainable Packaging Guild receive $50 off either rate.\n\nOptional workshop: On the afternoon of October 15, consultant Thandiwe Mabaso will lead a hands-on workshop on testing recycled board. The workshop costs an additional $85 and is limited to 30 participants, who will be accepted in the order their registrations are received.\n\nLunch is provided on both days. Hotel rooms near the hall are available at a reduced rate until September 20 by quoting the code EPF27.\n\n* * *\n\nEastward Packaging Forum - Registration Form\n\nName: Ji-woo Han\nCompany: Brisdale Box and Carton\nJob title: Packaging Engineer\nGuild member: Yes (Member No. 4471)\nOptional workshop (October 15): Yes\nDietary requirements: None\nDate submitted: September 3\n\nPayment will be charged to the card on file once your registration has been reviewed.\n\n* * *\n\nFrom: Registration Office <register@eastwardforum.org>\nTo: Ji-woo Han\nDate: September 5\nSubject: Your registration\n\nDear Ms. Han,\n\nThank you for registering for the Eastward Packaging Forum. Your place at the main event is confirmed.\n\nUnfortunately, the optional workshop reached its limit on September 2, so we were unable to add you to it. We have placed you on a waiting list, and you will not be charged for the workshop unless a place becomes available. The card on file has been charged for your registration only.\n\nPlease note that the hotel rate mentioned in our announcement is still available. If you plan to stay nearby, we recommend booking soon.\n\nKind regards,\nEsteban Montalvo\nRegistration Office",
+    "questions": [
+      {
+        "question": "What is NOT mentioned in the announcement as being offered to forum participants?",
+        "options": [
+          "Lunch on both days",
+          "A workshop on testing recycled board",
+          "Reduced hotel rates",
+          "Free parking near the hall"
+        ],
+        "answer": 4,
+        "explanation": "The announcement mentions lunch on both days, the workshop on testing recycled board and reduced hotel rates with the code EPF27, but it says nothing about parking. Lunch on both days is wrong as an answer because the last paragraph states that lunch is provided."
+      },
+      {
+        "question": "How much was Ms. Han most likely charged?",
+        "options": [
+          "$270.00",
+          "$320.00",
+          "$345.00",
+          "$430.00"
+        ],
+        "answer": 3,
+        "explanation": "The form was submitted on September 3, so the standard rate of $395 applies, and as a guild member Ms. Han receives $50 off; the email says the card was charged for registration only, not the workshop. $270.00 wrongly uses the early rate, and $430.00 wrongly adds the $85 workshop fee."
+      },
+      {
+        "question": "Why was Ms. Han not added to the workshop?",
+        "options": [
+          "Her registration arrived after the workshop was full.",
+          "She is not a member of the guild.",
+          "She did not agree to pay the additional fee.",
+          "The workshop was canceled."
+        ],
+        "answer": 1,
+        "explanation": "The email says the workshop reached its limit on September 2, and the form shows Ms. Han submitted her registration on September 3. The option saying she is not a guild member is wrong because the form lists her membership number."
+      },
+      {
+        "question": "What does Mr. Montalvo recommend that Ms. Han do?",
+        "options": [
+          "Register for next year's forum",
+          "Contact the workshop leader directly",
+          "Pay the workshop fee in advance",
+          "Reserve a hotel room soon"
+        ],
+        "answer": 4,
+        "explanation": "Mr. Montalvo writes that the hotel rate is still available and recommends booking soon. The option about paying the workshop fee in advance is wrong because he says she will not be charged unless a place becomes available."
+      },
+      {
+        "question": "In the announcement, the word \"quoting\" in the last paragraph is closest in meaning to",
+        "options": [
+          "pricing",
+          "mentioning",
+          "copying",
+          "printing"
+        ],
+        "answer": 2,
+        "explanation": "Rooms are available at a reduced rate by quoting the code EPF27, which means giving or mentioning the code when booking. The choice pricing is wrong because the guest does not set a price; the code is simply stated to the hotel."
+      }
+    ]
+  },
+  {
+    "id": "toeic_part7_050",
+    "passage_type": "triple",
+    "passages": [
+      {
+        "passage_type": "report",
+        "passage": "Larkspur Home - Customer Support Survey, Second Quarter\nPrepared by Anika Bauer, Quality Team\n\nResponses received: 1,240\n\nSatisfaction by contact method\nPhone: 82 percent satisfied\nLive chat: 74 percent satisfied\nEmail: 61 percent satisfied\n\nAverage waiting time\nPhone: 6 minutes\nLive chat: 2 minutes\nEmail: 31 hours before first reply\n\nMost frequent complaint: customers who wrote about damaged deliveries waited too long for a replacement to be arranged. Customers rated the knowledge of our staff highly across all three methods."
+      },
+      {
+        "passage_type": "memo",
+        "passage": "MEMO\nTo: Customer Support Staff\nFrom: Rohan Iyer, Support Manager\nDate: July 8\nRe: Changes following the survey\n\nThank you for your hard work last quarter. The survey results are attached, and overall they are encouraging. However, the contact method with the lowest satisfaction score clearly needs attention.\n\nStarting July 20, four members of the phone team will move to that method for three months. Their goal will be to send a first reply within eight hours. In addition, any message about damaged goods will be flagged automatically and answered first.\n\nI will ask for volunteers before assigning anyone. If you are interested, please reply to me by July 13. Training for the new role will take place on July 16 and 17."
+      },
+      {
+        "passage_type": "email",
+        "passage": "From: Folake Ogunleye\nTo: Rohan Iyer\nDate: July 10\nSubject: Volunteering\n\nHi Rohan,\n\nI would like to volunteer for the new assignment. Before joining the phone team here, I spent two years answering customer messages in writing at my previous job, so I think I could help the team reach the new target quickly.\n\nOne question: I am already scheduled to take leave on July 17. Could I attend the first day of training and catch up on the second day's material afterward?\n\nBest,\nFolake"
+      }
+    ],
+    "passage": "Larkspur Home - Customer Support Survey, Second Quarter\nPrepared by Anika Bauer, Quality Team\n\nResponses received: 1,240\n\nSatisfaction by contact method\nPhone: 82 percent satisfied\nLive chat: 74 percent satisfied\nEmail: 61 percent satisfied\n\nAverage waiting time\nPhone: 6 minutes\nLive chat: 2 minutes\nEmail: 31 hours before first reply\n\nMost frequent complaint: customers who wrote about damaged deliveries waited too long for a replacement to be arranged. Customers rated the knowledge of our staff highly across all three methods.\n\n* * *\n\nMEMO\nTo: Customer Support Staff\nFrom: Rohan Iyer, Support Manager\nDate: July 8\nRe: Changes following the survey\n\nThank you for your hard work last quarter. The survey results are attached, and overall they are encouraging. However, the contact method with the lowest satisfaction score clearly needs attention.\n\nStarting July 20, four members of the phone team will move to that method for three months. Their goal will be to send a first reply within eight hours. In addition, any message about damaged goods will be flagged automatically and answered first.\n\nI will ask for volunteers before assigning anyone. If you are interested, please reply to me by July 13. Training for the new role will take place on July 16 and 17.\n\n* * *\n\nFrom: Folake Ogunleye\nTo: Rohan Iyer\nDate: July 10\nSubject: Volunteering\n\nHi Rohan,\n\nI would like to volunteer for the new assignment. Before joining the phone team here, I spent two years answering customer messages in writing at my previous job, so I think I could help the team reach the new target quickly.\n\nOne question: I am already scheduled to take leave on July 17. Could I attend the first day of training and catch up on the second day's material afterward?\n\nBest,\nFolake",
+    "questions": [
+      {
+        "question": "Which contact method will four members of the phone team move to?",
+        "options": [
+          "Phone",
+          "Live chat",
+          "Email",
+          "Social media"
+        ],
+        "answer": 3,
+        "explanation": "The memo says staff will move to the method with the lowest satisfaction score, and the report shows email at 61 percent, below phone and live chat. Live chat is wrong because its 74 percent score is higher than the email score."
+      },
+      {
+        "question": "What is the current average waiting time for the contact method that Mr. Iyer says needs attention?",
+        "options": [
+          "2 minutes",
+          "6 minutes",
+          "8 hours",
+          "31 hours"
+        ],
+        "answer": 4,
+        "explanation": "The method needing attention is email, and the report gives an average of 31 hours before a first reply. 8 hours is wrong because that is the new target in the memo, not the current waiting time."
+      },
+      {
+        "question": "According to the report, what did customers rate highly for all contact methods?",
+        "options": [
+          "The knowledge of the staff",
+          "The speed of replies",
+          "The quality of the products",
+          "The ease of returning items"
+        ],
+        "answer": 1,
+        "explanation": "The report says customers rated the knowledge of the staff highly across all three methods. The speed of replies is wrong because the report shows long waits, especially for email, and the main complaint is about waiting too long."
+      },
+      {
+        "question": "What problem does Ms. Ogunleye mention?",
+        "options": [
+          "She missed the deadline to volunteer.",
+          "She has no experience writing to customers.",
+          "She cannot attend one of the training days.",
+          "She would prefer to stay on the phone team."
+        ],
+        "answer": 3,
+        "explanation": "The memo schedules training on July 16 and 17, and Ms. Ogunleye says she is taking leave on July 17. The option about missing the deadline is wrong because she wrote on July 10, before the July 13 deadline in the memo."
+      },
+      {
+        "question": "What does Ms. Ogunleye say about her previous job?",
+        "options": [
+          "She answered customer messages in writing.",
+          "She worked on a phone team.",
+          "She trained new support staff.",
+          "She handled damaged deliveries."
+        ],
+        "answer": 1,
+        "explanation": "Ms. Ogunleye says she spent two years answering customer messages in writing at her previous job. The option about a phone team is wrong because she joined the phone team at her current company, not at her previous job."
+      }
+    ]
+  },
+  {
+    "id": "toeic_part7_051",
+    "passage_type": "triple",
+    "passages": [
+      {
+        "passage_type": "web_page",
+        "passage": "Juniper Lane Catering - Office Lunch Packages\n\nGarden Box (sandwich, salad, fruit): $14 per person\nDeli Platter (assorted sandwiches and sides on shared trays): $16 per person\nHot Buffet (two main dishes, rice, vegetables, dessert): $22 per person, minimum order of 20 people\n\nDelivery is $25 for orders of fewer than 30 people and free for larger orders. All prices include plates, napkins and cutlery.\n\nChanges to the number of guests can be made free of charge up to 24 hours before delivery. Later changes cannot be accepted, and the original order will be charged in full.\n\nTo place an order, call 555-0148 or use the order form on this page."
+      },
+      {
+        "passage_type": "invoice",
+        "passage": "Juniper Lane Catering\nInvoice 7730\nCustomer: Tidemark Architecture, attn. Babatunde Bakare\nDelivery: Wednesday, November 11, 12:00 P.M.\n\nHot Buffet x 25 guests: $550.00\nDelivery: $25.00\nTotal: $575.00\n\nThank you for your order. Payment is due within 14 days."
+      },
+      {
+        "passage_type": "email",
+        "passage": "From: Babatunde Bakare <b.bakare@tidemarkarch.com>\nTo: orders@juniperlanecatering.com\nDate: November 13\nSubject: Invoice 7730\n\nHello,\n\nThank you for Wednesday's lunch. The food was excellent, and several of our clients asked for your details.\n\nHowever, I believe there is a mistake on the invoice. On Monday morning, I called your office and reduced our order to 21 guests because several people could not attend. The person I spoke to, Mei-Lin, confirmed the change, and only 21 portions were delivered.\n\nCould you please send a corrected invoice? Our accounts team will pay it as soon as it arrives.\n\nRegards,\nBabatunde Bakare\nOffice Coordinator, Tidemark Architecture"
+      }
+    ],
+    "passage": "Juniper Lane Catering - Office Lunch Packages\n\nGarden Box (sandwich, salad, fruit): $14 per person\nDeli Platter (assorted sandwiches and sides on shared trays): $16 per person\nHot Buffet (two main dishes, rice, vegetables, dessert): $22 per person, minimum order of 20 people\n\nDelivery is $25 for orders of fewer than 30 people and free for larger orders. All prices include plates, napkins and cutlery.\n\nChanges to the number of guests can be made free of charge up to 24 hours before delivery. Later changes cannot be accepted, and the original order will be charged in full.\n\nTo place an order, call 555-0148 or use the order form on this page.\n\n* * *\n\nJuniper Lane Catering\nInvoice 7730\nCustomer: Tidemark Architecture, attn. Babatunde Bakare\nDelivery: Wednesday, November 11, 12:00 P.M.\n\nHot Buffet x 25 guests: $550.00\nDelivery: $25.00\nTotal: $575.00\n\nThank you for your order. Payment is due within 14 days.\n\n* * *\n\nFrom: Babatunde Bakare <b.bakare@tidemarkarch.com>\nTo: orders@juniperlanecatering.com\nDate: November 13\nSubject: Invoice 7730\n\nHello,\n\nThank you for Wednesday's lunch. The food was excellent, and several of our clients asked for your details.\n\nHowever, I believe there is a mistake on the invoice. On Monday morning, I called your office and reduced our order to 21 guests because several people could not attend. The person I spoke to, Mei-Lin, confirmed the change, and only 21 portions were delivered.\n\nCould you please send a corrected invoice? Our accounts team will pay it as soon as it arrives.\n\nRegards,\nBabatunde Bakare\nOffice Coordinator, Tidemark Architecture",
+    "questions": [
+      {
+        "question": "What is indicated about the Hot Buffet?",
+        "options": [
+          "It is the least expensive package.",
+          "It is always delivered free of charge.",
+          "It must be ordered for at least 20 people.",
+          "It does not include dessert."
+        ],
+        "answer": 3,
+        "explanation": "The web page lists the Hot Buffet at $22 per person with a minimum order of 20 people. The option about the least expensive package is wrong because the Garden Box, at $14, costs less, and dessert is listed as part of the buffet."
+      },
+      {
+        "question": "What amount should the corrected invoice most likely show?",
+        "options": [
+          "$462.00",
+          "$487.00",
+          "$550.00",
+          "$575.00"
+        ],
+        "answer": 2,
+        "explanation": "Mr. Bakare reduced the order to 21 guests on Monday for a Wednesday delivery, more than 24 hours ahead, so the change should count. At $22 per person the buffet costs $462, and because 21 is fewer than 30 guests the $25 delivery charge still applies, giving $487. $462.00 is wrong because it leaves out the delivery charge, and $575.00 is the original total for 25 guests."
+      },
+      {
+        "question": "Why should Mr. Bakare's change have been accepted?",
+        "options": [
+          "The order was for more than 30 people.",
+          "It was requested in writing.",
+          "It was approved by a manager.",
+          "It was made more than 24 hours before delivery."
+        ],
+        "answer": 4,
+        "explanation": "The web page allows free changes up to 24 hours before delivery, and Mr. Bakare made his change on Monday morning for a Wednesday delivery. The option saying it was requested in writing is wrong because he says he called the office."
+      },
+      {
+        "question": "What is suggested about the lunch on November 11?",
+        "options": [
+          "Some guests were interested in hiring the caterer.",
+          "It was delivered late.",
+          "It included fewer dishes than ordered.",
+          "It was held at a client's office."
+        ],
+        "answer": 1,
+        "explanation": "Mr. Bakare writes that several of the clients asked for the caterer's details, which suggests they may want to use its services. The option about fewer dishes is wrong because he praises the food and says the 21 portions he requested were delivered."
+      },
+      {
+        "question": "Why was Tidemark Architecture charged for delivery?",
+        "options": [
+          "The lunch was delivered at noon.",
+          "The order was for fewer than 30 people.",
+          "The office is outside the delivery area.",
+          "Plates and cutlery were requested."
+        ],
+        "answer": 2,
+        "explanation": "The web page says delivery costs $25 for orders of fewer than 30 people, and the invoice shows 25 guests. The option about plates and cutlery is wrong because the web page says these are included in all prices."
+      }
+    ]
+  },
+  {
+    "id": "toeic_part7_052",
+    "passage_type": "triple",
+    "passages": [
+      {
+        "passage_type": "advertisement",
+        "passage": "Kelvara DW-500 Dishwasher\n\nQuiet enough for open-plan kitchens, the DW-500 runs at just 42 decibels and uses up to 30 percent less water than our previous model. Its third rack holds cutlery and small cups, leaving more room below for pots and pans.\n\nEvery DW-500 comes with a two-year warranty covering parts and labor. Register your dishwasher within 30 days of purchase and we will extend the warranty to five years at no extra charge. Registration can be completed online on the Kelvara website or by returning the card packed with your dishwasher.\n\nAvailable now from appliance retailers nationwide. Installation is offered by most retailers for an additional fee."
+      },
+      {
+        "passage_type": "form",
+        "passage": "Kelvara Product Registration Card\n\nModel: DW-500\nSerial number: K5-0938824\nOwner name: Lorenz Engel\nAddress: 22 Aspen Row, Fairhaven\nDate of purchase: February 2\nPlace of purchase: Corrie Appliance Centre\nProfessionally installed? Yes\nDate completed: March 14\n\nPlease return this card in the postage-paid envelope provided."
+      },
+      {
+        "passage_type": "letter",
+        "passage": "Kelvara Home Appliances\nCustomer Care Department\n\nAugust 19\n\nMr. Lorenz Engel\n22 Aspen Row\nFairhaven\n\nDear Mr. Engel,\n\nThank you for contacting us about the drain pump in your DW-500 dishwasher. I am sorry to hear that the machine stopped draining after only six months.\n\nOur records show that your dishwasher is covered by the standard warranty. A technician from our service partner, Brennan Repairs, will therefore replace the pump at no charge. The technician will call you within three business days to arrange a visit.\n\nPlease keep this letter, as the technician will ask to see the reference number below. If you have further questions, you may reach our Customer Care team at 555-0170 on weekdays.\n\nReference: KC-55120\n\nSincerely,\nPaloma Arriaga\nCustomer Care Advisor"
+      }
+    ],
+    "passage": "Kelvara DW-500 Dishwasher\n\nQuiet enough for open-plan kitchens, the DW-500 runs at just 42 decibels and uses up to 30 percent less water than our previous model. Its third rack holds cutlery and small cups, leaving more room below for pots and pans.\n\nEvery DW-500 comes with a two-year warranty covering parts and labor. Register your dishwasher within 30 days of purchase and we will extend the warranty to five years at no extra charge. Registration can be completed online on the Kelvara website or by returning the card packed with your dishwasher.\n\nAvailable now from appliance retailers nationwide. Installation is offered by most retailers for an additional fee.\n\n* * *\n\nKelvara Product Registration Card\n\nModel: DW-500\nSerial number: K5-0938824\nOwner name: Lorenz Engel\nAddress: 22 Aspen Row, Fairhaven\nDate of purchase: February 2\nPlace of purchase: Corrie Appliance Centre\nProfessionally installed? Yes\nDate completed: March 14\n\nPlease return this card in the postage-paid envelope provided.\n\n* * *\n\nKelvara Home Appliances\nCustomer Care Department\n\nAugust 19\n\nMr. Lorenz Engel\n22 Aspen Row\nFairhaven\n\nDear Mr. Engel,\n\nThank you for contacting us about the drain pump in your DW-500 dishwasher. I am sorry to hear that the machine stopped draining after only six months.\n\nOur records show that your dishwasher is covered by the standard warranty. A technician from our service partner, Brennan Repairs, will therefore replace the pump at no charge. The technician will call you within three business days to arrange a visit.\n\nPlease keep this letter, as the technician will ask to see the reference number below. If you have further questions, you may reach our Customer Care team at 555-0170 on weekdays.\n\nReference: KC-55120\n\nSincerely,\nPaloma Arriaga\nCustomer Care Advisor",
+    "questions": [
+      {
+        "question": "What is NOT mentioned as a feature of the DW-500?",
+        "options": [
+          "A third rack for small items",
+          "A low noise level",
+          "A built-in water softener",
+          "Reduced water use"
+        ],
+        "answer": 3,
+        "explanation": "The advertisement mentions the 42-decibel noise level, 30 percent less water use and the third rack for cutlery and small cups, but not a water softener. A third rack for small items is wrong as an answer because the advertisement describes it directly."
+      },
+      {
+        "question": "Why is Mr. Engel's dishwasher covered only by the standard warranty?",
+        "options": [
+          "He registered it more than 30 days after buying it.",
+          "It was not professionally installed.",
+          "It was bought from an unauthorized store.",
+          "He registered it by mail instead of online."
+        ],
+        "answer": 1,
+        "explanation": "The advertisement extends the warranty to five years only if the dishwasher is registered within 30 days of purchase; the card shows a purchase on February 2 and registration completed on March 14, 40 days later, and the letter confirms that only the standard warranty applies. The option about installation is wrong because the card says it was professionally installed, and installation is not a condition of the warranty."
+      },
+      {
+        "question": "According to the letter, what will happen within three business days?",
+        "options": [
+          "A new dishwasher will be delivered.",
+          "Mr. Engel will receive a refund.",
+          "A replacement pump will be mailed to him.",
+          "A technician will contact Mr. Engel."
+        ],
+        "answer": 4,
+        "explanation": "The letter says a technician from Brennan Repairs will call Mr. Engel within three business days to arrange a visit. The option about a pump being mailed is wrong because the technician will replace the pump during the visit."
+      },
+      {
+        "question": "If Mr. Engel's dishwasher needs a repair three years after purchase, what will most likely be true?",
+        "options": [
+          "He will have to pay for the repair.",
+          "Brennan Repairs will replace the whole machine.",
+          "The repair will be free of charge.",
+          "The warranty will be extended automatically."
+        ],
+        "answer": 1,
+        "explanation": "The advertisement says the standard warranty lasts two years, and the letter says Mr. Engel's dishwasher has only that standard coverage, so a repair after three years would not be covered. The option saying the repair will be free is wrong because coverage beyond two years applies only to dishwashers registered for the five-year warranty."
+      },
+      {
+        "question": "In the letter, the word \"arrange\" in the sentence beginning \"The technician will call you\" is closest in meaning to",
+        "options": [
+          "decorate",
+          "schedule",
+          "sort",
+          "adjust"
+        ],
+        "answer": 2,
+        "explanation": "The technician will call to arrange a visit, meaning to set a date and time for it, so schedule fits. The choice sort is wrong because nothing is being put in order or grouped; the call is about choosing when the visit happens."
+      }
+    ]
+  },
+  {
+    "id": "toeic_part7_053",
+    "passage_type": "triple",
+    "passages": [
+      {
+        "passage_type": "web_page",
+        "passage": "Halcyon Bay Ferries - Port Ellery to Corran Island\n\nWeekday departures from Port Ellery: 7:15 A.M., 10:30 A.M., 2:45 P.M., 6:00 P.M.\nWeekday departures from Corran Island: 8:40 A.M., 12:00 P.M., 4:15 P.M., 7:30 P.M.\nEach crossing takes 70 minutes.\n\nFares (one way)\nAdult foot passenger: $18\nCar and driver: $64\nEach additional passenger in a car: $12\n\nBusiness travelers with a Halcyon Commuter Card pay 25 percent less on all fares. Cards are issued at the Port Ellery ticket office only.\n\nVehicles must check in at least 30 minutes before departure. Foot passengers may board until 10 minutes before departure."
+      },
+      {
+        "passage_type": "email",
+        "passage": "From: Ragnhild Dahl\nTo: Pieter Vosloo\nDate: June 22\nSubject: Corran Island visit\n\nHi Pieter,\n\nThanks for agreeing to visit the Corran Island hotel on Thursday to look at their kitchen equipment. The hotel's manager, Mr. Rautio, can meet you at 1:00 P.M. and will need about two hours. The hotel is a ten-minute walk from the ferry terminal, so you will not need a car on the island.\n\nPlease take the latest ferry that still gets you there in time for the meeting, and come back the same day. You can use my Commuter Card, which I will leave at the front desk for you. Keep your receipts for the expense report.\n\nRagnhild"
+      },
+      {
+        "passage_type": "text_message",
+        "passage": "Text message from Pieter Vosloo to Ragnhild Dahl\nThursday, 10:41 A.M.\n\nRagnhild, I missed the boat I planned to take because of an accident on the coast road. I am at the terminal now and will get the next one. I have called Mr. Rautio, and he has agreed to move our meeting to 4:30 P.M. I will still get back to the mainland tonight."
+      }
+    ],
+    "passage": "Halcyon Bay Ferries - Port Ellery to Corran Island\n\nWeekday departures from Port Ellery: 7:15 A.M., 10:30 A.M., 2:45 P.M., 6:00 P.M.\nWeekday departures from Corran Island: 8:40 A.M., 12:00 P.M., 4:15 P.M., 7:30 P.M.\nEach crossing takes 70 minutes.\n\nFares (one way)\nAdult foot passenger: $18\nCar and driver: $64\nEach additional passenger in a car: $12\n\nBusiness travelers with a Halcyon Commuter Card pay 25 percent less on all fares. Cards are issued at the Port Ellery ticket office only.\n\nVehicles must check in at least 30 minutes before departure. Foot passengers may board until 10 minutes before departure.\n\n* * *\n\nFrom: Ragnhild Dahl\nTo: Pieter Vosloo\nDate: June 22\nSubject: Corran Island visit\n\nHi Pieter,\n\nThanks for agreeing to visit the Corran Island hotel on Thursday to look at their kitchen equipment. The hotel's manager, Mr. Rautio, can meet you at 1:00 P.M. and will need about two hours. The hotel is a ten-minute walk from the ferry terminal, so you will not need a car on the island.\n\nPlease take the latest ferry that still gets you there in time for the meeting, and come back the same day. You can use my Commuter Card, which I will leave at the front desk for you. Keep your receipts for the expense report.\n\nRagnhild\n\n* * *\n\nText message from Pieter Vosloo to Ragnhild Dahl\nThursday, 10:41 A.M.\n\nRagnhild, I missed the boat I planned to take because of an accident on the coast road. I am at the terminal now and will get the next one. I have called Mr. Rautio, and he has agreed to move our meeting to 4:30 P.M. I will still get back to the mainland tonight.",
+    "questions": [
+      {
+        "question": "What is the purpose of Mr. Vosloo's trip?",
+        "options": [
+          "To interview a new hotel manager",
+          "To book rooms for a conference",
+          "To deliver kitchen supplies",
+          "To inspect equipment at a hotel"
+        ],
+        "answer": 4,
+        "explanation": "Ms. Dahl thanks Mr. Vosloo for agreeing to visit the hotel to look at its kitchen equipment. The option about delivering kitchen supplies is wrong because he is going to look at existing equipment, not bring anything to the hotel."
+      },
+      {
+        "question": "How much will Mr. Vosloo most likely pay for each one-way ticket?",
+        "options": [
+          "$12.00",
+          "$13.50",
+          "$18.00",
+          "$48.00"
+        ],
+        "answer": 2,
+        "explanation": "Ms. Dahl says he will not need a car and lends him her Commuter Card, and the web page gives an $18 adult foot passenger fare with 25 percent off for cardholders, which is $13.50. $18.00 is wrong because it ignores the card discount, and $48.00 is the discounted fare for a car and driver."
+      },
+      {
+        "question": "Why did Mr. Vosloo miss his ferry?",
+        "options": [
+          "He went to the wrong terminal.",
+          "He was delayed by a road accident.",
+          "The ferry left earlier than scheduled.",
+          "He forgot to collect the Commuter Card."
+        ],
+        "answer": 2,
+        "explanation": "The text message says he missed the boat because of an accident on the coast road. The option about the Commuter Card is wrong because he never says he forgot the card."
+      },
+      {
+        "question": "When will Mr. Vosloo most likely arrive at Corran Island?",
+        "options": [
+          "11:40 A.M.",
+          "1:00 P.M.",
+          "3:55 P.M.",
+          "4:30 P.M."
+        ],
+        "answer": 3,
+        "explanation": "He sent his message at 10:41 A.M. after missing the 10:30 boat, so the next departure from Port Ellery is 2:45 P.M., and the 70-minute crossing puts him on the island at 3:55 P.M. 11:40 A.M. is wrong because that is when the 10:30 A.M. ferry he missed would have arrived."
+      },
+      {
+        "question": "Which ferry will Mr. Vosloo most likely take back to Port Ellery?",
+        "options": [
+          "8:40 A.M.",
+          "12:00 P.M.",
+          "4:15 P.M.",
+          "7:30 P.M."
+        ],
+        "answer": 4,
+        "explanation": "The text message says the meeting now starts at 4:30 P.M., the email says Mr. Rautio needs about two hours, and the web page shows that the last weekday departure from Corran Island, at 7:30 P.M., is the only one after the meeting ends. 4:15 P.M. is wrong because that ferry leaves before the meeting has even begun."
+      }
+    ]
+  },
+  {
+    "id": "toeic_part7_054",
+    "passage_type": "article",
+    "passage": "Kestrel Bay Ferries to Launch Commuter Route\n\nPORT ALDER, March 3 - Kestrel Bay Ferries announced on Monday that it will begin a weekday service between Port Alder and the business district of Linnhaven on April 14. [1] The crossing will take 35 minutes, compared with about an hour by car during the morning rush.\n\nThe company has purchased two smaller vessels for the route, each carrying up to 180 passengers. [2] Unlike the company's existing island ferries, the new boats will not carry vehicles. Bicycles, however, will be allowed at no extra charge.\n\nChief executive Ama Mensah-Hart said the route was planned after a survey of 900 Port Alder residents found that more than half of them work in Linnhaven. [3] \"People told us they wanted a reliable alternative to the bridge,\" she said. \"We think a comfortable seat and a view of the water will win over many drivers.\"\n\nSingle tickets will cost $7.50, and a monthly pass will be sold for $140. [4] Passes go on sale at the terminal and online from March 31.",
+    "questions": [
+      {
+        "question": "What is the article mainly about?",
+        "options": [
+          "A new passenger service between two towns",
+          "The construction of a bridge to Linnhaven",
+          "A rise in ticket prices on island ferries",
+          "The appointment of a new chief executive"
+        ],
+        "answer": 1,
+        "explanation": "The article announces that Kestrel Bay Ferries will begin a weekday service between Port Alder and Linnhaven on April 14. The option about construction of a bridge is wrong because the bridge already exists and is mentioned only as the route drivers currently use."
+      },
+      {
+        "question": "What is indicated about the new boats?",
+        "options": [
+          "They will carry passengers and their cars",
+          "They were previously used on the island routes",
+          "They can each seat more than 200 passengers",
+          "They will allow bicycles on board for free"
+        ],
+        "answer": 4,
+        "explanation": "The second paragraph says bicycles will be allowed at no extra charge on the new boats. The option saying they will carry passengers and their cars is wrong because the article states that, unlike the island ferries, the new boats will not carry vehicles, and each carries up to 180 passengers, not more than 200."
+      },
+      {
+        "question": "What did the survey of Port Alder residents find?",
+        "options": [
+          "Most residents preferred to keep driving to work",
+          "Many residents wanted cheaper ferry tickets",
+          "Over half of the people surveyed work in Linnhaven",
+          "Few residents knew about the existing island ferries"
+        ],
+        "answer": 3,
+        "explanation": "Ms. Mensah-Hart says the survey of 900 residents found that more than half of them work in Linnhaven. The option about residents wanting cheaper ferry tickets is wrong because ticket prices are only listed at the end and are not linked to the survey."
+      },
+      {
+        "question": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong?\n\"Those vessels are expected to arrive from the shipyard in early April.\"",
+        "options": [
+          "[1]",
+          "[2]",
+          "[3]",
+          "[4]"
+        ],
+        "answer": 2,
+        "explanation": "The sentence refers to \"those vessels,\" so it must follow the sentence about the two smaller vessels the company has purchased, which is position [2]. Position [1] is wrong because the preceding sentence mentions only the start of the service, with no vessels for \"those\" to refer to."
+      }
+    ]
+  },
+  {
+    "id": "toeic_part7_055",
+    "passage_type": "chat",
+    "passage": "Hiroshi Tanabe [9:02 A.M.]\nThe banners for the Solvane Outdoor booth came off the press this morning, and the green is much darker than on the proof the client approved.\n\nLeticia Barros [9:04 A.M.]\nIs it the ink or the file? Last month the Marlow job had the same problem after the color settings were changed.\n\nHiroshi Tanabe [9:05 A.M.]\nI checked. Someone switched the printer back to the old color profile on Friday.\n\nLeticia Barros [9:07 A.M.]\nThat explains it. The trade fair opens Thursday, so we have time to reprint if we start today.\n\nOwen Fairweather [9:09 A.M.]\nI can run them this afternoon once the poster order is finished. Six banners take about three hours.\n\nLeticia Barros [9:10 A.M.]\nGood. Hiroshi, please call the client and explain what happened.\n\nHiroshi Tanabe [9:11 A.M.]\nWill do. Should I offer to take the new banners to the venue?\n\nLeticia Barros [9:12 A.M.]\nLeave that with me. I'm driving past the convention center on Wednesday anyway.",
+    "questions": [
+      {
+        "question": "What problem are the writers discussing?",
+        "options": [
+          "A trade fair has been moved to a different date",
+          "A client has not yet approved a proof",
+          "A printer must be repaired before Thursday",
+          "Some banners do not match an approved sample"
+        ],
+        "answer": 4,
+        "explanation": "Mr. Tanabe writes that the green on the banners is much darker than on the proof the client approved. The option saying a client has not yet approved a proof is wrong because the client already approved it; the problem is that the printed banners differ from it."
+      },
+      {
+        "question": "What caused the problem?",
+        "options": [
+          "A design file was sent in the wrong format",
+          "A printer setting was changed back",
+          "The ink supply ran low during printing",
+          "The client changed the colors at the last minute"
+        ],
+        "answer": 2,
+        "explanation": "At 9:05 A.M. Mr. Tanabe says someone switched the printer back to the old color profile on Friday. The option about the ink supply is wrong because Ms. Barros asks whether it is the ink or the file, and Mr. Tanabe's check points to the printer setting instead."
+      },
+      {
+        "question": "When will Mr. Fairweather most likely print the new banners?",
+        "options": [
+          "This afternoon, after he finishes a poster order",
+          "On Wednesday morning, before the delivery",
+          "On Thursday, when the trade fair opens",
+          "Tomorrow, after the client returns his call"
+        ],
+        "answer": 1,
+        "explanation": "Mr. Fairweather writes that he can run the banners this afternoon once the poster order is finished. The option about Thursday is wrong because that is when the trade fair opens, and the banners must be ready before then."
+      },
+      {
+        "question": "At 9:12 A.M., what does Ms. Barros most likely mean when she writes, \"Leave that with me\"?",
+        "options": [
+          "She will speak to the client herself",
+          "She wants to keep the original banners",
+          "She will take the banners to the venue herself",
+          "She will decide later whether to charge the client"
+        ],
+        "answer": 3,
+        "explanation": "Mr. Tanabe asks whether he should offer to take the new banners to the venue, and Ms. Barros answers that she is driving past the convention center on Wednesday anyway, so she will deliver them. The option about speaking to the client herself is wrong because she has just asked Mr. Tanabe to make that call."
+      }
+    ]
+  },
+  {
+    "id": "toeic_part7_056",
+    "passage_type": "notice",
+    "passage": "NOTICE TO TENANTS: Garage Resurfacing at Calloway Tower\n\nThe lower two levels of the Calloway Tower parking garage will be resurfaced from Monday, June 9, through Friday, June 20. [1] During this time, Levels B1 and B2 will be closed to all vehicles.\n\nTenants who normally park on those levels may use Level B3, which will stay open, or the Quarry Street lot across the road. [2] Permits for the Quarry Street lot can be collected from the security desk in the main lobby starting June 2. Please bring your current garage access card when you collect one.\n\nElectric vehicle owners should note that all of the building's charging stations are on Level B2. [3] Until the work is complete, tenants who need to charge may use the four public stations on Quarry Street, which will be free for Calloway permit holders during the closure.\n\nWe understand that this work causes inconvenience and thank you for your patience. [4] Questions may be directed to the building management office at extension 4410.\n\nCalloway Tower Management",
+    "questions": [
+      {
+        "question": "What is the purpose of the notice?",
+        "options": [
+          "To announce higher monthly parking fees",
+          "To inform tenants about a temporary garage closure",
+          "To introduce a new building security system",
+          "To ask tenants to register their electric vehicles"
+        ],
+        "answer": 2,
+        "explanation": "The notice explains that Levels B1 and B2 will be closed from June 9 through June 20 for resurfacing and tells tenants where to park instead. The option about higher monthly parking fees is wrong because no change in fees is mentioned."
+      },
+      {
+        "question": "What should tenants bring when collecting a Quarry Street permit?",
+        "options": [
+          "Their current garage access card",
+          "A letter from their employer",
+          "A copy of their vehicle registration",
+          "A completed application form"
+        ],
+        "answer": 1,
+        "explanation": "The second paragraph says tenants should bring their current garage access card when they collect a permit. The option about a letter from their employer is wrong because no such document is requested."
+      },
+      {
+        "question": "What is indicated about the charging stations on Quarry Street?",
+        "options": [
+          "They are located inside the Calloway Tower garage",
+          "They will be closed from June 9 to June 20",
+          "They must be booked at the security desk in advance",
+          "Calloway permit holders may use them for free for a period"
+        ],
+        "answer": 4,
+        "explanation": "The notice says the four public stations on Quarry Street will be free for Calloway permit holders during the closure. The option saying they are located inside the Calloway Tower garage is wrong because they are public stations on the street, while the building's own stations on Level B2 are the ones affected."
+      },
+      {
+        "question": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong?\n\"These cannot be moved temporarily because they are wired directly into the building's power supply.\"",
+        "options": [
+          "[1]",
+          "[2]",
+          "[3]",
+          "[4]"
+        ],
+        "answer": 3,
+        "explanation": "\"These\" refers to the charging stations mentioned just before position [3], and the sentence explains why electric vehicle owners must charge elsewhere. Position [2] is wrong because the sentence before it is about the Quarry Street lot, which is not wired into the building."
+      }
+    ]
+  },
+  {
+    "id": "toeic_part7_057",
+    "passage_type": "memo",
+    "passage": "MEMO\nTo: All Staff, Ostrava Lane Research Center\nFrom: Ingeborg Sallis, Site Security Coordinator\nDate: September 2\nRe: Changes to visitor registration\n\nBeginning Monday, September 15, all visitors to the research center must be registered in the online visitor system at least one working day before they arrive. Paper sign-in sheets at the front desk will no longer be used.\n\nWhen you register a guest, the system will send them an e-mail containing a QR code. Visitors will scan this code at the reception kiosk to print a badge with their photo. Guests who arrive without a code will be asked to wait in the lobby until their host comes down to register them in person, so please plan ahead.\n\nVisitors entering Laboratories 3 through 6 must still be accompanied by a staff member at all times. This rule has not changed.\n\nA short training video on the new system is available on the intranet. Please direct technical questions to the IT help desk rather than to the security office.",
+    "questions": [
+      {
+        "question": "What is the main purpose of the memo?",
+        "options": [
+          "To announce that the research center will close for repairs",
+          "To request volunteers to staff the front desk",
+          "To describe a new process for registering guests",
+          "To introduce a newly hired security coordinator"
+        ],
+        "answer": 3,
+        "explanation": "The memo explains that, from September 15, visitors must be registered in an online system and will print badges at a kiosk. The option about introducing a newly hired security coordinator is wrong because Ms. Sallis is simply the sender and nothing says she is new."
+      },
+      {
+        "question": "According to the memo, what will happen to a visitor who arrives without a QR code?",
+        "options": [
+          "The visitor will be refused entry to the building",
+          "The visitor will wait until the host registers him or her",
+          "The visitor will be given a paper sign-in sheet",
+          "The visitor will be photographed by security staff"
+        ],
+        "answer": 2,
+        "explanation": "The memo says guests who arrive without a code will be asked to wait in the lobby until their host comes down to register them in person. The option about a paper sign-in sheet is wrong because the memo states that paper sheets will no longer be used."
+      },
+      {
+        "question": "What is NOT mentioned as part of the new visitor system?",
+        "options": [
+          "Registering visitors online in advance",
+          "Sending guests an e-mail with a code",
+          "Printing badges at a reception kiosk",
+          "Charging hosts a fee for late registration"
+        ],
+        "answer": 4,
+        "explanation": "The memo describes advance online registration, an e-mail with a QR code, and badges printed at a kiosk, but it never mentions any fee. The option about printing badges at a reception kiosk is wrong because the memo says visitors scan the code at the kiosk to print a badge."
+      },
+      {
+        "question": "What are staff asked to do with technical questions about the system?",
+        "options": [
+          "Contact the IT help desk",
+          "Send them to the security office",
+          "Post them on the intranet",
+          "Raise them at a staff meeting"
+        ],
+        "answer": 1,
+        "explanation": "The last sentence asks staff to direct technical questions to the IT help desk. The option about sending them to the security office is wrong because the memo says to use the help desk rather than the security office."
+      }
+    ]
+  },
+  {
+    "id": "toeic_part7_058",
+    "passage_type": "advertisement",
+    "passage": "Lumora Language Partners\n\nExpanding into new markets? Your documents should speak the local language as clearly as you do.\n\nFor eleven years, Lumora has translated contracts, product manuals and marketing materials for companies of every size. [1] Our team of 60 translators works in 24 languages, and every document is checked by a second translator before delivery.\n\nNeed it quickly? Our Express service returns documents of up to 3,000 words within 24 hours. [2] Standard orders are completed within five working days.\n\nWe also provide interpreters for meetings, factory tours and video calls. [3] Interpreters can be booked for half-day or full-day sessions, in person or online.\n\nNew clients receive 15 percent off their first order of 5,000 words or more. [4] To request a free quote, upload your file on our Web site or call our office in Brenford at 555-0174. Quotes are usually sent within two hours during business hours.",
+    "questions": [
+      {
+        "question": "What kind of business is being advertised?",
+        "options": [
+          "A translation and interpreting firm",
+          "A marketing consultancy",
+          "A commercial printing company",
+          "A software developer"
+        ],
+        "answer": 1,
+        "explanation": "The advertisement describes translating contracts and manuals and providing interpreters for meetings, so Lumora is a language services firm. The option about a marketing consultancy is wrong because marketing materials are only one type of document that Lumora translates."
+      },
+      {
+        "question": "What is stated about every translated document?",
+        "options": [
+          "It is delivered within 24 hours",
+          "It may not exceed 3,000 words",
+          "It is checked by another translator",
+          "It is translated into 24 languages"
+        ],
+        "answer": 3,
+        "explanation": "The second paragraph says every document is checked by a second translator before delivery. The option saying it is delivered within 24 hours is wrong because that applies only to the Express service, while standard orders take five working days."
+      },
+      {
+        "question": "How can new clients receive a discount?",
+        "options": [
+          "By booking an interpreter for a full day",
+          "By choosing the Express service",
+          "By calling the Brenford office directly",
+          "By placing a first order of at least 5,000 words"
+        ],
+        "answer": 4,
+        "explanation": "The advertisement offers new clients 15 percent off their first order of 5,000 words or more. The option about booking an interpreter for a full day is wrong because full-day sessions are mentioned only as a booking choice, with no discount attached."
+      },
+      {
+        "question": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong?\n\"This faster turnaround carries a 40 percent surcharge on the standard rate.\"",
+        "options": [
+          "[1]",
+          "[2]",
+          "[3]",
+          "[4]"
+        ],
+        "answer": 2,
+        "explanation": "\"This faster turnaround\" refers to the Express service, which returns documents within 24 hours, so the sentence belongs at [2]. Position [3] is wrong because the sentence before it is about interpreters, not about speed of delivery."
+      }
+    ]
+  },
+  {
+    "id": "toeic_part7_059",
+    "passage_type": "letter",
+    "passage": "Halloway Museum of Maritime History\n22 Wharfside Road, Cobble Harbor\n\nOctober 6\n\nMr. Tobias Engberg\n14 Linden Court\nCobble Harbor\n\nDear Mr. Engberg,\n\nThank you for applying to join our volunteer guide program. I am pleased to tell you that you have been accepted for the winter training group.\n\nTraining takes place on four Saturday mornings, beginning November 8, from 9:00 A.M. to 12:30 P.M. Sessions cover the history of the harbor, our collection of ship models, and techniques for leading tours with school groups. After completing training, new guides are asked to lead at least two tours each month for one year.\n\nPlease come to the staff entrance on Pier Lane on your first day, as the main doors do not open until 10:00 A.M. A guide uniform will be provided, but you should wear comfortable shoes, since tours involve a good deal of standing.\n\nKindly confirm your place by returning the enclosed form by October 24.\n\nSincerely,\nRosalind Achterberg\nVolunteer Program Manager",
+    "questions": [
+      {
+        "question": "Why was the letter written?",
+        "options": [
+          "To thank Mr. Engberg for donating a ship model",
+          "To inform Mr. Engberg that his application was successful",
+          "To invite Mr. Engberg to a museum opening",
+          "To ask Mr. Engberg to lead a school tour on November 8"
+        ],
+        "answer": 2,
+        "explanation": "Ms. Achterberg writes that Mr. Engberg has been accepted for the winter training group of the volunteer guide program. The option about leading a school tour on November 8 is wrong because that is the date training begins, not a tour."
+      },
+      {
+        "question": "What are new guides expected to do after training?",
+        "options": [
+          "Attend a session every Saturday morning",
+          "Design new exhibits about the harbor",
+          "Recruit other volunteers for the program",
+          "Lead a minimum of two tours each month"
+        ],
+        "answer": 4,
+        "explanation": "The letter says new guides are asked to lead at least two tours each month for one year after training. The option about attending a session every Saturday morning is wrong because the Saturday sessions are the four training mornings, not a duty after training."
+      },
+      {
+        "question": "Why should Mr. Engberg use the Pier Lane entrance on his first day?",
+        "options": [
+          "The main doors are still locked when training starts",
+          "The uniforms are stored near that entrance",
+          "The main entrance is being repaired",
+          "School groups use the main doors in the morning"
+        ],
+        "answer": 1,
+        "explanation": "Training begins at 9:00 A.M., but the letter says the main doors do not open until 10:00 A.M., so he must use the staff entrance. The option saying the main entrance is being repaired is wrong because no repairs are mentioned."
+      },
+      {
+        "question": "What is Mr. Engberg asked to do by October 24?",
+        "options": [
+          "Pay a training fee",
+          "Buy a pair of uniform shoes",
+          "Send back a form",
+          "Choose a uniform size"
+        ],
+        "answer": 3,
+        "explanation": "The final paragraph asks him to confirm his place by returning the enclosed form by October 24. The option about choosing a uniform size is wrong because the letter says a uniform will be provided and asks for no size."
+      }
+    ]
+  },
+  {
+    "id": "toeic_part7_060",
+    "passage_type": "chat",
+    "passage": "Nadia Petrov [2:15 P.M.]\nThe Dalgaard Biolabs group just asked whether we can switch their Thursday workshop from rows of chairs to small tables. They now expect 48 people instead of 60.\n\nKwame Asante [2:17 P.M.]\nThat works in the Birch Room. Eight tables of six would fit, with space left for their projector screen.\n\nNadia Petrov [2:18 P.M.]\nGreat. They would also like the coffee station inside the room rather than in the hallway.\n\nLucia Ferrante [2:20 P.M.]\nThat might be a problem. The Birch Room has only one power outlet, by the door, and the projector will need it.\n\nKwame Asante [2:21 P.M.]\nI can bring a power strip and an extension cable from the storage room. We did that for the book club last month.\n\nLucia Ferrante [2:22 P.M.]\nFair enough. I'll ask the kitchen to set up the coffee at 8:30 instead of 9:00, then.\n\nNadia Petrov [2:24 P.M.]\nThanks, both. I'll send the client a revised floor plan by the end of the day.",
+    "questions": [
+      {
+        "question": "What change has the client requested?",
+        "options": [
+          "A change from rows of chairs to tables",
+          "A move to a larger meeting room",
+          "An earlier start time for the workshop",
+          "An increase in the number of participants"
+        ],
+        "answer": 1,
+        "explanation": "Ms. Petrov writes that the group asked to switch the workshop from rows of chairs to small tables. The option about an increase in the number of participants is wrong because the group now expects 48 people instead of 60, which is fewer."
+      },
+      {
+        "question": "What concern does Ms. Ferrante raise?",
+        "options": [
+          "The kitchen is short of staff on Thursday",
+          "The coffee may be cold when it is served",
+          "There may be no outlet available for the coffee station",
+          "The projector screen is too large for the room"
+        ],
+        "answer": 3,
+        "explanation": "Ms. Ferrante points out that the Birch Room has only one outlet and the projector will need it, leaving nothing for the coffee station. The option about the projector screen being too large is wrong because Mr. Asante has already said there is space for the screen."
+      },
+      {
+        "question": "At 2:22 P.M., what does Ms. Ferrante most likely mean when she writes, \"Fair enough\"?",
+        "options": [
+          "She thinks the room is too small for the group",
+          "She wants the client to pay for extra equipment",
+          "She agrees that the coffee should stay in the hallway",
+          "She accepts that the power issue can be solved"
+        ],
+        "answer": 4,
+        "explanation": "Ms. Ferrante writes \"Fair enough\" right after Mr. Asante offers to bring a power strip and an extension cable, and she then plans the coffee setup, showing she accepts his solution. The option saying the coffee should stay in the hallway is wrong because she goes on to arrange the coffee inside the room."
+      },
+      {
+        "question": "What will Ms. Petrov most likely do next?",
+        "options": [
+          "Collect equipment from the storage room",
+          "Send an updated room layout to the client",
+          "Ask the kitchen to change the coffee time",
+          "Book the Birch Room for the book club"
+        ],
+        "answer": 2,
+        "explanation": "At 2:24 P.M. Ms. Petrov says she will send the client a revised floor plan by the end of the day. The option about asking the kitchen to change the coffee time is wrong because Ms. Ferrante, not Ms. Petrov, said she would do that."
+      }
+    ]
+  },
+  {
+    "id": "toeic_part7_061",
+    "passage_type": "web_page",
+    "passage": "Copperleaf Shared Kitchen - How It Works\n\nCopperleaf gives small food businesses access to a fully equipped commercial kitchen without the cost of building their own. [1] Our 400-square-meter facility in the Fenwick Industrial Park includes six cooking stations, two walk-in refrigerators and a packaging room.\n\nMembers book stations by the hour through our online calendar. Bookings can be made up to four weeks ahead and must be canceled at least 48 hours in advance to avoid being charged. [2]\n\nBefore your first booking, you must attend a one-hour orientation covering equipment use, cleaning standards and fire safety. [3] Orientations are held every Tuesday at 10:00 A.M. and are free for new members.\n\nMembership costs $95 per month, plus $22 per hour of station time. Members who book more than 60 hours in a month pay $18 per hour for every hour beyond that. [4] Storage shelves in the dry goods room can be rented for an additional $30 per month.\n\nApply online today. Most applications are reviewed within three working days.",
+    "questions": [
+      {
+        "question": "For whom is the Web page most likely intended?",
+        "options": [
+          "Restaurant customers looking for a place to eat",
+          "People who run small food businesses",
+          "Suppliers of commercial kitchen equipment",
+          "Inspectors who check fire safety"
+        ],
+        "answer": 2,
+        "explanation": "The page explains that Copperleaf gives small food businesses access to a commercial kitchen and describes how members book and pay. The option about inspectors who check fire safety is wrong because fire safety is only one topic in the members' orientation."
+      },
+      {
+        "question": "What will happen if a member cancels a booking one day in advance?",
+        "options": [
+          "The member will be charged for the booking",
+          "The member will lose his or her membership",
+          "The member must attend another orientation",
+          "The member can rebook within four weeks for free"
+        ],
+        "answer": 1,
+        "explanation": "Bookings must be canceled at least 48 hours in advance to avoid being charged, so canceling one day ahead means paying for it. The option about losing membership is wrong because the page mentions no such penalty."
+      },
+      {
+        "question": "What must new members do before their first booking?",
+        "options": [
+          "Rent a shelf in the dry goods room",
+          "Pay for 60 hours of station time",
+          "Attend a one-hour orientation",
+          "Have their products inspected"
+        ],
+        "answer": 3,
+        "explanation": "The page says that before your first booking you must attend a one-hour orientation. The option about renting a shelf in the dry goods room is wrong because shelves are an optional extra costing $30 per month."
+      },
+      {
+        "question": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong?\n\"This lower rate is applied automatically on your monthly invoice.\"",
+        "options": [
+          "[1]",
+          "[2]",
+          "[3]",
+          "[4]"
+        ],
+        "answer": 4,
+        "explanation": "\"This lower rate\" refers to the $18 hourly rate for members who book more than 60 hours, which is described just before position [4]. Position [2] is wrong because the sentence before it is about cancellation charges, and no lower rate has been mentioned at that point."
+      }
+    ]
+  },
+  {
+    "id": "toeic_part7_062",
+    "passage_type": "report",
+    "passage": "Quarterly Service Report: Customer Contact Center, Ridgeford Office\nPrepared by: Mateus Kowalczyk, Operations Analyst\nPeriod: July to September\n\nThe contact center handled 41,200 calls this quarter, an increase of 9 percent over the previous quarter. Most of the growth came in July, when a billing system update caused many customers to receive duplicate invoices.\n\nDespite the higher volume, the average waiting time fell from 4 minutes 10 seconds to 3 minutes 25 seconds. This improvement followed the hiring of eight part-time agents in June and the introduction of a callback option, which allows customers to request a return call rather than wait on the line.\n\nCustomer satisfaction scores remained steady at 84 percent overall. However, scores for calls about billing dropped to 71 percent, and many comments mentioned that agents could not explain the new invoice layout.\n\nRecommendation: Billing-related training should be provided to all agents before the next invoice redesign, planned for January. The cost of a two-day course is estimated at $6,800.",
+    "questions": [
+      {
+        "question": "What mainly caused the increase in calls?",
+        "options": [
+          "The opening of a new office in Ridgeford",
+          "A reduction in the number of agents",
+          "A new advertising campaign in July",
+          "Customers receiving the same invoice twice"
+        ],
+        "answer": 4,
+        "explanation": "The report says most of the growth came in July, when a billing system update caused many customers to receive duplicate invoices. The option about a reduction in the number of agents is wrong because the center actually hired eight part-time agents in June."
+      },
+      {
+        "question": "What is mentioned as a reason the waiting time decreased?",
+        "options": [
+          "Additional part-time staff were hired",
+          "Billing calls were transferred to another office",
+          "Customers were asked to use e-mail instead",
+          "Agents began working longer shifts"
+        ],
+        "answer": 1,
+        "explanation": "The report links the shorter waiting time to the hiring of eight part-time agents and a new callback option. The option about billing calls being transferred to another office is wrong because the report never mentions any transfer."
+      },
+      {
+        "question": "What is indicated about customer satisfaction?",
+        "options": [
+          "It rose by 9 percent during the quarter",
+          "It was lower for billing calls than overall",
+          "It was measured for the first time this quarter",
+          "It fell below 70 percent in July"
+        ],
+        "answer": 2,
+        "explanation": "Overall satisfaction stayed at 84 percent, but scores for billing calls dropped to 71 percent. The option saying it rose by 9 percent is wrong because that figure describes the increase in call volume, not satisfaction."
+      },
+      {
+        "question": "What does the report recommend?",
+        "options": [
+          "Postponing the January invoice redesign",
+          "Hiring more full-time agents",
+          "Training all agents on billing matters",
+          "Removing the callback option"
+        ],
+        "answer": 3,
+        "explanation": "The recommendation is that billing-related training be provided to all agents before the next invoice redesign. The option about postponing the January redesign is wrong because the report treats the redesign as planned and asks for training before it."
+      }
+    ]
+  },
+  {
+    "id": "toeic_part7_063",
+    "passage_type": "email",
+    "passage": "From: Sunniva Hallgrimsdottir <s.hallgrim@coastaltradeforum.org>\nTo: Rajiv Menon-Clarke <rmc@arclinepackaging.net>\nDate: May 12\nSubject: Your session at the Coastal Trade Forum\n\nDear Mr. Menon-Clarke,\n\nThank you again for agreeing to speak at this year's Coastal Trade Forum. [1] Your talk, \"Lighter Packaging for Longer Routes,\" is scheduled for Wednesday, June 18, at 11:15 A.M. in Hall C.\n\nEach speaker has 30 minutes, including 10 minutes for questions from the audience. [2] Please send your slides to me by June 9 so that our technical team can load them onto the hall computer. If your presentation contains video, let me know in advance, as Hall C requires a separate adapter.\n\nAs a speaker, you are entitled to free entry on all three days of the forum. [3] Your badge will be waiting at the speaker desk near the main entrance.\n\nFinally, we would like to include a short biography of you in the printed program. [4] Could you send one of no more than 80 words along with a recent photo?\n\nKind regards,\nSunniva Hallgrimsdottir\nProgram Coordinator",
+    "questions": [
+      {
+        "question": "What is the purpose of the e-mail?",
+        "options": [
+          "To invite Mr. Menon-Clarke to submit a proposal",
+          "To tell Mr. Menon-Clarke that his session was canceled",
+          "To give Mr. Menon-Clarke details about his talk",
+          "To ask Mr. Menon-Clarke to pay a registration fee"
+        ],
+        "answer": 3,
+        "explanation": "Ms. Hallgrimsdottir gives the time, place, length and slide deadline for the talk Mr. Menon-Clarke has agreed to give. The option about inviting him to submit a proposal is wrong because he has already agreed to speak and his talk is scheduled."
+      },
+      {
+        "question": "Why should Mr. Menon-Clarke say in advance if he plans to show video?",
+        "options": [
+          "Videos must first be approved by a committee",
+          "Videos are shown in a different hall",
+          "Videos add ten minutes to each session",
+          "An extra adapter is needed in Hall C"
+        ],
+        "answer": 4,
+        "explanation": "The e-mail says to mention video in advance because Hall C requires a separate adapter. The option saying videos add ten minutes to each session is wrong because the ten minutes in the e-mail are for audience questions within the 30-minute slot."
+      },
+      {
+        "question": "What is Mr. Menon-Clarke asked to send?",
+        "options": [
+          "A list of questions for the audience",
+          "A short biography and a photo",
+          "A copy of his travel schedule",
+          "A form for collecting his badge"
+        ],
+        "answer": 2,
+        "explanation": "The last paragraph asks him for a biography of no more than 80 words along with a recent photo. The option about a form for collecting his badge is wrong because the badge will simply be waiting at the speaker desk."
+      },
+      {
+        "question": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong?\n\"The program committee received more than 200 proposals this year, and yours was one of only twelve selected.\"",
+        "options": [
+          "[1]",
+          "[2]",
+          "[3]",
+          "[4]"
+        ],
+        "answer": 1,
+        "explanation": "The sentence follows naturally from the thanks for agreeing to speak and comes before the details of the selected talk, so it belongs at [1]. Position [4] is wrong because the sentence before it is about the biography in the printed program, and the proposals have nothing to do with that request."
+      }
+    ]
+  },
+  {
+    "id": "toeic_part7_064",
+    "passage_type": "chat",
+    "passage": "Elif Demirci [7:48 A.M.]\nHeavy rain is forecast for the Ashby Road site all morning. Do we still want to do the walkthrough with the client at 10?\n\nMarcus Oyelaran [7:50 A.M.]\nThe roof isn't on the east wing yet, so half the building will be wet. I'd rather not take them through it like that.\n\nBettina Lund [7:51 A.M.]\nThe client flies back to Oslo on Friday, though. If we cancel, there's no other day this week.\n\nElif Demirci [7:53 A.M.]\nWhat if we start in the west wing, which is enclosed, and show the east wing on the drone footage instead?\n\nMarcus Oyelaran [7:54 A.M.]\nI can live with that. The footage from Monday is clear enough to show the framing.\n\nBettina Lund [7:56 A.M.]\nI'll ask the site manager to put down mats at the west entrance and have hard hats ready.\n\nElif Demirci [7:57 A.M.]\nPerfect. I'll bring a laptop for the footage and let the client know about the change of plan.",
+    "questions": [
+      {
+        "question": "Why are the writers concerned?",
+        "options": [
+          "The client has canceled a meeting",
+          "Rain may make a planned tour difficult",
+          "Some drone footage has been lost",
+          "The roof of the west wing is damaged"
+        ],
+        "answer": 2,
+        "explanation": "Ms. Demirci opens by saying heavy rain is forecast for the site during the morning walkthrough with the client. The option about the roof of the west wing is wrong because it is the east wing that has no roof yet, while the west wing is enclosed."
+      },
+      {
+        "question": "What is suggested about the client?",
+        "options": [
+          "The client has already seen the drone footage",
+          "The client prefers to meet at the firm's office",
+          "The client cannot reschedule the visit for later this week",
+          "The client asked for hard hats for the visit"
+        ],
+        "answer": 3,
+        "explanation": "Ms. Lund writes that the client flies back to Oslo on Friday and that there is no other day this week if they cancel. The option about hard hats is wrong because Ms. Lund, not the client, decides to have hard hats ready."
+      },
+      {
+        "question": "At 7:54 A.M., what does Mr. Oyelaran most likely mean when he writes, \"I can live with that\"?",
+        "options": [
+          "He agrees to Ms. Demirci's suggested approach",
+          "He thinks the visit should be moved to Friday",
+          "He does not mind getting wet during the tour",
+          "He will record new drone footage that morning"
+        ],
+        "answer": 1,
+        "explanation": "He replies right after Ms. Demirci suggests touring the west wing and showing the east wing on drone footage, and he adds that Monday's footage is clear enough, so he accepts her plan. The option about recording new drone footage is wrong because he says the existing footage from Monday is good enough."
+      },
+      {
+        "question": "What does Ms. Demirci say she will do?",
+        "options": [
+          "Put down mats at the west entrance",
+          "Ask the site manager for hard hats",
+          "Film the east wing again after the rain",
+          "Tell the client about the new arrangement"
+        ],
+        "answer": 4,
+        "explanation": "At 7:57 A.M. Ms. Demirci says she will let the client know about the change of plan. The option about putting down mats at the west entrance is wrong because Ms. Lund is the one who will arrange the mats through the site manager."
+      }
+    ]
+  },
+  {
+    "id": "toeic_part7_065",
+    "passage_type": "article",
+    "passage": "Harrowgate Furniture Turns to Reclaimed Timber\n\nDUNMERE, August 21 - Harrowgate Furniture, a family-owned maker of dining tables and chairs, said this week that half of the wood in its products will come from reclaimed sources by the end of next year. [1]\n\nThe company currently buys almost all of its oak from overseas suppliers. Owner Fiona Ballantyne-Reyes said rising shipping costs pushed her to look closer to home. [2] Old barns, warehouses and school gymnasiums in the region contain large amounts of high-quality timber that is usually sent to landfill when the buildings are demolished.\n\nHarrowgate has signed an agreement with Tolland Demolition to collect suitable beams and floorboards. [3] The wood will be cleaned, dried and cut at a new workshop the company is opening on Mill Street, which will create twelve jobs.\n\nMs. Ballantyne-Reyes admitted that reclaimed wood takes longer to prepare. [4] \"But customers like knowing that their table was once part of a local building,\" she said. \"Several have already asked whether they can find out exactly which one.\"\n\nThe first reclaimed-wood collection will be shown at the Dunmere Home Fair in October.",
+    "questions": [
+      {
+        "question": "What is the article mainly about?",
+        "options": [
+          "The opening of a new furniture showroom",
+          "The demolition of several local schools",
+          "A dispute between a company and its suppliers",
+          "A company's plan to change its source of materials"
+        ],
+        "answer": 4,
+        "explanation": "The article reports that Harrowgate Furniture will take half of its wood from reclaimed local sources instead of overseas suppliers. The option about the demolition of several local schools is wrong because school gymnasiums are mentioned only as one source of old timber."
+      },
+      {
+        "question": "According to the article, why did Ms. Ballantyne-Reyes look for local wood?",
+        "options": [
+          "Shipping expenses have gone up",
+          "Overseas oak has become lower in quality",
+          "Customers complained about imported wood",
+          "A new law requires recycled materials"
+        ],
+        "answer": 1,
+        "explanation": "She said rising shipping costs pushed her to look closer to home. The option saying customers complained about imported wood is wrong because the only customer reaction mentioned is interest in where the reclaimed wood came from, and no complaints are reported."
+      },
+      {
+        "question": "What is indicated about the workshop on Mill Street?",
+        "options": [
+          "It is located inside an old barn",
+          "It will provide twelve new jobs",
+          "It will be run by Tolland Demolition",
+          "It will open at the Dunmere Home Fair"
+        ],
+        "answer": 2,
+        "explanation": "The article says the new workshop on Mill Street will create twelve jobs. The option saying it will be run by Tolland Demolition is wrong because Tolland only collects the beams and floorboards, and the workshop is being opened by Harrowgate."
+      },
+      {
+        "question": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong?\n\"Under the deal, the demolition firm will set aside wood from about 30 buildings a year.\"",
+        "options": [
+          "[1]",
+          "[2]",
+          "[3]",
+          "[4]"
+        ],
+        "answer": 3,
+        "explanation": "\"The deal\" and \"the demolition firm\" refer to the agreement with Tolland Demolition described just before position [3]. Position [2] is wrong because at that point no agreement or demolition firm has been mentioned yet."
+      }
+    ]
   }
 ]
