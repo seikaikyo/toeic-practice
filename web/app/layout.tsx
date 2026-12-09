@@ -3,6 +3,7 @@ import { SiteNav } from "@/components/site-nav";
 import "./globals.css";
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://toeic.seikai.dev"),
   title: "多益練習",
   description: "多益閱讀刷題、模擬考、背單字與作答統計",
 };
