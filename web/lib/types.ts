@@ -23,10 +23,19 @@ export interface PassageQuestion {
   explanation?: string;
 }
 
-export interface Passage {
-  id: string;
+export interface PassageDocument {
   passage_type: string;
   passage: string;
+}
+
+export interface Passage {
+  id: string;
+  /** 多篇閱讀是 double 或 triple */
+  passage_type: string;
+  /** 多篇閱讀時是各篇串起來的全文，給搜尋與舊版畫面用 */
+  passage: string;
+  /** Part 7 多篇閱讀才有，逐篇的文章 */
+  passages?: PassageDocument[];
   questions: PassageQuestion[];
 }
 

@@ -38,6 +38,13 @@ export function passageTypeLabel(type: string): string {
     form: "表單",
     schedule: "行程表",
     report: "報告",
+    chat: "線上訊息",
+    text_message: "簡訊",
+    web_page: "網頁",
+    invoice: "帳單",
+    review: "評論",
+    double: "雙篇閱讀",
+    triple: "三篇閱讀",
   };
   return labels[type] ?? type;
 }

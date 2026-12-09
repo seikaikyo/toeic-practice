@@ -23,7 +23,7 @@ Originally extracted from [ai-english-tutor](https://github.com/seikaikyo/ai-eng
 ## Features
 
 - **Practice mode**: Part 5/6/7 or mixed, choose 5/10/15 questions, instant correct/incorrect feedback with grammar explanations
-- **Mock test mode**: 75-minute countdown timer, Part 5/6/7 section tabs with question navigation dots, deferred grading, TOEIC score range estimation (450-495 down to Below 300)
+- **Mock test mode**: 100 questions in the official TOEIC reading layout, 75-minute countdown timer, Part 5/6/7 section tabs with question navigation dots, deferred grading, TOEIC score range estimation (450-495 down to Below 300)
 - **Score tracking**: SQLite-backed session history, per-Part accuracy, weak grammar category identification (< 60% on 3+ attempts)
 - **124 questions**: 30 Part 5 sentences, 15 Part 6 passages (56 blanks), 15 Part 7 passages (38 comprehension questions)
 - **6,228-word vocabulary**: flashcards with English definitions, Traditional Chinese glosses, phonetics, inflected forms and two workplace example sentences each, filterable by source list and difficulty band, plus a four-choice vocabulary quiz that feeds the same score tracking
@@ -68,7 +68,7 @@ The original Vue 3 + PrimeVue front end was removed on 2026-09-23: Vue and Prime
 | Endpoint | Method | Description |
 |----------|--------|-------------|
 | `/api/quiz/questions?part=5&count=10` | GET | Fetch practice questions |
-| `/api/quiz/mock-test` | GET | Fetch full mock test (30 + 8 + 10 passages) |
+| `/api/quiz/mock-test` | GET | Fetch full mock test in the official layout (Part 5 30, Part 6 16, Part 7 54) |
 | `/api/quiz/submit` | POST | Submit answers, get score |
 | `/api/stats` | GET | Overall accuracy, per-Part breakdown, weak categories |
 | `/api/stats/history?limit=20` | GET | Recent session history |

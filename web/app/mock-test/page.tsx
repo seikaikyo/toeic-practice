@@ -215,7 +215,7 @@ export default function MockTestPage() {
             <div className="space-y-1">
               <h1 className="text-xl font-semibold">多益閱讀模擬考</h1>
               <p className="text-sm text-muted-foreground">
-                照正式考試的節奏作答。過程中不顯示對錯，交卷後一次結算。
+                照正式考試的題數與時間作答，共 100 題。過程中不顯示對錯，交卷後一次結算。
               </p>
             </div>
             <ul className="space-y-2 text-sm">
@@ -225,11 +225,11 @@ export default function MockTestPage() {
               </li>
               <li className="flex justify-between border-b border-border pb-2">
                 <span>Part 6 段落填空</span>
-                <span className="text-muted-foreground">8 篇</span>
+                <span className="text-muted-foreground">4 篇，16 題</span>
               </li>
               <li className="flex justify-between border-b border-border pb-2">
                 <span>Part 7 閱讀測驗</span>
-                <span className="text-muted-foreground">10 篇</span>
+                <span className="text-muted-foreground">54 題</span>
               </li>
               <li className="flex justify-between">
                 <span>作答時間</span>

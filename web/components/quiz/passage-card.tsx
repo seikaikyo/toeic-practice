@@ -8,6 +8,7 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Separator } from "@/components/ui/separator";
 import { FeedbackPanel } from "@/components/quiz/feedback-panel";
 import { OptionButton, type OptionState } from "@/components/quiz/option-button";
+import { PassageDocuments } from "@/components/quiz/passage-documents";
 import { passageTypeLabel } from "@/lib/format";
 import { correctValue, optionValue, questionPart } from "@/lib/quiz";
 import type { Passage } from "@/lib/types";
@@ -62,11 +63,7 @@ export function PassageCard({
           </Badge>
         </div>
 
-        <div className="rounded-lg bg-muted/50 p-3">
-          <p className="text-sm leading-7 whitespace-pre-wrap break-words">
-            {passage.passage}
-          </p>
-        </div>
+        <PassageDocuments passage={passage} />
 
         <div className="space-y-6">
           {passage.questions.map((question, qIndex) => {
