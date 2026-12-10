@@ -28,6 +28,7 @@ import os
 import subprocess
 import sys
 import tempfile
+import time
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -56,6 +57,20 @@ GAP_SECONDS = 0.6
 SPEAKING_RATE = 1.0
 
 
+class Token:
+    """gcloud 權杖約一小時過期，長批次每 30 分鐘換一次，免得後半段全部 401。"""
+
+    def __init__(self) -> None:
+        self.value = ""
+        self.fetched = 0.0
+
+    def __str__(self) -> str:
+        if time.monotonic() - self.fetched > 1800:
+            self.value = gcloud_token()
+            self.fetched = time.monotonic()
+        return self.value
+
+
 def gcloud_token() -> str:
     out = subprocess.run(
         ["gcloud", "auth", "print-access-token"],
@@ -66,7 +81,7 @@ def gcloud_token() -> str:
     return out.stdout.strip()
 
 
-def synthesize(text: str, voice_id: str, token: str) -> bytes:
+def synthesize(text: str, voice_id: str, token: Token | str) -> bytes:
     language_code, voice_name = VOICES[voice_id]
     payload = json.dumps(
         {
@@ -107,12 +122,21 @@ def concat(parts: list[Path], output: Path, workdir: Path) -> None:
     listing.write_text(
         "\n".join(f"file '{p.as_posix()}'" for p in parts) + "\n", encoding="utf-8"
     )
+    # 先串成 WAV 再轉 MP3。直接從 concat 編 MP3 時，ffmpeg 8 的 libmp3lame 遇到某些
+    # 音框長度會報 inadequate AVFrame plane padding（2026-12-10 Part 4 有 13 組失敗）。
+    wav = workdir / "joined.wav"
     subprocess.run(
         [
             "ffmpeg", "-y", "-loglevel", "error",
             "-f", "concat", "-safe", "0", "-i", str(listing),
-            "-c:a", "libmp3lame", "-b:a", "64k", "-ar", "24000", "-ac", "1",
-            str(output),
+            "-ar", "24000", "-ac", "1", str(wav),
+        ],
+        check=True,
+    )
+    subprocess.run(
+        [
+            "ffmpeg", "-y", "-loglevel", "error", "-i", str(wav),
+            "-c:a", "libmp3lame", "-b:a", "64k", str(output),
         ],
         check=True,
     )
@@ -156,7 +180,18 @@ def blob_list(token: str, prefix: str) -> set[str]:
     return done
 
 
-def build_question(question: dict, token: str, workdir: Path) -> bytes:
+def save_segment(source: Path, target: Path) -> None:
+    """Part 2 前端逐段播放，問句與三個回答各存一個檔，編碼跟 split_part2_audio.py 切出來的一樣。"""
+    target.parent.mkdir(parents=True, exist_ok=True)
+    subprocess.run(
+        ["ffmpeg", "-y", "-loglevel", "error", "-i", str(source),
+         "-acodec", "libmp3lame", "-b:a", "64k", str(target)],
+        check=True,
+    )
+
+
+def build_question(question: dict, token: Token | str, workdir: Path,
+                   segments: Path | None = None) -> bytes:
     """Part 2 是問句加三個回答，Part 3 是多輪對話，兩種都是合成後串接。"""
     silence = workdir / "gap.mp3"
     make_silence(silence, GAP_SECONDS)
@@ -181,12 +216,16 @@ def build_question(question: dict, token: str, workdir: Path) -> bytes:
         prompt_file = workdir / "prompt.mp3"
         prompt_file.write_bytes(synthesize(question["prompt"], prompt_voice, token))
         parts.append(prompt_file)
+        if segments:
+            save_segment(prompt_file, segments / question["id"] / "q.mp3")
 
         for index, option in enumerate(question["options"]):
             parts.append(silence)
             option_file = workdir / f"option_{index}.mp3"
             option_file.write_bytes(synthesize(option["text"], response_voice, token))
             parts.append(option_file)
+            if segments:
+                save_segment(option_file, segments / question["id"] / f"{index + 1}.mp3")
 
     output = workdir / "joined.mp3"
     concat(parts, output, workdir)
@@ -198,6 +237,8 @@ def main() -> int:
     parser.add_argument("questions", type=Path)
     parser.add_argument("--prefix", default=DEFAULT_PREFIX, help="Blob 上的目錄，例如 part3/")
     parser.add_argument("--force", action="store_true", help="已存在的也重產")
+    parser.add_argument("--segments", type=Path, help="Part 2 另存逐段音檔的目錄，例如 web/public/audio/part2")
+    parser.add_argument("--only", help="只做這些題號，逗號分隔")
     args = parser.parse_args()
 
     blob_token = os.environ.get("TOEIC_BLOB_TOKEN")
@@ -211,7 +252,10 @@ def main() -> int:
     questions = json.loads(args.questions.read_text(encoding="utf-8"))
     prefix = args.prefix if args.prefix.endswith("/") else args.prefix + "/"
     existing = set() if args.force else blob_list(blob_token, prefix)
-    gcp_token = gcloud_token()
+    gcp_token = Token()
+    if args.only:
+        wanted = set(args.only.split(","))
+        questions = [q for q in questions if q["id"] in wanted]
 
     done = 0
     total_bytes = 0
@@ -223,7 +267,7 @@ def main() -> int:
             continue
         try:
             with tempfile.TemporaryDirectory() as tmp:
-                audio = build_question(question, gcp_token, Path(tmp))
+                audio = build_question(question, gcp_token, Path(tmp), args.segments)
             blob_upload(pathname, audio, blob_token)
         except (urllib.error.HTTPError, urllib.error.URLError,
                 subprocess.CalledProcessError, KeyError) as exc:

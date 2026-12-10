@@ -205,11 +205,19 @@ export interface ListeningReview {
   explanation: string;
 }
 
+/** 看圖題附的小表格（時刻表、價目表、樓層指引）。 */
+export interface ListeningGraphic {
+  title: string;
+  columns: string[];
+  rows: string[][];
+}
+
 /** 作答中的 Part 3 對話。題目與四個選項要顯示，所以照實給；正解與逐字稿不給。 */
 export interface DialogueQuestion {
   id: string;
   part: string;
   audio: string;
+  graphic?: ListeningGraphic;
   questions: {
     number: number;
     text: string;
@@ -224,6 +232,7 @@ export interface DialogueReview {
   audio: string;
   topic: string;
   turns: { speaker: string; voice: string; text: string }[];
+  graphic?: ListeningGraphic;
   questions: {
     number: number;
     text: string;

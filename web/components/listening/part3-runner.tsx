@@ -14,6 +14,7 @@ import {
   submitAnswers,
 } from "@/lib/api";
 import type { DialogueQuestion, DialogueReview } from "@/lib/types";
+import { GraphicTable } from "@/components/listening/graphic-table";
 
 const AUDIO_BASE = process.env.NEXT_PUBLIC_BLOB_BASE ?? "";
 const DIALOGUE_COUNT = 3;
@@ -221,6 +222,8 @@ export function Part3Runner({ part = "3" }: { part?: "3" | "4" }) {
                 ))}
               </div>
 
+              {dialogue.graphic ? <GraphicTable graphic={dialogue.graphic} /> : null}
+
               {dialogue.questions.map((q) => {
                 const chosen = picked[`${dialogue.id}:${q.number}`];
                 const right = chosen === q.answer;
@@ -317,6 +320,8 @@ export function Part3Runner({ part = "3" }: { part?: "3" | "4" }) {
               </span>
             )}
           </div>
+
+          {current?.graphic ? <GraphicTable graphic={current.graphic} /> : null}
 
           {current?.questions.map((q) => (
             <div key={q.number} className="space-y-2">
