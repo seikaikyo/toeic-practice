@@ -388,5 +388,155 @@
       "url": "https://stocksnap.io/photo/boats-ships-Q0HFATEZMQ",
       "license": "CC0"
     }
+  },
+  {
+    "id": "toeic_part1_014",
+    "photo": "photos/part1/toeic_part1_014.jpg",
+    "statements": [
+      {
+        "label": "A",
+        "text": "The shelves have all been emptied."
+      },
+      {
+        "label": "B",
+        "text": "A worker is operating a forklift between the shelves."
+      },
+      {
+        "label": "C",
+        "text": "Some boxes are being loaded onto a truck."
+      },
+      {
+        "label": "D",
+        "text": "A man is climbing a ladder near the wall."
+      }
+    ],
+    "answer": "B",
+    "explanation": "The man is seated on a forklift in an aisle between tall shelves, so B describes the photo. The shelves are still full of boxes, there is no truck in the warehouse, and nobody is on a ladder.",
+    "credit": {
+      "creator": "U.S. Department of Agriculture",
+      "source": "rawpixel",
+      "url": "https://www.rawpixel.com/image/8708508/photo-image-public-domain-person-food",
+      "license": "CC0"
+    }
+  },
+  {
+    "id": "toeic_part1_015",
+    "photo": "photos/part1/toeic_part1_015.jpg",
+    "statements": [
+      {
+        "label": "A",
+        "text": "A waiter is pouring wine into a glass."
+      },
+      {
+        "label": "B",
+        "text": "The chairs are stacked against the wall."
+      },
+      {
+        "label": "C",
+        "text": "A woman is writing in a notebook."
+      },
+      {
+        "label": "D",
+        "text": "Some papers have been left on a table."
+      }
+    ],
+    "answer": "D",
+    "explanation": "Printed pages and a pen are lying on the round table in front, so D describes the photo. Nobody is pouring anything, the chairs stand around the tables rather than stacked by the wall, and the open notebook has no one writing in it.",
+    "credit": {
+      "creator": "cogdogblog",
+      "source": "flickr",
+      "url": "https://www.flickr.com/photos/37996646802@N01/3308524764",
+      "license": "CC0"
+    }
+  },
+  {
+    "id": "toeic_part1_016",
+    "photo": "photos/part1/toeic_part1_016.jpg",
+    "statements": [
+      {
+        "label": "A",
+        "text": "The workers are wearing caps."
+      },
+      {
+        "label": "B",
+        "text": "One of the men is opening an oven door."
+      },
+      {
+        "label": "C",
+        "text": "Some plates are being washed in a sink."
+      },
+      {
+        "label": "D",
+        "text": "A customer is ordering at the counter."
+      }
+    ],
+    "answer": "A",
+    "explanation": "Both people in the kitchen have blue and white caps on, so A describes the photo. The oven doors are closed, no one is washing plates, and there are no customers in the picture.",
+    "credit": {
+      "creator": "Open Grid Scheduler / Grid Engine",
+      "source": "flickr",
+      "url": "https://www.flickr.com/photos/29155878@N03/23336967296",
+      "license": "CC0"
+    }
+  },
+  {
+    "id": "toeic_part1_017",
+    "photo": "photos/part1/toeic_part1_017.jpg",
+    "statements": [
+      {
+        "label": "A",
+        "text": "A librarian is shelving some books."
+      },
+      {
+        "label": "B",
+        "text": "Some books are piled on the floor."
+      },
+      {
+        "label": "C",
+        "text": "Books have been arranged on wooden shelves."
+      },
+      {
+        "label": "D",
+        "text": "The shelves are being painted."
+      }
+    ],
+    "answer": "C",
+    "explanation": "Rows of books stand upright on wooden shelves, so C describes the photo. There are no people in the picture, so no one is shelving books or painting, and no books are on the floor.",
+    "credit": {
+      "creator": "Image Catalog",
+      "source": "flickr",
+      "url": "https://www.flickr.com/photos/132795455@N08/18501292075",
+      "license": "CC0"
+    }
+  },
+  {
+    "id": "toeic_part1_018",
+    "photo": "photos/part1/toeic_part1_018.jpg",
+    "statements": [
+      {
+        "label": "A",
+        "text": "Passengers are boarding a train."
+      },
+      {
+        "label": "B",
+        "text": "Some people are standing near a fence."
+      },
+      {
+        "label": "C",
+        "text": "A man is sitting on a bench."
+      },
+      {
+        "label": "D",
+        "text": "The windows are being cleaned."
+      }
+    ],
+    "answer": "B",
+    "explanation": "Several people are standing just behind a low metal fence, so B describes the photo. There is no train to board, nobody is seated on a bench, and no one is cleaning the windows.",
+    "credit": {
+      "creator": "Amsterdam free photos & pictures of the Dutch city",
+      "source": "flickr",
+      "url": "https://www.flickr.com/photos/104736837@N03/29246727294",
+      "license": "CC0"
+    }
   }
 ]

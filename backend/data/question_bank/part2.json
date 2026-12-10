@@ -1,0 +1,1952 @@
+[
+  {
+    "id": "toeic_part2_001",
+    "prompt": "Where did you put the quarterly sales report?",
+    "options": [
+      {
+        "label": "A",
+        "text": "On your desk, next to the printer."
+      },
+      {
+        "label": "B",
+        "text": "It was a quarterly meeting."
+      },
+      {
+        "label": "C",
+        "text": "Yes, I reported it this morning."
+      }
+    ],
+    "answer": "A",
+    "explanation": "B 重複問句裡的 quarterly 但沒有回答地點。C 用 report 的動詞形式製造發音干擾，而且 Where 開頭的問句不能用 Yes 回答。",
+    "question_type": "where",
+    "voices": {
+      "prompt": "us-f",
+      "responses": "gb-m"
+    },
+    "audio": "part2/toeic_part2_001.mp3"
+  },
+  {
+    "id": "toeic_part2_002",
+    "prompt": "When is the new branch opening?",
+    "options": [
+      {
+        "label": "A",
+        "text": "In the shopping district downtown."
+      },
+      {
+        "label": "B",
+        "text": "Not until the end of next month."
+      },
+      {
+        "label": "C",
+        "text": "She opened the account yesterday."
+      }
+    ],
+    "answer": "B",
+    "explanation": "A 回答的是地點不是時間，是 Where 的答案。C 用 open 的過去式製造發音干擾，主詞也對不上。",
+    "question_type": "when",
+    "voices": {
+      "prompt": "gb-f",
+      "responses": "us-m"
+    },
+    "audio": "part2/toeic_part2_002.mp3"
+  },
+  {
+    "id": "toeic_part2_003",
+    "prompt": "Who is handling the Anderson account now?",
+    "options": [
+      {
+        "label": "A",
+        "text": "At the branch on Fifth Street."
+      },
+      {
+        "label": "B",
+        "text": "Because the previous manager left."
+      },
+      {
+        "label": "C",
+        "text": "Ms. Tanaka took it over last week."
+      }
+    ],
+    "answer": "C",
+    "explanation": "A 回答地點，B 回答原因，兩個都答了沒被問的問題。只有 C 指出了人。",
+    "question_type": "who",
+    "voices": {
+      "prompt": "au-f",
+      "responses": "us-m"
+    },
+    "audio": "part2/toeic_part2_003.mp3"
+  },
+  {
+    "id": "toeic_part2_004",
+    "prompt": "How long does the training session usually run?",
+    "options": [
+      {
+        "label": "A",
+        "text": "About three hours with a short break."
+      },
+      {
+        "label": "B",
+        "text": "The trainer runs every morning."
+      },
+      {
+        "label": "C",
+        "text": "In the conference room on the fourth floor."
+      }
+    ],
+    "answer": "A",
+    "explanation": "B 抓住 run 這個字但用的是慢跑的意思，是典型的一字多義干擾。C 回答地點。",
+    "question_type": "how",
+    "voices": {
+      "prompt": "us-m",
+      "responses": "gb-f"
+    },
+    "audio": "part2/toeic_part2_004.mp3"
+  },
+  {
+    "id": "toeic_part2_005",
+    "prompt": "Why was the shipment delayed?",
+    "options": [
+      {
+        "label": "A",
+        "text": "By express courier, I believe."
+      },
+      {
+        "label": "B",
+        "text": "Customs held it for inspection."
+      },
+      {
+        "label": "C",
+        "text": "We ship every Tuesday and Friday."
+      }
+    ],
+    "answer": "B",
+    "explanation": "A 回答的是運送方式，C 重複 ship 並回答頻率，兩個都沒回答原因。",
+    "question_type": "why",
+    "voices": {
+      "prompt": "gb-m",
+      "responses": "au-f"
+    },
+    "audio": "part2/toeic_part2_005.mp3"
+  },
+  {
+    "id": "toeic_part2_006",
+    "prompt": "Have you finished reviewing the contract?",
+    "options": [
+      {
+        "label": "A",
+        "text": "The review is in the newspaper."
+      },
+      {
+        "label": "B",
+        "text": "Not yet, I need another day."
+      },
+      {
+        "label": "C",
+        "text": "He signed it last Thursday."
+      }
+    ],
+    "answer": "B",
+    "explanation": "A 用 review 的名詞義製造干擾。C 回答了別人做的事，沒有回應問的人是否完成。",
+    "question_type": "yes-no",
+    "voices": {
+      "prompt": "us-f",
+      "responses": "au-m"
+    },
+    "audio": "part2/toeic_part2_006.mp3"
+  },
+  {
+    "id": "toeic_part2_007",
+    "prompt": "What time does the client's flight land?",
+    "options": [
+      {
+        "label": "A",
+        "text": "At Terminal Two, I think."
+      },
+      {
+        "label": "B",
+        "text": "The landlord called this morning."
+      },
+      {
+        "label": "C",
+        "text": "Around six, if it's on schedule."
+      }
+    ],
+    "answer": "C",
+    "explanation": "A 回答的是地點。B 用 land 與 landlord 的發音相近製造干擾，內容完全無關。",
+    "question_type": "what",
+    "voices": {
+      "prompt": "au-m",
+      "responses": "gb-f"
+    },
+    "audio": "part2/toeic_part2_007.mp3"
+  },
+  {
+    "id": "toeic_part2_008",
+    "prompt": "Could you send me the updated price list?",
+    "options": [
+      {
+        "label": "A",
+        "text": "Sure, I'll email it right away."
+      },
+      {
+        "label": "B",
+        "text": "The prices went up last quarter."
+      },
+      {
+        "label": "C",
+        "text": "She listed all the attendees."
+      }
+    ],
+    "answer": "A",
+    "explanation": "B 重複 price 但講的是漲價這件事，沒有回應請求。C 用 list 的動詞形式製造發音干擾。",
+    "question_type": "request",
+    "voices": {
+      "prompt": "gb-f",
+      "responses": "us-m"
+    },
+    "audio": "part2/toeic_part2_008.mp3"
+  },
+  {
+    "id": "toeic_part2_009",
+    "prompt": "The copier on this floor is out of paper.",
+    "options": [
+      {
+        "label": "A",
+        "text": "I'll refill it after lunch."
+      },
+      {
+        "label": "B",
+        "text": "Yes, I made three copies."
+      },
+      {
+        "label": "C",
+        "text": "The paper was published today."
+      }
+    ],
+    "answer": "A",
+    "explanation": "陳述句不是問句，適當的回應是提出行動。B 用 copy 的名詞形式，C 用 paper 的另一個意思，兩個都是字面干擾。",
+    "question_type": "statement",
+    "voices": {
+      "prompt": "us-m",
+      "responses": "au-f"
+    },
+    "audio": "part2/toeic_part2_009.mp3"
+  },
+  {
+    "id": "toeic_part2_010",
+    "prompt": "Would you rather meet on Tuesday or Wednesday?",
+    "options": [
+      {
+        "label": "A",
+        "text": "Yes, that works for me."
+      },
+      {
+        "label": "B",
+        "text": "Wednesday afternoon suits me better."
+      },
+      {
+        "label": "C",
+        "text": "We met at the trade show."
+      }
+    ],
+    "answer": "B",
+    "explanation": "選擇疑問句不能用 Yes 回答，A 直接出局。C 用 meet 的過去式，回答的是過去的事。",
+    "question_type": "choice",
+    "voices": {
+      "prompt": "au-f",
+      "responses": "gb-m"
+    },
+    "audio": "part2/toeic_part2_010.mp3"
+  },
+  {
+    "id": "toeic_part2_011",
+    "prompt": "Who should I contact about the expense policy?",
+    "options": [
+      {
+        "label": "A",
+        "text": "The finance department handles that."
+      },
+      {
+        "label": "B",
+        "text": "It's a fairly expensive policy."
+      },
+      {
+        "label": "C",
+        "text": "I lost my contact lens."
+      }
+    ],
+    "answer": "A",
+    "explanation": "B 用 expense 與 expensive 的同源字製造干擾。C 用 contact 的另一個意思，內容完全無關。",
+    "question_type": "who",
+    "voices": {
+      "prompt": "us-f",
+      "responses": "gb-m"
+    },
+    "audio": "part2/toeic_part2_011.mp3"
+  },
+  {
+    "id": "toeic_part2_012",
+    "prompt": "How did the presentation go this morning?",
+    "options": [
+      {
+        "label": "A",
+        "text": "I'm going there right now."
+      },
+      {
+        "label": "B",
+        "text": "Better than I expected, actually."
+      },
+      {
+        "label": "C",
+        "text": "In the main auditorium."
+      }
+    ],
+    "answer": "B",
+    "explanation": "A 用 go 的原義製造干擾，但問的是結果不是去哪裡。C 回答地點。",
+    "question_type": "how",
+    "voices": {
+      "prompt": "gb-m",
+      "responses": "us-f"
+    },
+    "audio": "part2/toeic_part2_012.mp3"
+  },
+  {
+    "id": "toeic_part2_013",
+    "prompt": "Where can I find the supply cabinet?",
+    "options": [
+      {
+        "label": "A",
+        "text": "We supply most of the local hotels."
+      },
+      {
+        "label": "B",
+        "text": "It's down the hall past the break room."
+      },
+      {
+        "label": "C",
+        "text": "The cabinet approved the measure."
+      }
+    ],
+    "answer": "B",
+    "explanation": "A 把 supply 當動詞用，C 把 cabinet 當內閣用，兩個都是一字多義的陷阱。",
+    "question_type": "where",
+    "voices": {
+      "prompt": "au-m",
+      "responses": "us-f"
+    },
+    "audio": "part2/toeic_part2_013.mp3"
+  },
+  {
+    "id": "toeic_part2_014",
+    "prompt": "Didn't we already approve this invoice?",
+    "options": [
+      {
+        "label": "A",
+        "text": "The voice recording was clear."
+      },
+      {
+        "label": "B",
+        "text": "No, that was a different one."
+      },
+      {
+        "label": "C",
+        "text": "He approves of the new layout."
+      }
+    ],
+    "answer": "B",
+    "explanation": "A 用 invoice 與 voice 的發音相近製造干擾。C 用 approve of 這個不同的片語，主詞也對不上。",
+    "question_type": "negative-question",
+    "voices": {
+      "prompt": "us-m",
+      "responses": "gb-f"
+    },
+    "audio": "part2/toeic_part2_014.mp3"
+  },
+  {
+    "id": "toeic_part2_015",
+    "prompt": "What should we do about the double booking?",
+    "options": [
+      {
+        "label": "A",
+        "text": "Let's move the smaller group to Room B."
+      },
+      {
+        "label": "B",
+        "text": "I booked a double room for him."
+      },
+      {
+        "label": "C",
+        "text": "She read the book twice."
+      }
+    ],
+    "answer": "A",
+    "explanation": "B 把 double booking 拆成 double room 與 booked，是把片語拆開用的干擾。C 用 book 的名詞義。",
+    "question_type": "what",
+    "voices": {
+      "prompt": "gb-f",
+      "responses": "au-m"
+    },
+    "audio": "part2/toeic_part2_015.mp3"
+  },
+  {
+    "id": "toeic_part2_016",
+    "prompt": "You've worked with this supplier before, haven't you?",
+    "options": [
+      {
+        "label": "A",
+        "text": "Yes, on two projects last year."
+      },
+      {
+        "label": "B",
+        "text": "The supply room is locked."
+      },
+      {
+        "label": "C",
+        "text": "It works fine now."
+      }
+    ],
+    "answer": "A",
+    "explanation": "附加問句問的是確認。B 用 supplier 與 supply 的同源字，C 用 work 的另一個意思。",
+    "question_type": "tag-question",
+    "voices": {
+      "prompt": "us-f",
+      "responses": "au-m"
+    },
+    "audio": "part2/toeic_part2_016.mp3"
+  },
+  {
+    "id": "toeic_part2_017",
+    "prompt": "When will the renovation be completed?",
+    "options": [
+      {
+        "label": "A",
+        "text": "By the end of the fiscal year."
+      },
+      {
+        "label": "B",
+        "text": "They renovated the lobby first."
+      },
+      {
+        "label": "C",
+        "text": "It's a complete set."
+      }
+    ],
+    "answer": "A",
+    "explanation": "B 重複 renovate 但講的是順序不是完工時間。C 用 complete 的形容詞義。",
+    "question_type": "when",
+    "voices": {
+      "prompt": "au-f",
+      "responses": "gb-m"
+    },
+    "audio": "part2/toeic_part2_017.mp3"
+  },
+  {
+    "id": "toeic_part2_018",
+    "prompt": "Why don't we postpone the launch until March?",
+    "options": [
+      {
+        "label": "A",
+        "text": "The launch was very successful."
+      },
+      {
+        "label": "B",
+        "text": "That might give us enough time."
+      },
+      {
+        "label": "C",
+        "text": "I had lunch at noon."
+      }
+    ],
+    "answer": "B",
+    "explanation": "Why don't we 是提議不是問原因。A 重複 launch 但講成過去式。C 用 launch 與 lunch 的發音相近製造干擾。",
+    "question_type": "suggestion",
+    "voices": {
+      "prompt": "gb-m",
+      "responses": "us-f"
+    },
+    "audio": "part2/toeic_part2_018.mp3"
+  },
+  {
+    "id": "toeic_part2_019",
+    "prompt": "How many people signed up for the seminar?",
+    "options": [
+      {
+        "label": "A",
+        "text": "He signed the agreement yesterday."
+      },
+      {
+        "label": "B",
+        "text": "In the east wing, second floor."
+      },
+      {
+        "label": "C",
+        "text": "Thirty-two as of this morning."
+      }
+    ],
+    "answer": "C",
+    "explanation": "A 重複 sign 但用的是簽署的意思。B 回答地點。只有 C 給了數量。",
+    "question_type": "how-many",
+    "voices": {
+      "prompt": "us-m",
+      "responses": "gb-f"
+    },
+    "audio": "part2/toeic_part2_019.mp3"
+  },
+  {
+    "id": "toeic_part2_020",
+    "prompt": "Is the conference room available at three?",
+    "options": [
+      {
+        "label": "A",
+        "text": "It's booked until four."
+      },
+      {
+        "label": "B",
+        "text": "The conference was held in Osaka."
+      },
+      {
+        "label": "C",
+        "text": "Three copies, please."
+      }
+    ],
+    "answer": "A",
+    "explanation": "A 沒有直接說 No 但實質回答了不行，這種間接回答在 Part 2 很常見。B 重複 conference，C 重複 three。",
+    "question_type": "yes-no",
+    "voices": {
+      "prompt": "au-f",
+      "responses": "us-m"
+    },
+    "audio": "part2/toeic_part2_020.mp3"
+  },
+  {
+    "id": "toeic_part2_021",
+    "prompt": "Could you tell me where the nearest post office is?",
+    "options": [
+      {
+        "label": "A",
+        "text": "I posted it on the bulletin board."
+      },
+      {
+        "label": "B",
+        "text": "Two blocks north, next to the bank."
+      },
+      {
+        "label": "C",
+        "text": "The office closes at six."
+      }
+    ],
+    "answer": "B",
+    "explanation": "A 用 post 的動詞義，C 重複 office 但回答的是營業時間。",
+    "question_type": "request",
+    "voices": {
+      "prompt": "gb-f",
+      "responses": "au-m"
+    },
+    "audio": "part2/toeic_part2_021.mp3"
+  },
+  {
+    "id": "toeic_part2_022",
+    "prompt": "The new software update keeps crashing.",
+    "options": [
+      {
+        "label": "A",
+        "text": "Have you tried restarting your machine?"
+      },
+      {
+        "label": "B",
+        "text": "The stock price crashed last week."
+      },
+      {
+        "label": "C",
+        "text": "It's an updated version."
+      }
+    ],
+    "answer": "A",
+    "explanation": "遇到問題的陳述句，合理的回應是提出解法。B 用 crash 的另一個意思，C 重複 update。",
+    "question_type": "statement",
+    "voices": {
+      "prompt": "us-f",
+      "responses": "gb-m"
+    },
+    "audio": "part2/toeic_part2_022.mp3"
+  },
+  {
+    "id": "toeic_part2_023",
+    "prompt": "What's the deadline for submitting receipts?",
+    "options": [
+      {
+        "label": "A",
+        "text": "The fifteenth of every month."
+      },
+      {
+        "label": "B",
+        "text": "I received it yesterday."
+      },
+      {
+        "label": "C",
+        "text": "She submitted her resignation."
+      }
+    ],
+    "answer": "A",
+    "explanation": "B 用 receipt 與 receive 的同源字，C 重複 submit 但講的是完全不同的事。",
+    "question_type": "what",
+    "voices": {
+      "prompt": "au-m",
+      "responses": "us-f"
+    },
+    "audio": "part2/toeic_part2_023.mp3"
+  },
+  {
+    "id": "toeic_part2_024",
+    "prompt": "Should I book the flight or will you handle it?",
+    "options": [
+      {
+        "label": "A",
+        "text": "The flight attendant was helpful."
+      },
+      {
+        "label": "B",
+        "text": "Go ahead, I'm tied up this week."
+      },
+      {
+        "label": "C",
+        "text": "Yes, please book it."
+      }
+    ],
+    "answer": "B",
+    "explanation": "選擇疑問句不能用 Yes 回答，C 出局。A 重複 flight 但內容無關。",
+    "question_type": "choice",
+    "voices": {
+      "prompt": "gb-m",
+      "responses": "au-f"
+    },
+    "audio": "part2/toeic_part2_024.mp3"
+  },
+  {
+    "id": "toeic_part2_025",
+    "prompt": "How often do you update the inventory records?",
+    "options": [
+      {
+        "label": "A",
+        "text": "In the storage room downstairs."
+      },
+      {
+        "label": "B",
+        "text": "The record was broken last year."
+      },
+      {
+        "label": "C",
+        "text": "Twice a week, usually on Mondays and Thursdays."
+      }
+    ],
+    "answer": "C",
+    "explanation": "A 回答地點。B 用 record 的另一個意思，講的是紀錄被打破。只有 C 回答了頻率。",
+    "question_type": "how-often",
+    "voices": {
+      "prompt": "us-f",
+      "responses": "gb-m"
+    },
+    "audio": "part2/toeic_part2_025.mp3"
+  },
+  {
+    "id": "toeic_part2_026",
+    "prompt": "Who's going to lead the safety inspection on Thursday?",
+    "options": [
+      {
+        "label": "A",
+        "text": "It passed the inspection last year."
+      },
+      {
+        "label": "B",
+        "text": "Mr. Haddad volunteered for it."
+      },
+      {
+        "label": "C",
+        "text": "On Thursday afternoon."
+      }
+    ],
+    "answer": "B",
+    "explanation": "B 指出由 Mr. Haddad 負責，回答了 Who。A 重複 inspection，講的是去年的檢查結果。C 重複 Thursday，回答的是時間，是 When 的答案。",
+    "question_type": "who",
+    "voices": {
+      "prompt": "us-f",
+      "responses": "gb-m"
+    },
+    "audio": "part2/toeic_part2_026.mp3"
+  },
+  {
+    "id": "toeic_part2_027",
+    "prompt": "What did the caterer say about the lunch order?",
+    "options": [
+      {
+        "label": "A",
+        "text": "They can deliver it by noon."
+      },
+      {
+        "label": "B",
+        "text": "I'd like to order the salad."
+      },
+      {
+        "label": "C",
+        "text": "She's a great cook."
+      }
+    ],
+    "answer": "A",
+    "explanation": "A 轉述外燴業者的回覆，說中午前可以送到。B 重複 order，卻變成自己要點餐。C 從 caterer 聯想到廚藝，沒有回答業者說了什麼。",
+    "question_type": "what",
+    "voices": {
+      "prompt": "gb-m",
+      "responses": "au-f"
+    },
+    "audio": "part2/toeic_part2_027.mp3"
+  },
+  {
+    "id": "toeic_part2_028",
+    "prompt": "Where are the spare keys for the delivery van?",
+    "options": [
+      {
+        "label": "A",
+        "text": "Ask Priya, she drove it last."
+      },
+      {
+        "label": "B",
+        "text": "The van makes deliveries twice a day."
+      },
+      {
+        "label": "C",
+        "text": "Yes, they're spare parts."
+      }
+    ],
+    "answer": "A",
+    "explanation": "A 沒有直接說鑰匙在哪，但指出可以問最後開車的 Priya，是 Part 2 常見的間接回答。B 重複 van 與 delivery，講的是送貨次數。C 對 Where 問句回答 Yes，還把 spare 用在零件上。",
+    "question_type": "where",
+    "voices": {
+      "prompt": "us-m",
+      "responses": "au-f"
+    },
+    "audio": "part2/toeic_part2_028.mp3"
+  },
+  {
+    "id": "toeic_part2_029",
+    "prompt": "When does the parking garage close tonight?",
+    "options": [
+      {
+        "label": "A",
+        "text": "It's close to the station."
+      },
+      {
+        "label": "B",
+        "text": "Usually around eleven."
+      },
+      {
+        "label": "C",
+        "text": "On level three."
+      }
+    ],
+    "answer": "B",
+    "explanation": "B 回答了關門時間。A 把 close 當形容詞「靠近」用，是一字多義的干擾。C 回答的是樓層位置，是 Where 的答案。",
+    "question_type": "when",
+    "voices": {
+      "prompt": "au-m",
+      "responses": "us-f"
+    },
+    "audio": "part2/toeic_part2_029.mp3"
+  },
+  {
+    "id": "toeic_part2_030",
+    "prompt": "Why is the front entrance roped off?",
+    "options": [
+      {
+        "label": "A",
+        "text": "They're repainting the doors."
+      },
+      {
+        "label": "B",
+        "text": "The rope is in the storage closet."
+      },
+      {
+        "label": "C",
+        "text": "Since about nine this morning."
+      }
+    ],
+    "answer": "A",
+    "explanation": "A 說明原因是門正在重新油漆。B 重複 rope，講的是繩子放在哪裡。C 回答的是從什麼時候開始，不是原因。",
+    "question_type": "why",
+    "voices": {
+      "prompt": "gb-f",
+      "responses": "au-m"
+    },
+    "audio": "part2/toeic_part2_030.mp3"
+  },
+  {
+    "id": "toeic_part2_031",
+    "prompt": "How did you get here so quickly?",
+    "options": [
+      {
+        "label": "A",
+        "text": "Quick, the meeting is starting."
+      },
+      {
+        "label": "B",
+        "text": "Here are the files you wanted."
+      },
+      {
+        "label": "C",
+        "text": "I took the express train."
+      }
+    ],
+    "answer": "C",
+    "explanation": "C 說明搭快車過來，回答了方式。A 用 quickly 的同源字 quick 製造干擾。B 重複 here，但沒有回答怎麼來的。",
+    "question_type": "how",
+    "voices": {
+      "prompt": "au-f",
+      "responses": "us-m"
+    },
+    "audio": "part2/toeic_part2_031.mp3"
+  },
+  {
+    "id": "toeic_part2_032",
+    "prompt": "How many chairs do we need for the workshop?",
+    "options": [
+      {
+        "label": "A",
+        "text": "The chairperson will open it."
+      },
+      {
+        "label": "B",
+        "text": "Let me check the final guest list."
+      },
+      {
+        "label": "C",
+        "text": "In the workshop on the second floor."
+      }
+    ],
+    "answer": "B",
+    "explanation": "B 沒有直接給數字，但表示要先查最後的賓客名單，是合理的間接回答。A 用 chair 與 chairperson 製造干擾。C 重複 workshop，回答的是地點。",
+    "question_type": "how-many",
+    "voices": {
+      "prompt": "us-f",
+      "responses": "au-m"
+    },
+    "audio": "part2/toeic_part2_032.mp3"
+  },
+  {
+    "id": "toeic_part2_033",
+    "prompt": "How often does the shuttle run to the airport?",
+    "options": [
+      {
+        "label": "A",
+        "text": "Every twenty minutes during the day."
+      },
+      {
+        "label": "B",
+        "text": "The shuttle driver is very friendly."
+      },
+      {
+        "label": "C",
+        "text": "It takes about forty minutes."
+      }
+    ],
+    "answer": "A",
+    "explanation": "A 給了班次頻率。B 重複 shuttle，講的是司機。C 回答的是車程多久，是 How long 的答案。",
+    "question_type": "how-often",
+    "voices": {
+      "prompt": "gb-m",
+      "responses": "us-f"
+    },
+    "audio": "part2/toeic_part2_033.mp3"
+  },
+  {
+    "id": "toeic_part2_034",
+    "prompt": "How long will the system upgrade take?",
+    "options": [
+      {
+        "label": "A",
+        "text": "The new system is much faster."
+      },
+      {
+        "label": "B",
+        "text": "Most of the weekend, I'm told."
+      },
+      {
+        "label": "C",
+        "text": "Because the old software expired."
+      }
+    ],
+    "answer": "B",
+    "explanation": "B 回答升級大概要花整個週末。A 重複 system，講的是效能。C 回答的是原因，是 Why 的答案。",
+    "question_type": "how-long",
+    "voices": {
+      "prompt": "us-m",
+      "responses": "gb-f"
+    },
+    "audio": "part2/toeic_part2_034.mp3"
+  },
+  {
+    "id": "toeic_part2_035",
+    "prompt": "Is the new hire starting on Monday?",
+    "options": [
+      {
+        "label": "A",
+        "text": "The higher floors are quieter."
+      },
+      {
+        "label": "B",
+        "text": "We started the meeting on Monday."
+      },
+      {
+        "label": "C",
+        "text": "Actually, she's pushed it back a week."
+      }
+    ],
+    "answer": "C",
+    "explanation": "C 沒有直接說 No，但表示到職延後一週，實質回答了問題。A 用 hire 與 higher 的發音相同製造干擾。B 重複 start 與 Monday，講的是另一件事。",
+    "question_type": "yes-no",
+    "voices": {
+      "prompt": "au-m",
+      "responses": "gb-f"
+    },
+    "audio": "part2/toeic_part2_035.mp3"
+  },
+  {
+    "id": "toeic_part2_036",
+    "prompt": "Do you want the report printed or sent by email?",
+    "options": [
+      {
+        "label": "A",
+        "text": "Yes, it was a great report."
+      },
+      {
+        "label": "B",
+        "text": "Email is fine, thanks."
+      },
+      {
+        "label": "C",
+        "text": "He sent it from his phone."
+      }
+    ],
+    "answer": "B",
+    "explanation": "B 在兩個選項中選了 email。A 對選擇疑問句回答 Yes，又重複 report。C 重複 sent，主詞也對不上。",
+    "question_type": "choice",
+    "voices": {
+      "prompt": "gb-f",
+      "responses": "us-m"
+    },
+    "audio": "part2/toeic_part2_036.mp3"
+  },
+  {
+    "id": "toeic_part2_037",
+    "prompt": "The air conditioning in the meeting room isn't working.",
+    "options": [
+      {
+        "label": "A",
+        "text": "She's been working here since June."
+      },
+      {
+        "label": "B",
+        "text": "Air mail takes a lot longer."
+      },
+      {
+        "label": "C",
+        "text": "I'll let maintenance know."
+      }
+    ],
+    "answer": "C",
+    "explanation": "對問題的陳述，合理的回應是提出行動，C 表示會通知維修。A 重複 working，講的是工作年資。B 重複 air，講的是航空郵件。",
+    "question_type": "statement",
+    "voices": {
+      "prompt": "au-f",
+      "responses": "gb-m"
+    },
+    "audio": "part2/toeic_part2_037.mp3"
+  },
+  {
+    "id": "toeic_part2_038",
+    "prompt": "Could you hold the elevator for me, please?",
+    "options": [
+      {
+        "label": "A",
+        "text": "He held the record for years."
+      },
+      {
+        "label": "B",
+        "text": "Sure, I've got it."
+      },
+      {
+        "label": "C",
+        "text": "The elevator was inspected last week."
+      }
+    ],
+    "answer": "B",
+    "explanation": "B 答應幫忙按住電梯。A 用 hold 的過去式，講的是保持紀錄，主詞也對不上。C 重複 elevator，講的是檢查。",
+    "question_type": "request",
+    "voices": {
+      "prompt": "us-f",
+      "responses": "gb-m"
+    },
+    "audio": "part2/toeic_part2_038.mp3"
+  },
+  {
+    "id": "toeic_part2_039",
+    "prompt": "How about taking a taxi to the convention center?",
+    "options": [
+      {
+        "label": "A",
+        "text": "It's in the center of town."
+      },
+      {
+        "label": "B",
+        "text": "I took a picture of it."
+      },
+      {
+        "label": "C",
+        "text": "Good idea, it's starting to rain."
+      }
+    ],
+    "answer": "C",
+    "explanation": "How about 是提議，C 接受並說明理由。A 重複 center，回答的是位置。B 用 take 的過去式 took，講的是拍照。",
+    "question_type": "suggestion",
+    "voices": {
+      "prompt": "gb-m",
+      "responses": "au-f"
+    },
+    "audio": "part2/toeic_part2_039.mp3"
+  },
+  {
+    "id": "toeic_part2_040",
+    "prompt": "Would you like me to drive you to the airport tomorrow?",
+    "options": [
+      {
+        "label": "A",
+        "text": "That would be a big help."
+      },
+      {
+        "label": "B",
+        "text": "The airport is being expanded."
+      },
+      {
+        "label": "C",
+        "text": "I drove there yesterday."
+      }
+    ],
+    "answer": "A",
+    "explanation": "A 接受對方的提議。B 重複 airport，講的是擴建。C 用 drive 的過去式，講的是昨天的事。",
+    "question_type": "offer",
+    "voices": {
+      "prompt": "us-m",
+      "responses": "au-f"
+    },
+    "audio": "part2/toeic_part2_040.mp3"
+  },
+  {
+    "id": "toeic_part2_041",
+    "prompt": "Haven't you met our new marketing director yet?",
+    "options": [
+      {
+        "label": "A",
+        "text": "We met all our sales targets."
+      },
+      {
+        "label": "B",
+        "text": "The market opens at nine."
+      },
+      {
+        "label": "C",
+        "text": "Only briefly, at the reception."
+      }
+    ],
+    "answer": "C",
+    "explanation": "C 表示見過，但只在接待會上短暫碰面。A 重複 met，用在達成業績。B 用 marketing 與 market 製造干擾。",
+    "question_type": "negative-question",
+    "voices": {
+      "prompt": "au-m",
+      "responses": "us-f"
+    },
+    "audio": "part2/toeic_part2_041.mp3"
+  },
+  {
+    "id": "toeic_part2_042",
+    "prompt": "The workshop fees include lunch, don't they?",
+    "options": [
+      {
+        "label": "A",
+        "text": "She included everyone in the email."
+      },
+      {
+        "label": "B",
+        "text": "Yes, plus morning coffee."
+      },
+      {
+        "label": "C",
+        "text": "I'll have the chicken, please."
+      }
+    ],
+    "answer": "B",
+    "explanation": "附加問句是要確認，B 確認包含午餐並補充還有早上的咖啡。A 用 include 的過去式，講的是另一件事。C 從 lunch 聯想到點餐，沒有回答問題。",
+    "question_type": "tag-question",
+    "voices": {
+      "prompt": "gb-f",
+      "responses": "au-m"
+    },
+    "audio": "part2/toeic_part2_042.mp3"
+  },
+  {
+    "id": "toeic_part2_043",
+    "prompt": "Who left these boxes in the hallway?",
+    "options": [
+      {
+        "label": "A",
+        "text": "Turn left at the end of the hallway."
+      },
+      {
+        "label": "B",
+        "text": "Yes, I've left a message."
+      },
+      {
+        "label": "C",
+        "text": "Probably the movers, they were here earlier."
+      }
+    ],
+    "answer": "C",
+    "explanation": "C 推測是搬家工人留下的，回答了人。A 把 left 當「左邊」用，又重複 hallway。B 對 Who 問句回答 Yes，left 也換成留言的意思。",
+    "question_type": "who",
+    "voices": {
+      "prompt": "au-f",
+      "responses": "us-m"
+    },
+    "audio": "part2/toeic_part2_043.mp3"
+  },
+  {
+    "id": "toeic_part2_044",
+    "prompt": "What's the dress code for the awards dinner?",
+    "options": [
+      {
+        "label": "A",
+        "text": "Business formal, according to the invitation."
+      },
+      {
+        "label": "B",
+        "text": "The award went to the design team."
+      },
+      {
+        "label": "C",
+        "text": "My address is on the form."
+      }
+    ],
+    "answer": "A",
+    "explanation": "A 回答服裝規定是正式商務服裝。B 重複 award，講的是得獎者。C 用 dress 與 address 的發音相近製造干擾。",
+    "question_type": "what",
+    "voices": {
+      "prompt": "us-f",
+      "responses": "au-m"
+    },
+    "audio": "part2/toeic_part2_044.mp3"
+  },
+  {
+    "id": "toeic_part2_045",
+    "prompt": "Where are we holding the retirement party for Ms. Ferreira?",
+    "options": [
+      {
+        "label": "A",
+        "text": "She's retiring at the end of June."
+      },
+      {
+        "label": "B",
+        "text": "The party ended quite late."
+      },
+      {
+        "label": "C",
+        "text": "On the rooftop terrace, weather permitting."
+      }
+    ],
+    "answer": "C",
+    "explanation": "C 回答地點在頂樓露台。A 重複 retire，講的是退休日期，是 When 的答案。B 重複 party，講的是過去的聚會。",
+    "question_type": "where",
+    "voices": {
+      "prompt": "gb-m",
+      "responses": "us-f"
+    },
+    "audio": "part2/toeic_part2_045.mp3"
+  },
+  {
+    "id": "toeic_part2_046",
+    "prompt": "When will the new menu be available in the cafeteria?",
+    "options": [
+      {
+        "label": "A",
+        "text": "It's on the ground floor."
+      },
+      {
+        "label": "B",
+        "text": "The chef said sometime next week."
+      },
+      {
+        "label": "C",
+        "text": "Yes, I've seen the menu."
+      }
+    ],
+    "answer": "B",
+    "explanation": "B 轉述主廚的說法，回答了時間。A 回答的是餐廳位置。C 對 When 問句回答 Yes，只是重複 menu。",
+    "question_type": "when",
+    "voices": {
+      "prompt": "us-m",
+      "responses": "gb-f"
+    },
+    "audio": "part2/toeic_part2_046.mp3"
+  },
+  {
+    "id": "toeic_part2_047",
+    "prompt": "Why did Ms. Okafor cancel her trip to Lisbon?",
+    "options": [
+      {
+        "label": "A",
+        "text": "You'd have to ask her assistant."
+      },
+      {
+        "label": "B",
+        "text": "She bought a round trip ticket."
+      },
+      {
+        "label": "C",
+        "text": "By the end of the week."
+      }
+    ],
+    "answer": "A",
+    "explanation": "A 沒有直接說原因，但建議去問她的助理，是 Part 2 常見的「我不清楚，去問某人」型回答。B 重複 trip，講的是機票種類。C 回答的是時間，不是原因。",
+    "question_type": "why",
+    "voices": {
+      "prompt": "au-m",
+      "responses": "gb-f"
+    },
+    "audio": "part2/toeic_part2_047.mp3"
+  },
+  {
+    "id": "toeic_part2_048",
+    "prompt": "How do I reserve a desk in the shared workspace?",
+    "options": [
+      {
+        "label": "A",
+        "text": "I'll reserve my comments until later."
+      },
+      {
+        "label": "B",
+        "text": "The desk lamp needs a new bulb."
+      },
+      {
+        "label": "C",
+        "text": "Through the booking app on your laptop."
+      }
+    ],
+    "answer": "C",
+    "explanation": "C 說明用訂位程式預約，回答了方式。A 用 reserve 的另一個意思「保留」。B 重複 desk，內容無關。",
+    "question_type": "how",
+    "voices": {
+      "prompt": "gb-f",
+      "responses": "us-m"
+    },
+    "audio": "part2/toeic_part2_048.mp3"
+  },
+  {
+    "id": "toeic_part2_049",
+    "prompt": "How many vacation days do new employees get?",
+    "options": [
+      {
+        "label": "A",
+        "text": "They're new to the company."
+      },
+      {
+        "label": "B",
+        "text": "Fifteen in their first year."
+      },
+      {
+        "label": "C",
+        "text": "We vacationed in Spain last year."
+      }
+    ],
+    "answer": "B",
+    "explanation": "B 給了天數。A 重複 new，沒有回答數量。C 用 vacation 的動詞形式，講的是自己的旅行。",
+    "question_type": "how-many",
+    "voices": {
+      "prompt": "au-f",
+      "responses": "gb-m"
+    },
+    "audio": "part2/toeic_part2_049.mp3"
+  },
+  {
+    "id": "toeic_part2_050",
+    "prompt": "How often is the staff newsletter sent out?",
+    "options": [
+      {
+        "label": "A",
+        "text": "The communications team writes it."
+      },
+      {
+        "label": "B",
+        "text": "The news surprised everyone."
+      },
+      {
+        "label": "C",
+        "text": "On the first Monday of every month."
+      }
+    ],
+    "answer": "C",
+    "explanation": "C 給了發送頻率。A 回答的是誰負責，是 Who 的答案。B 用 newsletter 與 news 製造干擾。",
+    "question_type": "how-often",
+    "voices": {
+      "prompt": "us-f",
+      "responses": "gb-m"
+    },
+    "audio": "part2/toeic_part2_050.mp3"
+  },
+  {
+    "id": "toeic_part2_051",
+    "prompt": "How long have you been working at this branch?",
+    "options": [
+      {
+        "label": "A",
+        "text": "Since it opened, so about six years."
+      },
+      {
+        "label": "B",
+        "text": "The branch is on Pine Avenue."
+      },
+      {
+        "label": "C",
+        "text": "It's a long drive from here."
+      }
+    ],
+    "answer": "A",
+    "explanation": "A 回答了在這裡工作多久。B 重複 branch，回答的是地點。C 重複 long，講的是開車距離。",
+    "question_type": "how-long",
+    "voices": {
+      "prompt": "gb-m",
+      "responses": "au-f"
+    },
+    "audio": "part2/toeic_part2_051.mp3"
+  },
+  {
+    "id": "toeic_part2_052",
+    "prompt": "Did you get a chance to look at my proposal?",
+    "options": [
+      {
+        "label": "A",
+        "text": "There's a good chance it'll rain."
+      },
+      {
+        "label": "B",
+        "text": "I'm halfway through it."
+      },
+      {
+        "label": "C",
+        "text": "She proposed a new schedule."
+      }
+    ],
+    "answer": "B",
+    "explanation": "B 沒說 Yes 或 No，但表示看到一半，實質回答了問題。A 重複 chance，講的是降雨機率。C 用 proposal 的動詞 propose，主詞也對不上。",
+    "question_type": "yes-no",
+    "voices": {
+      "prompt": "us-m",
+      "responses": "au-f"
+    },
+    "audio": "part2/toeic_part2_052.mp3"
+  },
+  {
+    "id": "toeic_part2_053",
+    "prompt": "Should we hold the meeting in person or online?",
+    "options": [
+      {
+        "label": "A",
+        "text": "Online is easier for the overseas staff."
+      },
+      {
+        "label": "B",
+        "text": "Yes, I'll hold it for you."
+      },
+      {
+        "label": "C",
+        "text": "The person at the front desk."
+      }
+    ],
+    "answer": "A",
+    "explanation": "A 在兩者中選了線上，並說明理由。B 對選擇疑問句回答 Yes，hold 也換成別的用法。C 重複 person，內容無關。",
+    "question_type": "choice",
+    "voices": {
+      "prompt": "au-m",
+      "responses": "us-f"
+    },
+    "audio": "part2/toeic_part2_053.mp3"
+  },
+  {
+    "id": "toeic_part2_054",
+    "prompt": "I can't find the charger for my laptop.",
+    "options": [
+      {
+        "label": "A",
+        "text": "The charge was refunded yesterday."
+      },
+      {
+        "label": "B",
+        "text": "It's on sale this week."
+      },
+      {
+        "label": "C",
+        "text": "You can borrow mine for now."
+      }
+    ],
+    "answer": "C",
+    "explanation": "C 提議先借自己的充電器，是對問題的合理回應。A 用 charger 與 charge 製造干擾。B 從 laptop 聯想到特價，沒有回應問題。",
+    "question_type": "statement",
+    "voices": {
+      "prompt": "gb-f",
+      "responses": "au-m"
+    },
+    "audio": "part2/toeic_part2_054.mp3"
+  },
+  {
+    "id": "toeic_part2_055",
+    "prompt": "Let's ask the vendor for a better discount.",
+    "options": [
+      {
+        "label": "A",
+        "text": "Good point, I'll call them this afternoon."
+      },
+      {
+        "label": "B",
+        "text": "The vendor's booth is near the entrance."
+      },
+      {
+        "label": "C",
+        "text": "It was counted twice."
+      }
+    ],
+    "answer": "A",
+    "explanation": "A 接受提議並說下午會聯絡廠商。B 重複 vendor，講的是攤位位置。C 用 discount 與 counted 的發音相近製造干擾。",
+    "question_type": "suggestion",
+    "voices": {
+      "prompt": "au-f",
+      "responses": "us-m"
+    },
+    "audio": "part2/toeic_part2_055.mp3"
+  },
+  {
+    "id": "toeic_part2_056",
+    "prompt": "Would you mind proofreading this press release before lunch?",
+    "options": [
+      {
+        "label": "A",
+        "text": "The press conference ran long."
+      },
+      {
+        "label": "B",
+        "text": "Not at all, leave it with me."
+      },
+      {
+        "label": "C",
+        "text": "We had lunch at the Thai place."
+      }
+    ],
+    "answer": "B",
+    "explanation": "Would you mind 的請求用 Not at all 表示願意，B 正確。A 重複 press，講的是記者會。C 重複 lunch，講的是吃飯地點。",
+    "question_type": "request",
+    "voices": {
+      "prompt": "us-f",
+      "responses": "au-m"
+    },
+    "audio": "part2/toeic_part2_056.mp3"
+  },
+  {
+    "id": "toeic_part2_057",
+    "prompt": "Can I get you something to drink while you wait?",
+    "options": [
+      {
+        "label": "A",
+        "text": "I've waited about ten minutes."
+      },
+      {
+        "label": "B",
+        "text": "They got a new vending machine."
+      },
+      {
+        "label": "C",
+        "text": "Just some water, thanks."
+      }
+    ],
+    "answer": "C",
+    "explanation": "C 接受提議並說要水。A 重複 wait，講的是已經等了多久。B 重複 got，從飲料聯想到販賣機，沒有回應提議。",
+    "question_type": "offer",
+    "voices": {
+      "prompt": "gb-m",
+      "responses": "us-f"
+    },
+    "audio": "part2/toeic_part2_057.mp3"
+  },
+  {
+    "id": "toeic_part2_058",
+    "prompt": "Isn't the museum closed on Mondays?",
+    "options": [
+      {
+        "label": "A",
+        "text": "The museum has a new exhibit."
+      },
+      {
+        "label": "B",
+        "text": "Only in the winter."
+      },
+      {
+        "label": "C",
+        "text": "It's close to the park."
+      }
+    ],
+    "answer": "B",
+    "explanation": "B 補充說只有冬天週一休館，間接回答了問題。A 重複 museum，講的是展覽。C 把 closed 換成 close「靠近」的意思。",
+    "question_type": "negative-question",
+    "voices": {
+      "prompt": "us-m",
+      "responses": "gb-f"
+    },
+    "audio": "part2/toeic_part2_058.mp3"
+  },
+  {
+    "id": "toeic_part2_059",
+    "prompt": "You're presenting the budget at tomorrow's meeting, aren't you?",
+    "options": [
+      {
+        "label": "A",
+        "text": "Actually, Tomas is doing it now."
+      },
+      {
+        "label": "B",
+        "text": "Thanks for the present."
+      },
+      {
+        "label": "C",
+        "text": "The budget hotel was very clean."
+      }
+    ],
+    "answer": "A",
+    "explanation": "A 間接回答，表示現在改由 Tomas 負責。B 用 present 的名詞義「禮物」。C 重複 budget，講的是平價旅館。",
+    "question_type": "tag-question",
+    "voices": {
+      "prompt": "au-m",
+      "responses": "gb-f"
+    },
+    "audio": "part2/toeic_part2_059.mp3"
+  },
+  {
+    "id": "toeic_part2_060",
+    "prompt": "Where can I recycle these old batteries?",
+    "options": [
+      {
+        "label": "A",
+        "text": "There's a bin by the loading dock."
+      },
+      {
+        "label": "B",
+        "text": "They're about two years old."
+      },
+      {
+        "label": "C",
+        "text": "The battery is fully charged."
+      }
+    ],
+    "answer": "A",
+    "explanation": "A 回答了回收的地點。B 重複 old，回答的是電池用了多久。C 重複 battery，講的是電量。",
+    "question_type": "where",
+    "voices": {
+      "prompt": "gb-f",
+      "responses": "us-m"
+    },
+    "audio": "part2/toeic_part2_060.mp3"
+  },
+  {
+    "id": "toeic_part2_061",
+    "prompt": "What's the password for the guest wi-fi?",
+    "options": [
+      {
+        "label": "A",
+        "text": "The guests arrived early."
+      },
+      {
+        "label": "B",
+        "text": "It's posted by the reception desk."
+      },
+      {
+        "label": "C",
+        "text": "Yes, it passed."
+      }
+    ],
+    "answer": "B",
+    "explanation": "B 沒有直接念出密碼，但告訴對方去哪裡看，是合理的間接回答。A 重複 guest，講的是客人抵達。C 用 password 與 passed 製造干擾，而且 What 問句不能用 Yes 回答。",
+    "question_type": "what",
+    "voices": {
+      "prompt": "au-f",
+      "responses": "gb-m"
+    },
+    "audio": "part2/toeic_part2_061.mp3"
+  },
+  {
+    "id": "toeic_part2_062",
+    "prompt": "Who's picking up the visitors from the train station?",
+    "options": [
+      {
+        "label": "A",
+        "text": "They're visiting the new plant."
+      },
+      {
+        "label": "B",
+        "text": "From platform four."
+      },
+      {
+        "label": "C",
+        "text": "I think Lena volunteered."
+      }
+    ],
+    "answer": "C",
+    "explanation": "C 指出是 Lena，回答了人。A 用 visitor 與 visit 製造干擾。B 回答的是地點。",
+    "question_type": "who",
+    "voices": {
+      "prompt": "us-f",
+      "responses": "gb-m"
+    },
+    "audio": "part2/toeic_part2_062.mp3"
+  },
+  {
+    "id": "toeic_part2_063",
+    "prompt": "When is the next train to Brighton?",
+    "options": [
+      {
+        "label": "A",
+        "text": "From platform six."
+      },
+      {
+        "label": "B",
+        "text": "The training was very useful."
+      },
+      {
+        "label": "C",
+        "text": "There's one at half past."
+      }
+    ],
+    "answer": "C",
+    "explanation": "C 回答下一班車在整點過半出發。A 回答的是月台位置。B 用 train 與 training 製造干擾。",
+    "question_type": "when",
+    "voices": {
+      "prompt": "gb-m",
+      "responses": "au-f"
+    },
+    "audio": "part2/toeic_part2_063.mp3"
+  },
+  {
+    "id": "toeic_part2_064",
+    "prompt": "How was the cooking class you signed up for?",
+    "options": [
+      {
+        "label": "A",
+        "text": "I learned a lot, actually."
+      },
+      {
+        "label": "B",
+        "text": "The class starts at seven."
+      },
+      {
+        "label": "C",
+        "text": "I signed up online."
+      }
+    ],
+    "answer": "A",
+    "explanation": "How was 問的是感想，A 說學到很多。B 重複 class，回答的是時間。C 重複 signed up，回答的是報名方式。",
+    "question_type": "how",
+    "voices": {
+      "prompt": "us-m",
+      "responses": "au-f"
+    },
+    "audio": "part2/toeic_part2_064.mp3"
+  },
+  {
+    "id": "toeic_part2_065",
+    "prompt": "Why is the cafe closed today?",
+    "options": [
+      {
+        "label": "A",
+        "text": "Until four this afternoon."
+      },
+      {
+        "label": "B",
+        "text": "There's a plumbing problem."
+      },
+      {
+        "label": "C",
+        "text": "I'll have a latte, please."
+      }
+    ],
+    "answer": "B",
+    "explanation": "B 說明原因是水管出問題。A 回答的是時間。C 從 cafe 聯想到點咖啡，沒有回答原因。",
+    "question_type": "why",
+    "voices": {
+      "prompt": "au-m",
+      "responses": "us-f"
+    },
+    "audio": "part2/toeic_part2_065.mp3"
+  },
+  {
+    "id": "toeic_part2_066",
+    "prompt": "Are you coming to the team dinner on Friday?",
+    "options": [
+      {
+        "label": "A",
+        "text": "I wouldn't miss it."
+      },
+      {
+        "label": "B",
+        "text": "The team won on Friday."
+      },
+      {
+        "label": "C",
+        "text": "We had pasta for dinner."
+      }
+    ],
+    "answer": "A",
+    "explanation": "A 用 I wouldn't miss it 表示一定會去，是間接的肯定回答。B 重複 team 與 Friday，講的是比賽。C 重複 dinner，講的是吃了什麼。",
+    "question_type": "yes-no",
+    "voices": {
+      "prompt": "gb-f",
+      "responses": "au-m"
+    },
+    "audio": "part2/toeic_part2_066.mp3"
+  },
+  {
+    "id": "toeic_part2_067",
+    "prompt": "How long is the warranty on this printer?",
+    "options": [
+      {
+        "label": "A",
+        "text": "It's a long table."
+      },
+      {
+        "label": "B",
+        "text": "The printer's out of toner."
+      },
+      {
+        "label": "C",
+        "text": "Two years from the date of purchase."
+      }
+    ],
+    "answer": "C",
+    "explanation": "C 回答保固期是購買後兩年。A 重複 long，講的是桌子。B 重複 printer，講的是碳粉用完。",
+    "question_type": "how-long",
+    "voices": {
+      "prompt": "au-f",
+      "responses": "us-m"
+    },
+    "audio": "part2/toeic_part2_067.mp3"
+  },
+  {
+    "id": "toeic_part2_068",
+    "prompt": "Would you prefer a window seat or an aisle seat?",
+    "options": [
+      {
+        "label": "A",
+        "text": "Yes, I'd prefer that."
+      },
+      {
+        "label": "B",
+        "text": "Whichever is closer to the front."
+      },
+      {
+        "label": "C",
+        "text": "I'll be there by seven."
+      }
+    ],
+    "answer": "B",
+    "explanation": "B 表示哪個都好，只要靠前面，是選擇疑問句常見的回答。A 對選擇疑問句回答 Yes。C 用 aisle 與 I'll 的發音相同製造干擾。",
+    "question_type": "choice",
+    "voices": {
+      "prompt": "us-f",
+      "responses": "au-m"
+    },
+    "audio": "part2/toeic_part2_068.mp3"
+  },
+  {
+    "id": "toeic_part2_069",
+    "prompt": "The client wants to move the deadline up by two days.",
+    "options": [
+      {
+        "label": "A",
+        "text": "They moved to a new office."
+      },
+      {
+        "label": "B",
+        "text": "She's waiting on the other line."
+      },
+      {
+        "label": "C",
+        "text": "Then we'll need extra help this week."
+      }
+    ],
+    "answer": "C",
+    "explanation": "C 針對截止日提前提出因應做法。A 重複 move，講的是搬辦公室。B 用 deadline 與 line 的發音相近製造干擾，內容無關。",
+    "question_type": "statement",
+    "voices": {
+      "prompt": "gb-m",
+      "responses": "us-f"
+    },
+    "audio": "part2/toeic_part2_069.mp3"
+  },
+  {
+    "id": "toeic_part2_070",
+    "prompt": "Can you show me how to use the new scanner?",
+    "options": [
+      {
+        "label": "A",
+        "text": "Sure, it's easier than it looks."
+      },
+      {
+        "label": "B",
+        "text": "The show was sold out."
+      },
+      {
+        "label": "C",
+        "text": "Scan the code at the door."
+      }
+    ],
+    "answer": "A",
+    "explanation": "A 答應示範。B 用 show 的名詞義「表演」。C 用 scanner 的動詞 scan，內容無關。",
+    "question_type": "request",
+    "voices": {
+      "prompt": "us-m",
+      "responses": "gb-f"
+    },
+    "audio": "part2/toeic_part2_070.mp3"
+  },
+  {
+    "id": "toeic_part2_071",
+    "prompt": "We could ask the hotel for a late checkout.",
+    "options": [
+      {
+        "label": "A",
+        "text": "I've checked it twice already."
+      },
+      {
+        "label": "B",
+        "text": "That's worth a try, I'll call them."
+      },
+      {
+        "label": "C",
+        "text": "The hotel has a rooftop pool."
+      }
+    ],
+    "answer": "B",
+    "explanation": "B 接受提議並說會打電話。A 用 checkout 與 checked 製造干擾。C 重複 hotel，內容無關。",
+    "question_type": "suggestion",
+    "voices": {
+      "prompt": "au-m",
+      "responses": "gb-f"
+    },
+    "audio": "part2/toeic_part2_071.mp3"
+  },
+  {
+    "id": "toeic_part2_072",
+    "prompt": "Do you want me to take notes during the call?",
+    "options": [
+      {
+        "label": "A",
+        "text": "That'd be really helpful."
+      },
+      {
+        "label": "B",
+        "text": "I noticed that too."
+      },
+      {
+        "label": "C",
+        "text": "The call lasted an hour."
+      }
+    ],
+    "answer": "A",
+    "explanation": "A 接受對方的提議。B 用 notes 與 noticed 的發音相近製造干擾。C 重複 call，講的是通話時間。",
+    "question_type": "offer",
+    "voices": {
+      "prompt": "gb-f",
+      "responses": "us-m"
+    },
+    "audio": "part2/toeic_part2_072.mp3"
+  },
+  {
+    "id": "toeic_part2_073",
+    "prompt": "Wasn't the training manual supposed to arrive today?",
+    "options": [
+      {
+        "label": "A",
+        "text": "It's been delayed until Monday."
+      },
+      {
+        "label": "B",
+        "text": "We train new staff every spring."
+      },
+      {
+        "label": "C",
+        "text": "It's a manual transmission."
+      }
+    ],
+    "answer": "A",
+    "explanation": "A 說明延到週一，間接回應了否定疑問句。B 用 training 的動詞 train。C 把 manual 用在手排車上。",
+    "question_type": "negative-question",
+    "voices": {
+      "prompt": "au-f",
+      "responses": "gb-m"
+    },
+    "audio": "part2/toeic_part2_073.mp3"
+  },
+  {
+    "id": "toeic_part2_074",
+    "prompt": "The parking lot is being repaved next week, isn't it?",
+    "options": [
+      {
+        "label": "A",
+        "text": "I paid for the parking."
+      },
+      {
+        "label": "B",
+        "text": "That's what the notice said."
+      },
+      {
+        "label": "C",
+        "text": "Next week works for me."
+      }
+    ],
+    "answer": "B",
+    "explanation": "B 引用公告內容確認，是間接的肯定回答。A 重複 parking，paid 與 paved 發音相近。C 重複 next week，回應的卻是約時間。",
+    "question_type": "tag-question",
+    "voices": {
+      "prompt": "us-f",
+      "responses": "gb-m"
+    },
+    "audio": "part2/toeic_part2_074.mp3"
+  },
+  {
+    "id": "toeic_part2_075",
+    "prompt": "Who should I ask about a replacement security badge?",
+    "options": [
+      {
+        "label": "A",
+        "text": "Yes, I'll ask him."
+      },
+      {
+        "label": "B",
+        "text": "It's a replacement part."
+      },
+      {
+        "label": "C",
+        "text": "The front desk handles those."
+      }
+    ],
+    "answer": "C",
+    "explanation": "C 指出由櫃台處理，回答了該問誰。A 對 Who 問句回答 Yes。B 重複 replacement，講的是零件。",
+    "question_type": "who",
+    "voices": {
+      "prompt": "gb-m",
+      "responses": "au-f"
+    },
+    "audio": "part2/toeic_part2_075.mp3"
+  }
+]

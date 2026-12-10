@@ -28,7 +28,7 @@ Originally extracted from [ai-english-tutor](https://github.com/seikaikyo/ai-eng
 - **636 reading questions**: 200 Part 5 sentences, 51 Part 6 passages (200 blanks), 65 Part 7 sets (236 questions: 47 single passages, 8 double and 10 triple multi-passage sets, including sentence-insertion items)
 - **6,228-word vocabulary**: flashcards with English definitions, Traditional Chinese glosses, phonetics, inflected forms and two workplace example sentences each, filterable by source list and difficulty band, plus a four-choice vocabulary quiz that feeds the same score tracking
 - **Pronunciation in six voices**: American, British and Australian, male and female, generated once and served as audio so every listener hears the same thing regardless of their device
-- **Listening Part 2**: 25 question-response items played once with nothing on screen, the way the real section works; the prompt, the options and the answer stay server-side until the round is over
+- **Listening Parts 1 to 4**: 18 photographs, 75 question-response items, 39 conversations (including three-speaker sets) and 30 talks; Parts 3 and 4 include graphic questions with a table and speaker-intent questions. Audio plays once, and transcripts, answers and explanations stay server-side until the round is over
 - **Per-browser progress**: each browser gets an anonymous id on first visit, so several people can share the link without their progress and scores mixing
 
 ## Architecture

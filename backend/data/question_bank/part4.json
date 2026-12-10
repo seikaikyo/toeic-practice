@@ -1,0 +1,3351 @@
+[
+  {
+    "id": "toeic_part4_001",
+    "topic": "a voicemail about a delayed delivery",
+    "turns": [
+      {
+        "speaker": "M",
+        "voice": "us-m",
+        "text": "Hello, this is Greg Ramirez calling from Cornerstone Supply about the order you placed last week."
+      },
+      {
+        "speaker": "M",
+        "voice": "us-m",
+        "text": "The pallets were scheduled to reach your warehouse on Wednesday, but our carrier had a mechanical problem at the depot."
+      },
+      {
+        "speaker": "M",
+        "voice": "us-m",
+        "text": "We can deliver the whole order on Friday morning, or split the shipment and send half of it tomorrow."
+      },
+      {
+        "speaker": "M",
+        "voice": "us-m",
+        "text": "Whichever you prefer, please call me back at extension four one two before five o'clock today."
+      }
+    ],
+    "questions": [
+      {
+        "number": 1,
+        "text": "Why is the speaker calling?",
+        "options": [
+          {
+            "label": "A",
+            "text": "To confirm a payment"
+          },
+          {
+            "label": "B",
+            "text": "To report a shipping delay"
+          },
+          {
+            "label": "C",
+            "text": "To place a larger order"
+          },
+          {
+            "label": "D",
+            "text": "To close an account"
+          }
+        ],
+        "answer": "B",
+        "explanation": "第二句說原訂週三送達的棧板因為貨運業者機械故障而延誤，整通留言都在處理這件事。A 通篇沒有提到付款，C 與 D 也沒有依據。"
+      },
+      {
+        "number": 2,
+        "text": "What caused the problem?",
+        "options": [
+          {
+            "label": "A",
+            "text": "A truck broke down."
+          },
+          {
+            "label": "B",
+            "text": "A warehouse was closed."
+          },
+          {
+            "label": "C",
+            "text": "An order was lost."
+          },
+          {
+            "label": "D",
+            "text": "A road was flooded."
+          }
+        ],
+        "answer": "A",
+        "explanation": "原文說 our carrier had a mechanical problem at the depot，指運送車輛故障。B、C、D 都是聽起來合理但原文沒說的情境。"
+      },
+      {
+        "number": 3,
+        "text": "What does the speaker ask the listener to do?",
+        "options": [
+          {
+            "label": "A",
+            "text": "Visit the depot on Friday"
+          },
+          {
+            "label": "B",
+            "text": "Sign for half the pallets"
+          },
+          {
+            "label": "C",
+            "text": "Send a new order form"
+          },
+          {
+            "label": "D",
+            "text": "Return his call today"
+          }
+        ],
+        "answer": "D",
+        "explanation": "最後一句 please call me back at extension four one two before five o'clock today。A 把 Friday 挪去配 depot，B 只是兩個選項之一不是他要求的動作。"
+      }
+    ],
+    "audio": "part4/toeic_part4_001.mp3"
+  },
+  {
+    "id": "toeic_part4_002",
+    "topic": "an office announcement about elevator maintenance",
+    "turns": [
+      {
+        "speaker": "W",
+        "voice": "gb-f",
+        "text": "Attention, everyone. This is Helen Brooks from Facilities with a short notice about the building."
+      },
+      {
+        "speaker": "W",
+        "voice": "gb-f",
+        "text": "The two elevators in the north lobby will be out of service from Monday to Wednesday for their annual inspection."
+      },
+      {
+        "speaker": "W",
+        "voice": "gb-f",
+        "text": "During those three days, please use the south lobby elevators or the stairwell beside the mail room."
+      },
+      {
+        "speaker": "W",
+        "voice": "gb-f",
+        "text": "Deliveries will also move to the south entrance, so ask any visitors to sign in at that desk instead."
+      },
+      {
+        "speaker": "W",
+        "voice": "gb-f",
+        "text": "If you need help carrying equipment between floors, send a request to Facilities and we will arrange a porter."
+      }
+    ],
+    "questions": [
+      {
+        "number": 1,
+        "text": "What is the announcement mainly about?",
+        "options": [
+          {
+            "label": "A",
+            "text": "A change of office hours"
+          },
+          {
+            "label": "B",
+            "text": "A new security system"
+          },
+          {
+            "label": "C",
+            "text": "An elevator shutdown"
+          },
+          {
+            "label": "D",
+            "text": "A staff training day"
+          }
+        ],
+        "answer": "C",
+        "explanation": "第二句說北側大廳兩部電梯週一到週三停用做年度檢查，後面都在講停用期間怎麼辦。A、B、D 原文都沒提到。"
+      },
+      {
+        "number": 2,
+        "text": "Where should visitors sign in?",
+        "options": [
+          {
+            "label": "A",
+            "text": "At the north lobby desk"
+          },
+          {
+            "label": "B",
+            "text": "At the mail room counter"
+          },
+          {
+            "label": "C",
+            "text": "At the Facilities office"
+          },
+          {
+            "label": "D",
+            "text": "At the south entrance desk"
+          }
+        ],
+        "answer": "D",
+        "explanation": "原文說 Deliveries will also move to the south entrance, so ask any visitors to sign in at that desk。A 重複了原文出現過的 north lobby，但那是停用的地方不是報到處。"
+      },
+      {
+        "number": 3,
+        "text": "What can listeners request from Facilities?",
+        "options": [
+          {
+            "label": "A",
+            "text": "Help carrying equipment"
+          },
+          {
+            "label": "B",
+            "text": "A temporary parking pass"
+          },
+          {
+            "label": "C",
+            "text": "An extra set of keys"
+          },
+          {
+            "label": "D",
+            "text": "A refund for deliveries"
+          }
+        ],
+        "answer": "A",
+        "explanation": "最後一句說需要在樓層之間搬設備可以向總務申請，會安排搬運人員。B、C、D 都沒有出現在廣播內容裡。"
+      }
+    ],
+    "audio": "part4/toeic_part4_002.mp3"
+  },
+  {
+    "id": "toeic_part4_003",
+    "topic": "an airport announcement about a gate change",
+    "turns": [
+      {
+        "speaker": "M",
+        "voice": "au-m",
+        "text": "Good afternoon, passengers. This is an announcement for Northline flight two six seven to Vancouver."
+      },
+      {
+        "speaker": "M",
+        "voice": "au-m",
+        "text": "Because of a maintenance check on the aircraft, this flight will now depart from gate thirty one, not gate twelve."
+      },
+      {
+        "speaker": "M",
+        "voice": "au-m",
+        "text": "Gate thirty one is at the far end of the terminal, so please allow about ten minutes to walk there."
+      },
+      {
+        "speaker": "M",
+        "voice": "au-m",
+        "text": "Boarding will begin at three fifteen, twenty minutes later than the time printed on your ticket."
+      },
+      {
+        "speaker": "M",
+        "voice": "au-m",
+        "text": "Passengers traveling with small children may board first at the podium."
+      }
+    ],
+    "questions": [
+      {
+        "number": 1,
+        "text": "Where is the announcement being made?",
+        "options": [
+          {
+            "label": "A",
+            "text": "At an airport"
+          },
+          {
+            "label": "B",
+            "text": "At a train station"
+          },
+          {
+            "label": "C",
+            "text": "At a ferry port"
+          },
+          {
+            "label": "D",
+            "text": "At a bus terminal"
+          }
+        ],
+        "answer": "A",
+        "explanation": "flight、gate、aircraft、terminal、boarding 這些詞只可能出現在機場。B、C、D 都沒有對應線索。"
+      },
+      {
+        "number": 2,
+        "text": "Why has the gate changed?",
+        "options": [
+          {
+            "label": "A",
+            "text": "Bad weather at the destination"
+          },
+          {
+            "label": "B",
+            "text": "A shortage of crew members"
+          },
+          {
+            "label": "C",
+            "text": "A maintenance check on the plane"
+          },
+          {
+            "label": "D",
+            "text": "A crowded departure lounge"
+          }
+        ],
+        "answer": "C",
+        "explanation": "原文說 Because of a maintenance check on the aircraft。A、B、D 是航班異動常見的理由，但這段廣播都沒說。"
+      },
+      {
+        "number": 3,
+        "text": "What time will boarding begin?",
+        "options": [
+          {
+            "label": "A",
+            "text": "At two fifty five"
+          },
+          {
+            "label": "B",
+            "text": "At three fifteen"
+          },
+          {
+            "label": "C",
+            "text": "At three thirty one"
+          },
+          {
+            "label": "D",
+            "text": "At twelve o'clock"
+          }
+        ],
+        "answer": "B",
+        "explanation": "原文說 Boarding will begin at three fifteen。C 把登機門編號三十一當成時間，D 把原本的十二號登機門當成時間，都是數字錯置。"
+      }
+    ],
+    "audio": "part4/toeic_part4_003.mp3"
+  },
+  {
+    "id": "toeic_part4_004",
+    "topic": "a product introduction at a trade show",
+    "turns": [
+      {
+        "speaker": "W",
+        "voice": "us-f",
+        "text": "Thanks for stopping by. Let me show you the newest addition to our line, the Ridgeway B2 hand scanner."
+      },
+      {
+        "speaker": "W",
+        "voice": "us-f",
+        "text": "It weighs about half as much as the model it replaces, so warehouse staff can carry it through a full shift."
+      },
+      {
+        "speaker": "W",
+        "voice": "us-f",
+        "text": "It also charges in forty minutes, which is less than half the time the older unit needed."
+      },
+      {
+        "speaker": "W",
+        "voice": "us-f",
+        "text": "We are taking store orders this week only, and anything ordered before Friday ships at the introductory price."
+      },
+      {
+        "speaker": "W",
+        "voice": "us-f",
+        "text": "If you would like a demonstration unit for your shop, leave a business card with my colleague at the table."
+      }
+    ],
+    "questions": [
+      {
+        "number": 1,
+        "text": "Who most likely are the listeners?",
+        "options": [
+          {
+            "label": "A",
+            "text": "Factory inspectors"
+          },
+          {
+            "label": "B",
+            "text": "Software engineers"
+          },
+          {
+            "label": "C",
+            "text": "Delivery drivers"
+          },
+          {
+            "label": "D",
+            "text": "Store buyers"
+          }
+        ],
+        "answer": "D",
+        "explanation": "說話者提到 We are taking store orders 與 a demonstration unit for your shop，聽眾是來下單的店家採購。A、B、C 都跟下訂單這個動作對不上。"
+      },
+      {
+        "number": 2,
+        "text": "What is mentioned as an advantage of the product?",
+        "options": [
+          {
+            "label": "A",
+            "text": "It costs less to repair."
+          },
+          {
+            "label": "B",
+            "text": "It is lighter than the older model."
+          },
+          {
+            "label": "C",
+            "text": "It comes with free software."
+          },
+          {
+            "label": "D",
+            "text": "It works without a battery."
+          }
+        ],
+        "answer": "B",
+        "explanation": "原文說 It weighs about half as much as the model it replaces。D 剛好相反，原文說它四十分鐘充飽電，表示本來就要用電池。"
+      },
+      {
+        "number": 3,
+        "text": "What should listeners do to receive a demonstration unit?",
+        "options": [
+          {
+            "label": "A",
+            "text": "Order before Friday"
+          },
+          {
+            "label": "B",
+            "text": "Sign up on a website"
+          },
+          {
+            "label": "C",
+            "text": "Leave a business card"
+          },
+          {
+            "label": "D",
+            "text": "Visit the warehouse"
+          }
+        ],
+        "answer": "C",
+        "explanation": "最後一句說要試用機就留名片給同事。A 重複原文出現過的 before Friday，但那是拿優惠價的條件不是拿試用機的條件。"
+      }
+    ],
+    "audio": "part4/toeic_part4_004.mp3"
+  },
+  {
+    "id": "toeic_part4_005",
+    "topic": "a guided tour of a historic paper mill",
+    "turns": [
+      {
+        "speaker": "M",
+        "voice": "gb-m",
+        "text": "Welcome to the Ashford Paper Mill. My name is Colin and I will be your guide for the next ninety minutes."
+      },
+      {
+        "speaker": "M",
+        "voice": "gb-m",
+        "text": "The mill opened in eighteen seventy two and ran on water power until the nineteen fifties."
+      },
+      {
+        "speaker": "M",
+        "voice": "gb-m",
+        "text": "We will start in the drying room, then walk along the river to the original wheel house."
+      },
+      {
+        "speaker": "M",
+        "voice": "gb-m",
+        "text": "The floors in the older buildings can be slippery, so please stay behind the yellow line at all times."
+      },
+      {
+        "speaker": "M",
+        "voice": "gb-m",
+        "text": "At the end of the tour there is a gift shop selling paper that was made here this morning."
+      }
+    ],
+    "questions": [
+      {
+        "number": 1,
+        "text": "Where does the talk take place?",
+        "options": [
+          {
+            "label": "A",
+            "text": "At an art gallery"
+          },
+          {
+            "label": "B",
+            "text": "At a public library"
+          },
+          {
+            "label": "C",
+            "text": "At a former mill"
+          },
+          {
+            "label": "D",
+            "text": "At a river dock"
+          }
+        ],
+        "answer": "C",
+        "explanation": "第一句就說 Welcome to the Ashford Paper Mill，後面講它的年份與水力運轉。D 重複原文的 river，但那只是參觀路線經過的地方。"
+      },
+      {
+        "number": 2,
+        "text": "What does the speaker warn the listeners about?",
+        "options": [
+          {
+            "label": "A",
+            "text": "Slippery floors"
+          },
+          {
+            "label": "B",
+            "text": "Loud machinery"
+          },
+          {
+            "label": "C",
+            "text": "Limited parking"
+          },
+          {
+            "label": "D",
+            "text": "An early closing time"
+          }
+        ],
+        "answer": "A",
+        "explanation": "原文說 The floors in the older buildings can be slippery，並要求待在黃線後方。B、C、D 是導覽常見提醒，但這段沒有提到。"
+      },
+      {
+        "number": 3,
+        "text": "What is available at the end of the tour?",
+        "options": [
+          {
+            "label": "A",
+            "text": "A tasting session"
+          },
+          {
+            "label": "B",
+            "text": "A group photograph"
+          },
+          {
+            "label": "C",
+            "text": "A boat ride"
+          },
+          {
+            "label": "D",
+            "text": "Paper made on site"
+          }
+        ],
+        "answer": "D",
+        "explanation": "最後一句說終點有禮品店，賣當天早上在這裡做的紙。A、B、C 都沒有出現在導覽說明裡。"
+      }
+    ],
+    "audio": "part4/toeic_part4_005.mp3"
+  },
+  {
+    "id": "toeic_part4_006",
+    "topic": "a radio advertisement for an office furniture sale",
+    "turns": [
+      {
+        "speaker": "W",
+        "voice": "au-f",
+        "text": "Is your office still sitting on the same chairs it bought ten years ago? Then listen closely."
+      },
+      {
+        "speaker": "W",
+        "voice": "au-f",
+        "text": "Halloran Office Furniture is clearing its entire floor stock this month to make room for next year's models."
+      },
+      {
+        "speaker": "W",
+        "voice": "au-f",
+        "text": "Desks, chairs and filing cabinets are all thirty percent off, and delivery inside the city is free."
+      },
+      {
+        "speaker": "W",
+        "voice": "au-f",
+        "text": "Bring a business card to the showroom on Weston Road and we will add a two year warranty at no charge."
+      },
+      {
+        "speaker": "W",
+        "voice": "au-f",
+        "text": "The sale ends on the thirtieth of June, and once the floor stock is gone we cannot order it again."
+      }
+    ],
+    "questions": [
+      {
+        "number": 1,
+        "text": "What is being advertised?",
+        "options": [
+          {
+            "label": "A",
+            "text": "A moving company"
+          },
+          {
+            "label": "B",
+            "text": "A furniture sale"
+          },
+          {
+            "label": "C",
+            "text": "An office rental"
+          },
+          {
+            "label": "D",
+            "text": "A repair service"
+          }
+        ],
+        "answer": "B",
+        "explanation": "第二句說家具行清空展示庫存，第三句列出桌椅與檔案櫃打七折。A、C、D 都跟賣家具這件事無關。"
+      },
+      {
+        "number": 2,
+        "text": "Why is the store holding the sale?",
+        "options": [
+          {
+            "label": "A",
+            "text": "It is closing permanently."
+          },
+          {
+            "label": "B",
+            "text": "It is moving to a new city."
+          },
+          {
+            "label": "C",
+            "text": "It is celebrating an anniversary."
+          },
+          {
+            "label": "D",
+            "text": "It is making room for new stock."
+          }
+        ],
+        "answer": "D",
+        "explanation": "原文說 to make room for next year's models。A 與 B 是清倉廣告常見的理由，但這則廣告說的是要空出位置擺新款。"
+      },
+      {
+        "number": 3,
+        "text": "What do customers receive for bringing a business card?",
+        "options": [
+          {
+            "label": "A",
+            "text": "An extended warranty"
+          },
+          {
+            "label": "B",
+            "text": "Free delivery in the city"
+          },
+          {
+            "label": "C",
+            "text": "An extra thirty percent off"
+          },
+          {
+            "label": "D",
+            "text": "A voucher for next year"
+          }
+        ],
+        "answer": "A",
+        "explanation": "原文說帶名片到展示間就免費加送兩年保固。B 是所有人都有的條件，C 把已經公布的七折再拿來加碼，都是把原文數字挪位的干擾。"
+      }
+    ],
+    "audio": "part4/toeic_part4_006.mp3"
+  },
+  {
+    "id": "toeic_part4_007",
+    "topic": "opening remarks at a quarterly sales meeting",
+    "turns": [
+      {
+        "speaker": "M",
+        "voice": "us-m",
+        "text": "Good morning, and thank you all for getting here early. Let's begin the third quarter review."
+      },
+      {
+        "speaker": "M",
+        "voice": "us-m",
+        "text": "Before we look at the numbers, I want to mention that the Denver team closed its largest account yet last month."
+      },
+      {
+        "speaker": "M",
+        "voice": "us-m",
+        "text": "Our agenda has three parts: regional results, the new pricing model, and questions from the floor."
+      },
+      {
+        "speaker": "M",
+        "voice": "us-m",
+        "text": "Rebecca will present the pricing model right after the break, so please be back in the room by ten thirty."
+      },
+      {
+        "speaker": "M",
+        "voice": "us-m",
+        "text": "Handouts are on the side table, and the slides will go out by email this afternoon."
+      }
+    ],
+    "questions": [
+      {
+        "number": 1,
+        "text": "What is the purpose of the meeting?",
+        "options": [
+          {
+            "label": "A",
+            "text": "To review quarterly results"
+          },
+          {
+            "label": "B",
+            "text": "To introduce a new manager"
+          },
+          {
+            "label": "C",
+            "text": "To plan an office move"
+          },
+          {
+            "label": "D",
+            "text": "To interview candidates"
+          }
+        ],
+        "answer": "A",
+        "explanation": "第一句說 Let's begin the third quarter review，議程第一項也是 regional results。B 拿原文出現過的 Rebecca 當新主管，但她只是負責報告定價模型。"
+      },
+      {
+        "number": 2,
+        "text": "What does the speaker say about the Denver team?",
+        "options": [
+          {
+            "label": "A",
+            "text": "It will open a second office."
+          },
+          {
+            "label": "B",
+            "text": "It won its biggest account."
+          },
+          {
+            "label": "C",
+            "text": "It missed its sales target."
+          },
+          {
+            "label": "D",
+            "text": "It hired five new staff."
+          }
+        ],
+        "answer": "B",
+        "explanation": "原文說 the Denver team closed its largest account yet last month。C 剛好相反，原文是好消息不是沒達標。"
+      },
+      {
+        "number": 3,
+        "text": "What will happen after the break?",
+        "options": [
+          {
+            "label": "A",
+            "text": "Handouts will be collected."
+          },
+          {
+            "label": "B",
+            "text": "The slides will be emailed."
+          },
+          {
+            "label": "C",
+            "text": "A pricing model will be presented."
+          },
+          {
+            "label": "D",
+            "text": "Questions will be taken first."
+          }
+        ],
+        "answer": "C",
+        "explanation": "原文說 Rebecca will present the pricing model right after the break。B 的簡報寄送是下午的事，D 的提問在議程的最後一項。"
+      }
+    ],
+    "audio": "part4/toeic_part4_007.mp3"
+  },
+  {
+    "id": "toeic_part4_008",
+    "topic": "a training session on a new expense system",
+    "turns": [
+      {
+        "speaker": "W",
+        "voice": "gb-f",
+        "text": "Welcome to this morning's session on the new expense system. I'm Maria from the Finance department."
+      },
+      {
+        "speaker": "W",
+        "voice": "gb-f",
+        "text": "From the first of next month the paper claim forms will no longer be accepted, so everyone needs an account."
+      },
+      {
+        "speaker": "W",
+        "voice": "gb-f",
+        "text": "Today I will walk you through submitting a claim, attaching receipts, and checking the status of a payment."
+      },
+      {
+        "speaker": "W",
+        "voice": "gb-f",
+        "text": "Please log in on your own laptop now, using the temporary password in the envelope on your desk."
+      },
+      {
+        "speaker": "W",
+        "voice": "gb-f",
+        "text": "If your login fails, raise your hand and one of my colleagues will reset it for you."
+      }
+    ],
+    "questions": [
+      {
+        "number": 1,
+        "text": "What is the session about?",
+        "options": [
+          {
+            "label": "A",
+            "text": "A new holiday policy"
+          },
+          {
+            "label": "B",
+            "text": "A change of bank details"
+          },
+          {
+            "label": "C",
+            "text": "A payroll schedule"
+          },
+          {
+            "label": "D",
+            "text": "A new expense system"
+          }
+        ],
+        "answer": "D",
+        "explanation": "第一句就說 this morning's session on the new expense system，後面講的是報帳流程。C 重複了財務相關的語境但原文沒提薪資發放。"
+      },
+      {
+        "number": 2,
+        "text": "What will happen at the beginning of next month?",
+        "options": [
+          {
+            "label": "A",
+            "text": "Receipts will no longer be needed."
+          },
+          {
+            "label": "B",
+            "text": "Payments will be made weekly."
+          },
+          {
+            "label": "C",
+            "text": "Paper forms will stop being accepted."
+          },
+          {
+            "label": "D",
+            "text": "Passwords will expire."
+          }
+        ],
+        "answer": "C",
+        "explanation": "原文說 From the first of next month the paper claim forms will no longer be accepted。A 把 no longer 接到收據上，但第三句明講還是要附收據。"
+      },
+      {
+        "number": 3,
+        "text": "What are the listeners asked to do now?",
+        "options": [
+          {
+            "label": "A",
+            "text": "Sign the attendance sheet"
+          },
+          {
+            "label": "B",
+            "text": "Log in on their own laptops"
+          },
+          {
+            "label": "C",
+            "text": "Hand in their old forms"
+          },
+          {
+            "label": "D",
+            "text": "Pair up with a colleague"
+          }
+        ],
+        "answer": "B",
+        "explanation": "第四句說 Please log in on your own laptop now。C 把紙本表單的內容挪成當下要做的動作，原文只說下個月起不再受理。"
+      }
+    ],
+    "audio": "part4/toeic_part4_008.mp3"
+  },
+  {
+    "id": "toeic_part4_009",
+    "topic": "an automated telephone menu for a utility company",
+    "turns": [
+      {
+        "speaker": "W",
+        "voice": "us-f",
+        "text": "Thank you for calling Fairmont Gas and Electric. Please listen carefully, as our menu has recently changed."
+      },
+      {
+        "speaker": "W",
+        "voice": "us-f",
+        "text": "For questions about a bill you have already received, press one. To report an outage in your area, press two."
+      },
+      {
+        "speaker": "W",
+        "voice": "us-f",
+        "text": "To start a new service or to move an existing account, press three and have your meter number ready."
+      },
+      {
+        "speaker": "W",
+        "voice": "us-f",
+        "text": "Our offices are open weekdays from eight to six, and calls made after that are returned the next business day."
+      },
+      {
+        "speaker": "W",
+        "voice": "us-f",
+        "text": "To speak with a representative at any point, press zero and stay on the line."
+      }
+    ],
+    "questions": [
+      {
+        "number": 1,
+        "text": "What kind of company is the caller reaching?",
+        "options": [
+          {
+            "label": "A",
+            "text": "An internet provider"
+          },
+          {
+            "label": "B",
+            "text": "A utility company"
+          },
+          {
+            "label": "C",
+            "text": "An insurance firm"
+          },
+          {
+            "label": "D",
+            "text": "A moving service"
+          }
+        ],
+        "answer": "B",
+        "explanation": "公司名稱是 Fairmont Gas and Electric，選項又有停電通報與電表號碼。D 重複原文出現過的 move，但那是遷移帳戶不是搬家公司。"
+      },
+      {
+        "number": 2,
+        "text": "What should a caller have ready when pressing three?",
+        "options": [
+          {
+            "label": "A",
+            "text": "A meter number"
+          },
+          {
+            "label": "B",
+            "text": "A recent bill"
+          },
+          {
+            "label": "C",
+            "text": "An account password"
+          },
+          {
+            "label": "D",
+            "text": "A payment card"
+          }
+        ],
+        "answer": "A",
+        "explanation": "原文說 press three and have your meter number ready。B 重複了第一個選項提到的帳單，但按一才是帳單問題，這裡是數字錯置。"
+      },
+      {
+        "number": 3,
+        "text": "What does the speaker say about calls made after six?",
+        "options": [
+          {
+            "label": "A",
+            "text": "They cost an extra fee."
+          },
+          {
+            "label": "B",
+            "text": "They reach a different branch."
+          },
+          {
+            "label": "C",
+            "text": "They must be made again."
+          },
+          {
+            "label": "D",
+            "text": "They are returned the next day."
+          }
+        ],
+        "answer": "D",
+        "explanation": "原文說 calls made after that are returned the next business day。A、B、C 都是語音選單常見的說法，但這段沒有提到。"
+      }
+    ],
+    "audio": "part4/toeic_part4_009.mp3"
+  },
+  {
+    "id": "toeic_part4_010",
+    "topic": "a local news brief about a bridge closure",
+    "turns": [
+      {
+        "speaker": "M",
+        "voice": "au-m",
+        "text": "In local news, the Harborview Bridge will close to traffic for four weekends starting in October."
+      },
+      {
+        "speaker": "M",
+        "voice": "au-m",
+        "text": "Crews will replace the road surface, work the city says has already been postponed twice since last year."
+      },
+      {
+        "speaker": "M",
+        "voice": "au-m",
+        "text": "Drivers heading into the port district are asked to use the Mill Street crossing instead."
+      },
+      {
+        "speaker": "M",
+        "voice": "au-m",
+        "text": "The transit authority will add two extra ferry departures every hour while the bridge is shut."
+      },
+      {
+        "speaker": "M",
+        "voice": "au-m",
+        "text": "We will have an interview with the city engineer right after the weather."
+      }
+    ],
+    "questions": [
+      {
+        "number": 1,
+        "text": "What is the news report mainly about?",
+        "options": [
+          {
+            "label": "A",
+            "text": "A new ferry terminal"
+          },
+          {
+            "label": "B",
+            "text": "A rise in port traffic"
+          },
+          {
+            "label": "C",
+            "text": "A bridge closure"
+          },
+          {
+            "label": "D",
+            "text": "A traffic accident"
+          }
+        ],
+        "answer": "C",
+        "explanation": "第一句就說大橋十月起連續四個週末封閉，後面講替代道路與加開船班。A 重複原文的 ferry，但那是應變措施不是新建碼頭。"
+      },
+      {
+        "number": 2,
+        "text": "What does the speaker say about the repair work?",
+        "options": [
+          {
+            "label": "A",
+            "text": "It finished ahead of schedule."
+          },
+          {
+            "label": "B",
+            "text": "It will last four months."
+          },
+          {
+            "label": "C",
+            "text": "It was approved last week."
+          },
+          {
+            "label": "D",
+            "text": "It has been postponed twice."
+          }
+        ],
+        "answer": "D",
+        "explanation": "原文說 work the city says has already been postponed twice since last year。B 把 four weekends 換成 four months，是典型的時間單位錯置。"
+      },
+      {
+        "number": 3,
+        "text": "What will the transit authority do?",
+        "options": [
+          {
+            "label": "A",
+            "text": "Run more ferries each hour"
+          },
+          {
+            "label": "B",
+            "text": "Lower fares for commuters"
+          },
+          {
+            "label": "C",
+            "text": "Close the Mill Street crossing"
+          },
+          {
+            "label": "D",
+            "text": "Interview the city engineer"
+          }
+        ],
+        "answer": "A",
+        "explanation": "原文說 add two extra ferry departures every hour。C 剛好相反，Mill Street 是建議改走的替代道路，D 是廣播節目自己的安排。"
+      }
+    ],
+    "audio": "part4/toeic_part4_010.mp3"
+  },
+  {
+    "id": "toeic_part4_011",
+    "topic": "a voicemail from a property manager about an office lease",
+    "turns": [
+      {
+        "speaker": "M",
+        "voice": "gb-m",
+        "text": "Hi, this is Martin Okafor from Kestrel Property Management, returning your message about the lease on your office at Ellison Court."
+      },
+      {
+        "speaker": "M",
+        "voice": "gb-m",
+        "text": "You asked whether you could renew for just one year instead of three. The owners have agreed to that, but the monthly rent would be about five percent higher than on a three-year term."
+      },
+      {
+        "speaker": "M",
+        "voice": "gb-m",
+        "text": "They've also offered to repaint the reception area and replace the carpet in the meeting room before the new lease starts, whichever term you choose."
+      },
+      {
+        "speaker": "M",
+        "voice": "gb-m",
+        "text": "I'll need your decision by the end of next week, because another tenant has already asked about the space in case you decide to move out."
+      },
+      {
+        "speaker": "M",
+        "voice": "gb-m",
+        "text": "I've just emailed you both versions of the contract, so have a look and give me a call on my mobile once you've had a chance to read them."
+      }
+    ],
+    "questions": [
+      {
+        "number": 1,
+        "text": "Why is the speaker calling?",
+        "options": [
+          {
+            "label": "A",
+            "text": "To request a late payment"
+          },
+          {
+            "label": "B",
+            "text": "To respond to a question about a lease"
+          },
+          {
+            "label": "C",
+            "text": "To announce a building inspection"
+          },
+          {
+            "label": "D",
+            "text": "To advertise a vacant office"
+          }
+        ],
+        "answer": "B",
+        "explanation": "第二句 You asked whether you could renew for just one year 說明他是在回覆對方詢問租約續約的事。A 通篇沒提到欠款，C 沒有提到檢查，D 雖然說有別的房客問過這個空間，但他不是在打廣告招租。"
+      },
+      {
+        "number": 2,
+        "text": "What have the building's owners offered to do?",
+        "options": [
+          {
+            "label": "A",
+            "text": "Redecorate part of the office"
+          },
+          {
+            "label": "B",
+            "text": "Lower the monthly rent"
+          },
+          {
+            "label": "C",
+            "text": "Extend a deadline by one week"
+          },
+          {
+            "label": "D",
+            "text": "Add a parking space"
+          }
+        ],
+        "answer": "A",
+        "explanation": "原文說屋主願意 repaint the reception area and replace the carpet，就是重新整修辦公室的一部分。B 剛好相反，一年約的租金反而高五個百分點；C 把 end of next week 這個回覆期限挪成延期；D 原文沒提到。"
+      },
+      {
+        "number": 3,
+        "text": "What has the speaker already done?",
+        "options": [
+          {
+            "label": "A",
+            "text": "Visited the office"
+          },
+          {
+            "label": "B",
+            "text": "Signed a contract"
+          },
+          {
+            "label": "C",
+            "text": "Sent some documents"
+          },
+          {
+            "label": "D",
+            "text": "Repainted the reception area"
+          }
+        ],
+        "answer": "C",
+        "explanation": "最後一句 I've just emailed you both versions of the contract，他已經把合約寄出。A 沒有提到他去過辦公室；B 合約還等對方決定，沒有簽；D 重新粉刷接待區是屋主答應在新租約開始前才做的事，還沒做。"
+      }
+    ],
+    "audio": "part4/toeic_part4_011.mp3"
+  },
+  {
+    "id": "toeic_part4_012",
+    "topic": "an announcement about a program change at a business conference",
+    "turns": [
+      {
+        "speaker": "W",
+        "voice": "au-f",
+        "text": "Good morning, everyone, and welcome to day two of the Coastal Retail Forum. Before we get started, I have one change to this afternoon's program in Hall B."
+      },
+      {
+        "speaker": "W",
+        "voice": "au-f",
+        "text": "The presenter of the session right after lunch has been held up by a train cancellation and won't arrive until mid-afternoon."
+      },
+      {
+        "speaker": "W",
+        "voice": "au-f",
+        "text": "Rather than cancel that talk, we've swapped it with the last session of the day, so both talks will still go ahead, just at each other's times."
+      },
+      {
+        "speaker": "W",
+        "voice": "au-f",
+        "text": "Also, lunch will be served on the terrace today instead of in the lobby, since the lobby is being set up for tonight's awards dinner."
+      },
+      {
+        "speaker": "W",
+        "voice": "au-f",
+        "text": "And finally, if you'd like copies of any presenter's slides, leave your business card at the registration desk, and we'll email them to you after the forum."
+      }
+    ],
+    "questions": [
+      {
+        "number": 1,
+        "text": "Where is the announcement being made?",
+        "options": [
+          {
+            "label": "A",
+            "text": "At an awards dinner"
+          },
+          {
+            "label": "B",
+            "text": "At a train station"
+          },
+          {
+            "label": "C",
+            "text": "At a business conference"
+          },
+          {
+            "label": "D",
+            "text": "At a restaurant opening"
+          }
+        ],
+        "answer": "C",
+        "explanation": "第一句 welcome to day two of the Coastal Retail Forum，加上 program、session、presenter，可知是在商業研討會。A 頒獎晚宴是今晚另外的活動；B 火車停駛只是講者遲到的原因；D 午餐改在露台供應，不是餐廳開幕。"
+      },
+      {
+        "number": 2,
+        "text": "Look at the graphic. Who has been delayed?",
+        "options": [
+          {
+            "label": "A",
+            "text": "Ines Calloway"
+          },
+          {
+            "label": "B",
+            "text": "Farid Haddad"
+          },
+          {
+            "label": "C",
+            "text": "Stefan Kowal"
+          },
+          {
+            "label": "D",
+            "text": "Noriko Abe"
+          }
+        ],
+        "answer": "D",
+        "explanation": "廣播說遲到的是 the session right after lunch 的講者。對照表格，午餐後第一場是 1:30 P.M. 的 Social Media on a Budget，講者是 Noriko Abe。A 與 B 是上午兩場的講者；C 是當天最後一場的講者，只是跟延誤的那場對調時間，本人沒有遲到。"
+      },
+      {
+        "number": 3,
+        "text": "How can listeners get copies of the presenters' slides?",
+        "options": [
+          {
+            "label": "A",
+            "text": "By downloading them from a website"
+          },
+          {
+            "label": "B",
+            "text": "By leaving a business card"
+          },
+          {
+            "label": "C",
+            "text": "By asking staff on the terrace"
+          },
+          {
+            "label": "D",
+            "text": "By attending the awards dinner"
+          }
+        ],
+        "answer": "B",
+        "explanation": "最後一句說把名片留在報到處，會後就會寄投影片。A 原文沒提到網站下載；C 露台是供應午餐的地方；D 頒獎晚宴跟取得投影片無關。"
+      }
+    ],
+    "graphic": {
+      "title": "Saturday Program, Hall B",
+      "columns": [
+        "Time",
+        "Session",
+        "Presenter"
+      ],
+      "rows": [
+        [
+          "9:30 A.M.",
+          "Pricing for Small Retailers",
+          "Ines Calloway"
+        ],
+        [
+          "11:00 A.M.",
+          "Building a Loyalty Program",
+          "Farid Haddad"
+        ],
+        [
+          "1:30 P.M.",
+          "Social Media on a Budget",
+          "Noriko Abe"
+        ],
+        [
+          "3:00 P.M.",
+          "Hiring Your First Employees",
+          "Stefan Kowal"
+        ]
+      ]
+    },
+    "audio": "part4/toeic_part4_012.mp3"
+  },
+  {
+    "id": "toeic_part4_013",
+    "topic": "a radio business report about a bakery's expansion",
+    "turns": [
+      {
+        "speaker": "M",
+        "voice": "us-m",
+        "text": "You're listening to the Morning Business Hour on Riverbend Radio. I'm Jordan Pike."
+      },
+      {
+        "speaker": "M",
+        "voice": "us-m",
+        "text": "Our top local story today: Hollins Bakehouse, which opened its first shop on Carver Avenue just six years ago, announced yesterday that it will open four new locations next spring."
+      },
+      {
+        "speaker": "M",
+        "voice": "us-m",
+        "text": "The company says demand for its whole grain breads has grown so fast that its original kitchen can't keep up anymore, so it's also building a central bakery near the airport to supply all of its stores."
+      },
+      {
+        "speaker": "M",
+        "voice": "us-m",
+        "text": "That project is expected to create around sixty jobs, mostly early morning baking and delivery positions."
+      },
+      {
+        "speaker": "M",
+        "voice": "us-m",
+        "text": "Owner Felicity Grant told us the company will hold a hiring fair at the city library on the second Saturday of March."
+      },
+      {
+        "speaker": "M",
+        "voice": "us-m",
+        "text": "After the break, we'll talk with a local economist about what rising flour prices mean for small food businesses."
+      }
+    ],
+    "questions": [
+      {
+        "number": 1,
+        "text": "What is the report mainly about?",
+        "options": [
+          {
+            "label": "A",
+            "text": "A new public library"
+          },
+          {
+            "label": "B",
+            "text": "A change in flour prices"
+          },
+          {
+            "label": "C",
+            "text": "A shop closing on Carver Avenue"
+          },
+          {
+            "label": "D",
+            "text": "A business's expansion plans"
+          }
+        ],
+        "answer": "D",
+        "explanation": "第二句說 Hollins Bakehouse 明年春天要開四家新店，後面再講新建的中央烘焙廠與徵才，全段都在講擴張。A 圖書館只是徵才活動的地點；B 麵粉價格是廣告後才要談的另一個話題；C Carver Avenue 是第一家店的位置，原文沒說要關店。"
+      },
+      {
+        "number": 2,
+        "text": "Why is the company building a central bakery?",
+        "options": [
+          {
+            "label": "A",
+            "text": "To lower its delivery costs"
+          },
+          {
+            "label": "B",
+            "text": "To move away from Carver Avenue"
+          },
+          {
+            "label": "C",
+            "text": "Because its current kitchen cannot meet demand"
+          },
+          {
+            "label": "D",
+            "text": "Because it plans to sell bread at the airport"
+          }
+        ],
+        "answer": "C",
+        "explanation": "原文說 its original kitchen can't keep up anymore，所以要蓋中央烘焙廠供應各店。A 原文沒提到運費；B 沒說要搬離原址；D 重複了 airport，但那只是新廠的位置，不是要在機場賣麵包。"
+      },
+      {
+        "number": 3,
+        "text": "According to the speaker, what will happen in March?",
+        "options": [
+          {
+            "label": "A",
+            "text": "A hiring event will be held."
+          },
+          {
+            "label": "B",
+            "text": "An economist will be interviewed."
+          },
+          {
+            "label": "C",
+            "text": "Flour prices will rise."
+          },
+          {
+            "label": "D",
+            "text": "The library will close for repairs."
+          }
+        ],
+        "answer": "A",
+        "explanation": "原文說 the company will hold a hiring fair at the city library on the second Saturday of March。B 訪問經濟學家是廣告之後的節目內容，不是三月；C 麵粉漲價是訪談主題，沒有說三月；D 圖書館只是活動地點，沒有提到整修。"
+      }
+    ],
+    "audio": "part4/toeic_part4_013.mp3"
+  },
+  {
+    "id": "toeic_part4_014",
+    "topic": "a restaurant manager talking about customer feedback at a staff meeting",
+    "turns": [
+      {
+        "speaker": "W",
+        "voice": "gb-f",
+        "text": "Thanks for staying after your shift, everyone. I'll keep this short, since I know the kitchen team still needs to clean up."
+      },
+      {
+        "speaker": "W",
+        "voice": "gb-f",
+        "text": "As you know, last month we started leaving a small comment card on each table with the bill. Honestly, we expected maybe fifty cards back in the first month. We got over six hundred."
+      },
+      {
+        "speaker": "W",
+        "voice": "gb-f",
+        "text": "Most of the comments were positive, especially about the new lunch menu. The one complaint that came up again and again was the wait for a table on Friday and Saturday evenings."
+      },
+      {
+        "speaker": "W",
+        "voice": "gb-f",
+        "text": "So starting next weekend, we're going to try taking reservations through our website, which we've never done before."
+      },
+      {
+        "speaker": "W",
+        "voice": "gb-f",
+        "text": "Ewan set up the booking page, so I've asked him to show everyone how new reservations will appear on the tablet at the host stand. Ewan, go ahead whenever you're ready."
+      }
+    ],
+    "questions": [
+      {
+        "number": 1,
+        "text": "Where do the listeners most likely work?",
+        "options": [
+          {
+            "label": "A",
+            "text": "At a restaurant"
+          },
+          {
+            "label": "B",
+            "text": "At a printing company"
+          },
+          {
+            "label": "C",
+            "text": "At a hotel"
+          },
+          {
+            "label": "D",
+            "text": "At a web design firm"
+          }
+        ],
+        "answer": "A",
+        "explanation": "開頭提到下班後留下來、廚房團隊要清潔，後面又講午餐菜單、等位與帶位台，聽眾是餐廳員工。B 意見卡只是餐廳用的工具；C 原文沒有住宿相關的線索；D 只有 Ewan 架了訂位頁面，不代表大家在網頁設計公司上班。"
+      },
+      {
+        "number": 2,
+        "text": "What does the speaker mean when she says, \"We got over six hundred\"?",
+        "options": [
+          {
+            "label": "A",
+            "text": "The cards cost more than planned."
+          },
+          {
+            "label": "B",
+            "text": "Customers responded more than expected."
+          },
+          {
+            "label": "C",
+            "text": "The restaurant served more meals than usual."
+          },
+          {
+            "label": "D",
+            "text": "Staff handed out too many cards."
+          }
+        ],
+        "answer": "B",
+        "explanation": "她前一句說原本只預期第一個月收回大約五十張，接著說 We got over six hundred，意思是顧客回饋的數量遠超過預期。A 原文沒談到卡片成本；C 六百指的是收回的卡片，不是供餐數；D 卡片是每桌隨帳單放一張，不是發太多。"
+      },
+      {
+        "number": 3,
+        "text": "What will Ewan most likely do next?",
+        "options": [
+          {
+            "label": "A",
+            "text": "Clean the kitchen"
+          },
+          {
+            "label": "B",
+            "text": "Print more comment cards"
+          },
+          {
+            "label": "C",
+            "text": "Update the lunch menu"
+          },
+          {
+            "label": "D",
+            "text": "Explain a booking system"
+          }
+        ],
+        "answer": "D",
+        "explanation": "最後她請 Ewan 示範新訂位會怎麼顯示在帶位台的平板上，並說 Ewan, go ahead whenever you're ready。A 清潔是廚房團隊的事；B 原文沒說要加印卡片；C 午餐菜單是顧客稱讚的項目，沒有要更新。"
+      }
+    ],
+    "audio": "part4/toeic_part4_014.mp3"
+  },
+  {
+    "id": "toeic_part4_015",
+    "topic": "a guided tour of a botanical garden glasshouse",
+    "turns": [
+      {
+        "speaker": "M",
+        "voice": "au-m",
+        "text": "Good morning, and welcome to the Larkspur Botanical Garden. I'm Declan, and I'll be leading you through our tropical glasshouse for the next forty-five minutes."
+      },
+      {
+        "speaker": "M",
+        "voice": "au-m",
+        "text": "The glasshouse was built in the nineteen twenties and was fully restored three years ago, when we replaced every one of its four thousand glass panels."
+      },
+      {
+        "speaker": "M",
+        "voice": "au-m",
+        "text": "Inside, the temperature is kept at around twenty-eight degrees, and it's quite humid, so you might want to take off your jackets and leave them on the hooks by the door."
+      },
+      {
+        "speaker": "M",
+        "voice": "au-m",
+        "text": "Please don't touch the plants. Some of them have sap that can irritate your skin, and others are extremely rare."
+      },
+      {
+        "speaker": "M",
+        "voice": "au-m",
+        "text": "Halfway through, we'll stop at the water lily pond, where you're welcome to take photos. Flash isn't allowed, though, because it disturbs the birds that live inside."
+      },
+      {
+        "speaker": "M",
+        "voice": "au-m",
+        "text": "At the end of the tour, you'll each receive a voucher for a free drink at the garden cafe."
+      }
+    ],
+    "questions": [
+      {
+        "number": 1,
+        "text": "Who most likely is the speaker?",
+        "options": [
+          {
+            "label": "A",
+            "text": "A worker repairing glass panels"
+          },
+          {
+            "label": "B",
+            "text": "A cafe manager"
+          },
+          {
+            "label": "C",
+            "text": "A tour guide"
+          },
+          {
+            "label": "D",
+            "text": "A wildlife photographer"
+          }
+        ],
+        "answer": "C",
+        "explanation": "第一句說 I'll be leading you through our tropical glasshouse，後面都是導覽說明，他是導覽員。A 更換玻璃是三年前整修的事；B 咖啡廳只是導覽結束後兌換飲料的地方；D 拍照只是池塘邊允許的活動。"
+      },
+      {
+        "number": 2,
+        "text": "Why does the speaker suggest taking off jackets?",
+        "options": [
+          {
+            "label": "A",
+            "text": "The cafe is close by."
+          },
+          {
+            "label": "B",
+            "text": "It is warm inside."
+          },
+          {
+            "label": "C",
+            "text": "Jackets may damage the plants."
+          },
+          {
+            "label": "D",
+            "text": "Hooks are needed for photos."
+          }
+        ],
+        "answer": "B",
+        "explanation": "原文說溫室裡大約二十八度又很潮濕，所以建議把外套脫下掛在門邊。A 咖啡廳跟脫外套無關；C 他要大家別碰植物，但沒說外套會傷到植物；D 掛鉤是用來掛外套的，跟拍照無關。"
+      },
+      {
+        "number": 3,
+        "text": "What will listeners receive at the end of the tour?",
+        "options": [
+          {
+            "label": "A",
+            "text": "A voucher for a beverage"
+          },
+          {
+            "label": "B",
+            "text": "A plant cutting"
+          },
+          {
+            "label": "C",
+            "text": "A photograph of the pond"
+          },
+          {
+            "label": "D",
+            "text": "A guidebook"
+          }
+        ],
+        "answer": "A",
+        "explanation": "最後一句 a voucher for a free drink at the garden cafe。B 原文要大家別碰植物，沒有送插枝；C 池塘是讓遊客自己拍照的地方；D 原文沒有提到導覽手冊。"
+      }
+    ],
+    "audio": "part4/toeic_part4_015.mp3"
+  },
+  {
+    "id": "toeic_part4_016",
+    "topic": "a radio advertisement for a fitness center",
+    "turns": [
+      {
+        "speaker": "W",
+        "voice": "us-f",
+        "text": "Thinking about getting in shape before summer? Peakview Fitness on Dalton Road has everything you need under one roof."
+      },
+      {
+        "speaker": "W",
+        "voice": "us-f",
+        "text": "We've just finished a full renovation, with brand new treadmills and rowing machines, a bigger stretching area, and a second studio for group classes like spinning and yoga."
+      },
+      {
+        "speaker": "W",
+        "voice": "us-f",
+        "text": "And to celebrate, this month only, we're taking twenty percent off the monthly fee for our cheapest plan that includes group classes."
+      },
+      {
+        "speaker": "W",
+        "voice": "us-f",
+        "text": "Not sure which plan is right for you? Stop by any day this week between ten and four, and one of our trainers will give you a free fitness check and help you choose."
+      },
+      {
+        "speaker": "W",
+        "voice": "us-f",
+        "text": "There's no joining fee, and you can cancel any time with just one month's notice. Peakview Fitness, on Dalton Road, right next to the central post office."
+      }
+    ],
+    "questions": [
+      {
+        "number": 1,
+        "text": "What is being advertised?",
+        "options": [
+          {
+            "label": "A",
+            "text": "A sportswear store"
+          },
+          {
+            "label": "B",
+            "text": "A fitness center"
+          },
+          {
+            "label": "C",
+            "text": "A yoga retreat"
+          },
+          {
+            "label": "D",
+            "text": "A physical therapy clinic"
+          }
+        ],
+        "answer": "B",
+        "explanation": "廣告開頭就說 Peakview Fitness，後面介紹跑步機、團體課與會員方案，是健身中心。A 沒有賣運動服；C 瑜伽只是團體課之一；D 教練做的是體能檢測，不是復健診所。"
+      },
+      {
+        "number": 2,
+        "text": "Look at the graphic. Which plan is being offered at a discount?",
+        "options": [
+          {
+            "label": "A",
+            "text": "Starter"
+          },
+          {
+            "label": "B",
+            "text": "Standard"
+          },
+          {
+            "label": "C",
+            "text": "Active"
+          },
+          {
+            "label": "D",
+            "text": "Complete"
+          }
+        ],
+        "answer": "C",
+        "explanation": "廣告說打八折的是 our cheapest plan that includes group classes。表格裡含團體課的只有 Active 與 Complete，比較便宜的是每月 $50 的 Active。A 只開放平日早上，B 只有器材區，兩者都不含團體課；D 也含團體課，但價格較高。"
+      },
+      {
+        "number": 3,
+        "text": "What can listeners receive if they visit this week?",
+        "options": [
+          {
+            "label": "A",
+            "text": "A free class pass"
+          },
+          {
+            "label": "B",
+            "text": "A welcome gift"
+          },
+          {
+            "label": "C",
+            "text": "A refund of the joining fee"
+          },
+          {
+            "label": "D",
+            "text": "A free fitness assessment"
+          }
+        ],
+        "answer": "D",
+        "explanation": "原文說這週十點到四點來，教練會提供 a free fitness check。A 與 B 原文沒提到；C 原文說本來就沒有入會費，沒有退費這件事。"
+      }
+    ],
+    "graphic": {
+      "title": "Peakview Fitness Membership Plans",
+      "columns": [
+        "Plan",
+        "Monthly Fee",
+        "Includes"
+      ],
+      "rows": [
+        [
+          "Starter",
+          "$20",
+          "Weekday mornings only"
+        ],
+        [
+          "Standard",
+          "$35",
+          "Gym floor, all hours"
+        ],
+        [
+          "Active",
+          "$50",
+          "Gym floor and group classes"
+        ],
+        [
+          "Complete",
+          "$65",
+          "Group classes, pool and sauna"
+        ]
+      ]
+    },
+    "audio": "part4/toeic_part4_016.mp3"
+  },
+  {
+    "id": "toeic_part4_017",
+    "topic": "an introduction of a guest speaker at a business luncheon",
+    "turns": [
+      {
+        "speaker": "M",
+        "voice": "gb-m",
+        "text": "Good afternoon, and thank you all for joining us for the Westhaven Business Association's monthly luncheon."
+      },
+      {
+        "speaker": "M",
+        "voice": "gb-m",
+        "text": "It's my pleasure to introduce today's speaker, Doctor Amara Whitfield. Doctor Whitfield spent twelve years designing public transport systems for cities in Europe and South America before founding her own consulting firm, Linebridge Partners."
+      },
+      {
+        "speaker": "M",
+        "voice": "gb-m",
+        "text": "Many of you will know her book, Shoppers on Foot, which explains how small changes to roads and bus routes can bring more shoppers into town centres."
+      },
+      {
+        "speaker": "M",
+        "voice": "gb-m",
+        "text": "Today she'll be talking about what our own town centre could learn from those cities, especially when it comes to parking."
+      },
+      {
+        "speaker": "M",
+        "voice": "gb-m",
+        "text": "Her talk will last about thirty minutes, and there'll be time for questions afterwards. Please write your questions on the cards on your tables, and our staff will collect them during dessert."
+      },
+      {
+        "speaker": "M",
+        "voice": "gb-m",
+        "text": "So please join me in welcoming Doctor Whitfield."
+      }
+    ],
+    "questions": [
+      {
+        "number": 1,
+        "text": "What is the purpose of the talk?",
+        "options": [
+          {
+            "label": "A",
+            "text": "To introduce a speaker"
+          },
+          {
+            "label": "B",
+            "text": "To present an award"
+          },
+          {
+            "label": "C",
+            "text": "To announce a new bus route"
+          },
+          {
+            "label": "D",
+            "text": "To promote a book signing"
+          }
+        ],
+        "answer": "A",
+        "explanation": "第二句 It's my pleasure to introduce today's speaker，最後也請大家歡迎 Whitfield 博士上台。B 原文沒有頒獎；C 公車路線是她書裡談的內容，不是要宣布新路線；D 只提到她的書，沒有簽書會。"
+      },
+      {
+        "number": 2,
+        "text": "What is Dr. Whitfield's area of expertise?",
+        "options": [
+          {
+            "label": "A",
+            "text": "Restaurant management"
+          },
+          {
+            "label": "B",
+            "text": "Book publishing"
+          },
+          {
+            "label": "C",
+            "text": "Retail marketing"
+          },
+          {
+            "label": "D",
+            "text": "Transportation planning"
+          }
+        ],
+        "answer": "D",
+        "explanation": "原文說她花了十二年替歐洲與南美的城市設計大眾運輸系統。A 午餐會只是活動形式；B 她寫過書，但專業不是出版；C 書中提到讓更多購物人潮進市中心，但那是交通規劃帶來的效果，不是她的專業領域。"
+      },
+      {
+        "number": 3,
+        "text": "How should listeners submit their questions?",
+        "options": [
+          {
+            "label": "A",
+            "text": "By email after the event"
+          },
+          {
+            "label": "B",
+            "text": "By raising their hands during the talk"
+          },
+          {
+            "label": "C",
+            "text": "By writing them on cards"
+          },
+          {
+            "label": "D",
+            "text": "By speaking to staff at the door"
+          }
+        ],
+        "answer": "C",
+        "explanation": "原文說 Please write your questions on the cards on your tables，工作人員會在甜點時間收走。A 原文沒提到電子郵件；B 演講中舉手發問沒有出現；D 工作人員是來桌邊收卡片，不是在門口。"
+      }
+    ],
+    "audio": "part4/toeic_part4_017.mp3"
+  },
+  {
+    "id": "toeic_part4_018",
+    "topic": "a voicemail from a caterer to an event organizer",
+    "turns": [
+      {
+        "speaker": "W",
+        "voice": "au-f",
+        "text": "Hi Nadia, it's Bronwyn from Saltmarsh Catering, calling about the retirement dinner on the fourteenth."
+      },
+      {
+        "speaker": "W",
+        "voice": "au-f",
+        "text": "I got your email saying you might have another twenty guests. We can definitely handle that, but I'd need the final number by Monday, because that's when I place my order with the fish market."
+      },
+      {
+        "speaker": "W",
+        "voice": "au-f",
+        "text": "You also asked whether the market could add extra salmon later in the week if more people reply. I wouldn't count on it. They're already short this month because of the rough weather out at sea."
+      },
+      {
+        "speaker": "W",
+        "voice": "au-f",
+        "text": "If the numbers do go up after Monday, I'd suggest we offer a chicken dish for the extra guests instead. I've just emailed you a revised menu with that option so you can see what it would look like."
+      },
+      {
+        "speaker": "W",
+        "voice": "au-f",
+        "text": "Give me a ring back on this number when you get a chance. Thanks, Nadia. Bye."
+      }
+    ],
+    "questions": [
+      {
+        "number": 1,
+        "text": "What event is the speaker preparing for?",
+        "options": [
+          {
+            "label": "A",
+            "text": "A product launch"
+          },
+          {
+            "label": "B",
+            "text": "A wedding reception"
+          },
+          {
+            "label": "C",
+            "text": "A fishing festival"
+          },
+          {
+            "label": "D",
+            "text": "A retirement dinner"
+          }
+        ],
+        "answer": "D",
+        "explanation": "第一句說 calling about the retirement dinner on the fourteenth。A 與 B 原文都沒提到；C 魚市場只是她訂食材的地方，不是活動本身。"
+      },
+      {
+        "number": 2,
+        "text": "What does the speaker mean when she says, \"I wouldn't count on it\"?",
+        "options": [
+          {
+            "label": "A",
+            "text": "She doubts that more fish will be available."
+          },
+          {
+            "label": "B",
+            "text": "She has not finished counting the guests."
+          },
+          {
+            "label": "C",
+            "text": "She cannot calculate the cost yet."
+          },
+          {
+            "label": "D",
+            "text": "She thinks the dinner may be canceled."
+          }
+        ],
+        "answer": "A",
+        "explanation": "對方問魚市場之後能不能追加鮭魚，她回 I wouldn't count on it，接著說市場這個月本來就缺貨，意思是追加的機會不大。B 與 C 把 count 照字面解成數人數或算錢；D 晚宴照常舉行，她還在準備菜單。"
+      },
+      {
+        "number": 3,
+        "text": "What has the speaker just sent?",
+        "options": [
+          {
+            "label": "A",
+            "text": "A price estimate"
+          },
+          {
+            "label": "B",
+            "text": "An updated menu"
+          },
+          {
+            "label": "C",
+            "text": "A guest list"
+          },
+          {
+            "label": "D",
+            "text": "A delivery schedule"
+          }
+        ],
+        "answer": "B",
+        "explanation": "原文說 I've just emailed you a revised menu with that option。A 原文沒提到報價；C 賓客名單是對方要提供的最後人數；D 原文沒有送貨時程。"
+      }
+    ],
+    "audio": "part4/toeic_part4_018.mp3"
+  },
+  {
+    "id": "toeic_part4_019",
+    "topic": "an advertisement for an evening cooking school",
+    "turns": [
+      {
+        "speaker": "M",
+        "voice": "us-m",
+        "text": "Ever wish you could cook more than pasta and scrambled eggs? Then it's time to visit the Copperpot Cooking Studio."
+      },
+      {
+        "speaker": "M",
+        "voice": "us-m",
+        "text": "Our six-week evening courses are taught by professional chefs and are designed for complete beginners. Classes are small, never more than ten students, so you'll get plenty of personal attention."
+      },
+      {
+        "speaker": "M",
+        "voice": "us-m",
+        "text": "This season we're offering three courses: Weeknight Dinners, Breads and Pastries, and Flavors of Southeast Asia."
+      },
+      {
+        "speaker": "M",
+        "voice": "us-m",
+        "text": "All ingredients and equipment are included in the price, and you get to take home everything you make."
+      },
+      {
+        "speaker": "M",
+        "voice": "us-m",
+        "text": "Courses start on the first Tuesday of next month, and they fill up fast. Sign up on our website before the end of this week and you'll also get a free set of kitchen knives."
+      },
+      {
+        "speaker": "M",
+        "voice": "us-m",
+        "text": "Copperpot Cooking Studio, upstairs from the Linden Market on Wren Street."
+      }
+    ],
+    "questions": [
+      {
+        "number": 1,
+        "text": "Who are the courses intended for?",
+        "options": [
+          {
+            "label": "A",
+            "text": "People with no cooking experience"
+          },
+          {
+            "label": "B",
+            "text": "Professional chefs"
+          },
+          {
+            "label": "C",
+            "text": "Restaurant owners"
+          },
+          {
+            "label": "D",
+            "text": "Food market employees"
+          }
+        ],
+        "answer": "A",
+        "explanation": "原文說課程 designed for complete beginners。B 專業廚師是授課的老師，不是學員；C 原文沒提到餐廳老闆；D Linden Market 只是用來說明教室位置。"
+      },
+      {
+        "number": 2,
+        "text": "What is included in the course price?",
+        "options": [
+          {
+            "label": "A",
+            "text": "Transportation to the studio"
+          },
+          {
+            "label": "B",
+            "text": "A printed cookbook"
+          },
+          {
+            "label": "C",
+            "text": "Ingredients and equipment"
+          },
+          {
+            "label": "D",
+            "text": "A meal at a restaurant"
+          }
+        ],
+        "answer": "C",
+        "explanation": "原文說 All ingredients and equipment are included in the price。A、B、D 原文都沒提到；學員帶回家的是自己做的料理，不是食譜或餐廳餐點。"
+      },
+      {
+        "number": 3,
+        "text": "What will people receive if they register this week?",
+        "options": [
+          {
+            "label": "A",
+            "text": "A discount on a second course"
+          },
+          {
+            "label": "B",
+            "text": "A set of knives"
+          },
+          {
+            "label": "C",
+            "text": "A free trial class"
+          },
+          {
+            "label": "D",
+            "text": "A bag of ingredients"
+          }
+        ],
+        "answer": "B",
+        "explanation": "原文說這週結束前在網站報名就送 a free set of kitchen knives。A 與 C 原文沒提到；D 食材本來就含在學費裡，不是報名贈品。"
+      }
+    ],
+    "audio": "part4/toeic_part4_019.mp3"
+  },
+  {
+    "id": "toeic_part4_020",
+    "topic": "a guided tour of a science museum",
+    "turns": [
+      {
+        "speaker": "W",
+        "voice": "gb-f",
+        "text": "Good morning, everyone, and welcome to the Halvorsen Science Museum. My name's Imogen, and I'll be showing your group around this morning."
+      },
+      {
+        "speaker": "W",
+        "voice": "gb-f",
+        "text": "We'll start at the top and work our way down. In a moment we'll take the lift straight up to the observatory, where you'll be able to look through our new telescope."
+      },
+      {
+        "speaker": "W",
+        "voice": "gb-f",
+        "text": "Unfortunately, the floor just underneath the observatory is closed today while our staff install a new exhibit, so we'll skip it and take the stairs down to the floor below."
+      },
+      {
+        "speaker": "W",
+        "voice": "gb-f",
+        "text": "Along the way, please keep your group together. Several school classes are visiting this morning, and it gets quite crowded near the staircases."
+      },
+      {
+        "speaker": "W",
+        "voice": "gb-f",
+        "text": "We'll finish at about half past eleven in the gift shop, where anyone with today's ticket can get ten percent off books and models."
+      },
+      {
+        "speaker": "W",
+        "voice": "gb-f",
+        "text": "Right, if everyone's ready, let's head over to the lifts."
+      }
+    ],
+    "questions": [
+      {
+        "number": 1,
+        "text": "Who most likely are the listeners?",
+        "options": [
+          {
+            "label": "A",
+            "text": "School teachers"
+          },
+          {
+            "label": "B",
+            "text": "Museum staff"
+          },
+          {
+            "label": "C",
+            "text": "Telescope makers"
+          },
+          {
+            "label": "D",
+            "text": "Members of a tour group"
+          }
+        ],
+        "answer": "D",
+        "explanation": "第一句說 I'll be showing your group around this morning，聽眾是參加導覽的團體。A 學校班級是今天另外來參觀的人；B 布展的是館方人員，不是聽眾；C 望遠鏡只是參觀的項目。"
+      },
+      {
+        "number": 2,
+        "text": "Look at the graphic. Which exhibit is closed today?",
+        "options": [
+          {
+            "label": "A",
+            "text": "Ocean Life"
+          },
+          {
+            "label": "B",
+            "text": "Energy and Climate"
+          },
+          {
+            "label": "C",
+            "text": "Flight and Space"
+          },
+          {
+            "label": "D",
+            "text": "The Human Body"
+          }
+        ],
+        "answer": "B",
+        "explanation": "導覽員說關閉的是 the floor just underneath the observatory。表格裡天文台在 Fourth Floor，正下方的 Third Floor 是 Energy and Climate。A 在 Ground Floor，C 在 First Floor，D 在 Second Floor，都照常開放。"
+      },
+      {
+        "number": 3,
+        "text": "What does the speaker say about the gift shop?",
+        "options": [
+          {
+            "label": "A",
+            "text": "It closes at 11:30."
+          },
+          {
+            "label": "B",
+            "text": "It sells telescopes."
+          },
+          {
+            "label": "C",
+            "text": "Ticket holders receive a discount."
+          },
+          {
+            "label": "D",
+            "text": "It is on the top floor."
+          }
+        ],
+        "answer": "C",
+        "explanation": "原文說持當日門票在禮品店買書和模型打九折。A 十一點半是導覽結束的時間，不是禮品店打烊；B 原文說賣書和模型，望遠鏡在天文台；D 頂樓是天文台。"
+      }
+    ],
+    "graphic": {
+      "title": "Halvorsen Science Museum Floor Guide",
+      "columns": [
+        "Floor",
+        "Exhibit"
+      ],
+      "rows": [
+        [
+          "Ground Floor",
+          "Ocean Life"
+        ],
+        [
+          "First Floor",
+          "Flight and Space"
+        ],
+        [
+          "Second Floor",
+          "The Human Body"
+        ],
+        [
+          "Third Floor",
+          "Energy and Climate"
+        ],
+        [
+          "Fourth Floor",
+          "Rooftop Observatory"
+        ]
+      ]
+    },
+    "audio": "part4/toeic_part4_020.mp3"
+  },
+  {
+    "id": "toeic_part4_021",
+    "topic": "a train station announcement about a service disruption",
+    "turns": [
+      {
+        "speaker": "M",
+        "voice": "au-m",
+        "text": "Attention, passengers waiting on platform three. This is an announcement about the ten forty service to Glenmore."
+      },
+      {
+        "speaker": "M",
+        "voice": "au-m",
+        "text": "Due to a signal fault further down the line, this train will terminate at Ashby Junction today."
+      },
+      {
+        "speaker": "M",
+        "voice": "au-m",
+        "text": "Passengers travelling beyond Ashby Junction can continue their journey on replacement buses, which will be waiting outside the main entrance of that station."
+      },
+      {
+        "speaker": "M",
+        "voice": "au-m",
+        "text": "Please allow an extra forty minutes for your journey. Tickets for this service will also be accepted on the next two trains, so if you'd rather wait, you're welcome to do so."
+      },
+      {
+        "speaker": "M",
+        "voice": "au-m",
+        "text": "If you need help with luggage, or if you have limited mobility, please speak to a member of staff in an orange vest on the platform, and they'll arrange assistance."
+      },
+      {
+        "speaker": "M",
+        "voice": "au-m",
+        "text": "We apologise for the inconvenience."
+      }
+    ],
+    "questions": [
+      {
+        "number": 1,
+        "text": "What is causing the problem?",
+        "options": [
+          {
+            "label": "A",
+            "text": "A platform has been changed."
+          },
+          {
+            "label": "B",
+            "text": "A ticket machine is broken."
+          },
+          {
+            "label": "C",
+            "text": "There is a fault with a signal."
+          },
+          {
+            "label": "D",
+            "text": "A driver is unavailable."
+          }
+        ],
+        "answer": "C",
+        "explanation": "原文說 Due to a signal fault further down the line。A 月台沒有更換，廣播一開始就是對三號月台的乘客說；B 與 D 原文都沒提到。"
+      },
+      {
+        "number": 2,
+        "text": "What will be provided at Ashby Junction?",
+        "options": [
+          {
+            "label": "A",
+            "text": "Buses"
+          },
+          {
+            "label": "B",
+            "text": "Free refreshments"
+          },
+          {
+            "label": "C",
+            "text": "Ticket refunds"
+          },
+          {
+            "label": "D",
+            "text": "Luggage storage"
+          }
+        ],
+        "answer": "A",
+        "explanation": "原文說要繼續往前的乘客可以搭 replacement buses，車就在那一站正門外。B 與 D 原文沒提到；C 原文說車票可以改搭後面兩班車，沒有說退費。"
+      },
+      {
+        "number": 3,
+        "text": "Who should listeners speak to for help with luggage?",
+        "options": [
+          {
+            "label": "A",
+            "text": "A bus driver"
+          },
+          {
+            "label": "B",
+            "text": "Staff at the ticket office"
+          },
+          {
+            "label": "C",
+            "text": "The station manager"
+          },
+          {
+            "label": "D",
+            "text": "Staff wearing orange vests"
+          }
+        ],
+        "answer": "D",
+        "explanation": "原文說需要協助搬行李就找 a member of staff in an orange vest on the platform。A 公車司機只負責接駁；B 與 C 原文都沒提到。"
+      }
+    ],
+    "audio": "part4/toeic_part4_021.mp3"
+  },
+  {
+    "id": "toeic_part4_022",
+    "topic": "a podcast segment introducing a small business owner",
+    "turns": [
+      {
+        "speaker": "W",
+        "voice": "us-f",
+        "text": "Welcome back to Small Shop, Big Ideas, the podcast for people running their own businesses. I'm Tessa Vaughan."
+      },
+      {
+        "speaker": "W",
+        "voice": "us-f",
+        "text": "Today's guest is Ruben Castellanos, who started selling handmade candles from his apartment kitchen two years ago."
+      },
+      {
+        "speaker": "W",
+        "voice": "us-f",
+        "text": "Last fall, a popular home design magazine included his shop in its holiday gift guide. Within a few days, he had more than three hundred orders, which is about what he'd normally sell in a month. And that was just the first week."
+      },
+      {
+        "speaker": "W",
+        "voice": "us-f",
+        "text": "Ruben had to rent a small workshop and hire two part-time helpers just to keep up, and he's going to tell us what he learned about growing quickly without losing quality."
+      },
+      {
+        "speaker": "W",
+        "voice": "us-f",
+        "text": "But first, a quick word from this week's sponsor, Tallymint, the online accounting tool built for freelancers. Stay with us."
+      }
+    ],
+    "questions": [
+      {
+        "number": 1,
+        "text": "Who is Ruben Castellanos?",
+        "options": [
+          {
+            "label": "A",
+            "text": "A magazine editor"
+          },
+          {
+            "label": "B",
+            "text": "A candle maker"
+          },
+          {
+            "label": "C",
+            "text": "A podcast producer"
+          },
+          {
+            "label": "D",
+            "text": "An accountant"
+          }
+        ],
+        "answer": "B",
+        "explanation": "原文說他兩年前開始在公寓廚房做手工蠟燭來賣。A 雜誌只是介紹過他的店；C 主持節目的是 Tessa Vaughan；D 會計工具是贊助商的產品。"
+      },
+      {
+        "number": 2,
+        "text": "Why does the speaker say, \"And that was just the first week\"?",
+        "options": [
+          {
+            "label": "A",
+            "text": "To correct a date she gave earlier"
+          },
+          {
+            "label": "B",
+            "text": "To explain why the shop closed"
+          },
+          {
+            "label": "C",
+            "text": "To point out that orders arrived late"
+          },
+          {
+            "label": "D",
+            "text": "To suggest that demand kept growing"
+          }
+        ],
+        "answer": "D",
+        "explanation": "她先說短短幾天就接到三百多張訂單，接著說 And that was just the first week，意思是之後訂單還持續湧進，所以下一句才說他得租工作室、請人手。A 她沒有更正日期；B 店沒有關，反而擴大；C 原文沒有說訂單延遲。"
+      },
+      {
+        "number": 3,
+        "text": "What will listeners most likely hear next?",
+        "options": [
+          {
+            "label": "A",
+            "text": "An advertisement"
+          },
+          {
+            "label": "B",
+            "text": "An interview with an editor"
+          },
+          {
+            "label": "C",
+            "text": "A list of gift ideas"
+          },
+          {
+            "label": "D",
+            "text": "A sales report"
+          }
+        ],
+        "answer": "A",
+        "explanation": "最後說 But first, a quick word from this week's sponsor，接下來是贊助商廣告。B 原文沒有要訪問編輯，訪問的是 Ruben；C 禮物指南是雜誌的內容；D 原文沒提到業績報告。"
+      }
+    ],
+    "audio": "part4/toeic_part4_022.mp3"
+  },
+  {
+    "id": "toeic_part4_023",
+    "topic": "a supervisor's talk about a new entry badge system at a factory",
+    "turns": [
+      {
+        "speaker": "M",
+        "voice": "gb-m",
+        "text": "Okay, before we start the shift, I need a few minutes to talk about the new entry system."
+      },
+      {
+        "speaker": "M",
+        "voice": "gb-m",
+        "text": "From Monday, the old paper passes will stop working, and everyone will need an electronic badge to get through the main gate and into the packing hall."
+      },
+      {
+        "speaker": "M",
+        "voice": "gb-m",
+        "text": "Your badges were delivered yesterday, and they're in a box at the security office with your names on them. Please collect yours before you leave today. You'll need to show photo identification, so bring your driving licence or passport."
+      },
+      {
+        "speaker": "M",
+        "voice": "gb-m",
+        "text": "The badges also record your start and finish times, so you won't need to sign the paper time sheet any more. Payroll will take your hours straight from the system."
+      },
+      {
+        "speaker": "M",
+        "voice": "gb-m",
+        "text": "If you lose your badge, report it to security straight away so they can switch it off. A replacement costs ten pounds."
+      }
+    ],
+    "questions": [
+      {
+        "number": 1,
+        "text": "What is the talk mainly about?",
+        "options": [
+          {
+            "label": "A",
+            "text": "A change in shift times"
+          },
+          {
+            "label": "B",
+            "text": "A payroll error"
+          },
+          {
+            "label": "C",
+            "text": "A new entry system"
+          },
+          {
+            "label": "D",
+            "text": "A warehouse expansion"
+          }
+        ],
+        "answer": "C",
+        "explanation": "第一句就說 talk about the new entry system，後面都在講電子識別證。A 識別證會記錄上下班時間，但班表沒有改；B 原文只說薪資部門會直接從系統取工時，沒有出錯；D 包裝區只是要刷卡進出的地方。"
+      },
+      {
+        "number": 2,
+        "text": "What should listeners do before leaving today?",
+        "options": [
+          {
+            "label": "A",
+            "text": "Pick up their badges"
+          },
+          {
+            "label": "B",
+            "text": "Sign a time sheet"
+          },
+          {
+            "label": "C",
+            "text": "Return their paper passes"
+          },
+          {
+            "label": "D",
+            "text": "Have their photos taken"
+          }
+        ],
+        "answer": "A",
+        "explanation": "原文說 Please collect yours before you leave today。B 剛好相反，以後不用再簽紙本工時表；C 原文只說紙本通行證週一起失效，沒要求繳回；D 要出示的是有照片的證件，不是去拍照。"
+      },
+      {
+        "number": 3,
+        "text": "What does the speaker say about lost badges?",
+        "options": [
+          {
+            "label": "A",
+            "text": "They will be replaced for free."
+          },
+          {
+            "label": "B",
+            "text": "They should be reported immediately."
+          },
+          {
+            "label": "C",
+            "text": "They can be used until Monday."
+          },
+          {
+            "label": "D",
+            "text": "They are kept at the main gate."
+          }
+        ],
+        "answer": "B",
+        "explanation": "原文說遺失要 report it to security straight away。A 補發要十英鎊，不是免費；C 週一是紙本通行證失效的日子；D 識別證是放在警衛室，不是大門。"
+      }
+    ],
+    "audio": "part4/toeic_part4_023.mp3"
+  },
+  {
+    "id": "toeic_part4_024",
+    "topic": "a radio weather report ahead of a food festival",
+    "turns": [
+      {
+        "speaker": "W",
+        "voice": "au-f",
+        "text": "And now for the weather on Coastline Radio. I'm Leanne Doherty."
+      },
+      {
+        "speaker": "W",
+        "voice": "au-f",
+        "text": "It's going to be a wet start to the next few days, with a band of heavy rain moving in from the south overnight. Expect some flooding on low roads near the river, so give yourself extra time for the morning drive."
+      },
+      {
+        "speaker": "W",
+        "voice": "au-f",
+        "text": "Things do improve after that, and if you've been looking forward to the Kelpie Bay Food Festival, there's good news. The organizers have pushed back the opening to the warmest of the four days in our forecast, so the outdoor stalls can stay open late into the evening."
+      },
+      {
+        "speaker": "W",
+        "voice": "au-f",
+        "text": "If you're heading down, the council is running free shuttle buses from the train station every twenty minutes, since parking near the bay will be very limited."
+      },
+      {
+        "speaker": "W",
+        "voice": "au-f",
+        "text": "I'll be back with another update at the top of the hour."
+      }
+    ],
+    "questions": [
+      {
+        "number": 1,
+        "text": "What is the speaker mainly talking about?",
+        "options": [
+          {
+            "label": "A",
+            "text": "Road repairs"
+          },
+          {
+            "label": "B",
+            "text": "The weather"
+          },
+          {
+            "label": "C",
+            "text": "A train timetable"
+          },
+          {
+            "label": "D",
+            "text": "Restaurant reviews"
+          }
+        ],
+        "answer": "B",
+        "explanation": "第一句 And now for the weather，後面講降雨、氣溫與活動受天氣影響。A 低窪道路淹水是天氣造成的，不是道路施工；C 火車站只是接駁車的起點；D 美食節不是餐廳評論。"
+      },
+      {
+        "number": 2,
+        "text": "Look at the graphic. On which day will the festival open?",
+        "options": [
+          {
+            "label": "A",
+            "text": "Thursday"
+          },
+          {
+            "label": "B",
+            "text": "Friday"
+          },
+          {
+            "label": "C",
+            "text": "Sunday"
+          },
+          {
+            "label": "D",
+            "text": "Saturday"
+          }
+        ],
+        "answer": "D",
+        "explanation": "播報員說開幕改到 the warmest of the four days in our forecast。表格四天裡最高溫是 22 度的 Saturday。A 大雨 14 度，B 陣雨 16 度，C 多雲 19 度，都不是最暖的一天。"
+      },
+      {
+        "number": 3,
+        "text": "Why does the speaker recommend taking a shuttle bus?",
+        "options": [
+          {
+            "label": "A",
+            "text": "Some roads will be flooded."
+          },
+          {
+            "label": "B",
+            "text": "Trains are running late."
+          },
+          {
+            "label": "C",
+            "text": "Parking will be hard to find."
+          },
+          {
+            "label": "D",
+            "text": "The buses are faster than cars."
+          }
+        ],
+        "answer": "C",
+        "explanation": "原文說 since parking near the bay will be very limited。A 淹水是講早上通勤要預留時間，不是搭接駁車的理由；B 原文沒提到火車誤點；D 原文沒有比較速度。"
+      }
+    ],
+    "graphic": {
+      "title": "Four-Day Forecast",
+      "columns": [
+        "Day",
+        "Conditions",
+        "High (C)"
+      ],
+      "rows": [
+        [
+          "Thursday",
+          "Heavy rain",
+          "14"
+        ],
+        [
+          "Friday",
+          "Showers",
+          "16"
+        ],
+        [
+          "Saturday",
+          "Sunny",
+          "22"
+        ],
+        [
+          "Sunday",
+          "Cloudy",
+          "19"
+        ]
+      ]
+    },
+    "audio": "part4/toeic_part4_024.mp3"
+  },
+  {
+    "id": "toeic_part4_025",
+    "topic": "introducing a new department head at a company meeting",
+    "turns": [
+      {
+        "speaker": "M",
+        "voice": "us-m",
+        "text": "Before we get into today's agenda, I'd like to introduce someone many of you will be working with closely."
+      },
+      {
+        "speaker": "M",
+        "voice": "us-m",
+        "text": "This is Gabriela Soto, who joins us this week as the new head of our customer support department. Gabriela comes to us from Velloway Telecom, where she managed a team of more than eighty support agents across three time zones."
+      },
+      {
+        "speaker": "M",
+        "voice": "us-m",
+        "text": "One of the first things she'll be looking at is how we handle customer emails. Right now it takes us about two days to reply, and our goal is to get that down to under one day by the end of the year."
+      },
+      {
+        "speaker": "M",
+        "voice": "us-m",
+        "text": "Over the next two weeks, Gabriela will be meeting with each team lead individually, so watch for an invitation from her in your calendar."
+      },
+      {
+        "speaker": "M",
+        "voice": "us-m",
+        "text": "Gabriela, would you like to say a few words?"
+      }
+    ],
+    "questions": [
+      {
+        "number": 1,
+        "text": "What is the main purpose of the talk?",
+        "options": [
+          {
+            "label": "A",
+            "text": "To explain a new email policy"
+          },
+          {
+            "label": "B",
+            "text": "To celebrate a retirement"
+          },
+          {
+            "label": "C",
+            "text": "To announce a merger"
+          },
+          {
+            "label": "D",
+            "text": "To introduce a new manager"
+          }
+        ],
+        "answer": "D",
+        "explanation": "開頭說要介紹一位大家會密切合作的人，接著介紹新任客服部主管 Gabriela Soto。A 回信速度只是她要改善的目標，不是新政策；B 原文沒有人退休；C Velloway Telecom 是她以前的公司，不是合併對象。"
+      },
+      {
+        "number": 2,
+        "text": "What does the company want to improve?",
+        "options": [
+          {
+            "label": "A",
+            "text": "Its response time to customer emails"
+          },
+          {
+            "label": "B",
+            "text": "Its telephone wait times"
+          },
+          {
+            "label": "C",
+            "text": "Communication across time zones"
+          },
+          {
+            "label": "D",
+            "text": "The way meetings are scheduled"
+          }
+        ],
+        "answer": "A",
+        "explanation": "原文說目前回覆客戶郵件大約要兩天，目標是年底前縮到一天以內。B 原文沒提到電話等候；C 跨三個時區是她在前公司管理團隊的情況；D 行事曆邀請只是她安排面談的方式。"
+      },
+      {
+        "number": 3,
+        "text": "What will Gabriela do over the next two weeks?",
+        "options": [
+          {
+            "label": "A",
+            "text": "Train new support agents"
+          },
+          {
+            "label": "B",
+            "text": "Visit her former company"
+          },
+          {
+            "label": "C",
+            "text": "Meet with team leaders"
+          },
+          {
+            "label": "D",
+            "text": "Hire more staff"
+          }
+        ],
+        "answer": "C",
+        "explanation": "原文說 Gabriela will be meeting with each team lead individually。A 八十多位客服人員是她以前帶的團隊；B 原文沒提到回前公司；D 原文沒有說要招人。"
+      }
+    ],
+    "audio": "part4/toeic_part4_025.mp3"
+  },
+  {
+    "id": "toeic_part4_026",
+    "topic": "an announcement to library visitors about an author event",
+    "turns": [
+      {
+        "speaker": "M",
+        "voice": "au-m",
+        "text": "Good evening, library visitors. This is an announcement about tonight's author talk."
+      },
+      {
+        "speaker": "M",
+        "voice": "au-m",
+        "text": "At seven o'clock, novelist Corinne Abara will be reading from her new mystery, The Lantern Keeper, in the reading room on the second floor."
+      },
+      {
+        "speaker": "M",
+        "voice": "au-m",
+        "text": "The event is free, and you don't need a ticket. Just so you know, the reading room only holds about sixty people, and the front desk has had a lot of calls about tonight."
+      },
+      {
+        "speaker": "M",
+        "voice": "au-m",
+        "text": "After the reading, Ms. Abara will be signing copies of her book. Copies are on sale at the front desk for eighteen dollars, and library members get two dollars off."
+      },
+      {
+        "speaker": "M",
+        "voice": "au-m",
+        "text": "Also, please note that the library will be open until nine tonight instead of the usual eight, so you'll have plenty of time to browse after the event."
+      }
+    ],
+    "questions": [
+      {
+        "number": 1,
+        "text": "What is mainly being announced?",
+        "options": [
+          {
+            "label": "A",
+            "text": "An author event"
+          },
+          {
+            "label": "B",
+            "text": "A change in membership fees"
+          },
+          {
+            "label": "C",
+            "text": "A building renovation"
+          },
+          {
+            "label": "D",
+            "text": "A writing contest"
+          }
+        ],
+        "answer": "A",
+        "explanation": "第一句 This is an announcement about tonight's author talk，後面講朗讀、簽書與售書。B 會員只是買書少兩塊錢，會費沒有改；C 與 D 原文都沒提到。"
+      },
+      {
+        "number": 2,
+        "text": "What does the speaker mean when he says, \"the reading room only holds about sixty people\"?",
+        "options": [
+          {
+            "label": "A",
+            "text": "The room will be rearranged."
+          },
+          {
+            "label": "B",
+            "text": "The event will be repeated later."
+          },
+          {
+            "label": "C",
+            "text": "More chairs have been ordered."
+          },
+          {
+            "label": "D",
+            "text": "Listeners should arrive early."
+          }
+        ],
+        "answer": "D",
+        "explanation": "他先說活動免費、不用票，接著說閱覽室只坐得下六十人左右，而且今天很多人打電話來問，意思是位子有限、想參加的人要早點到。A、B、C 原文都沒有提到，只是從座位有限硬推出來的情況。"
+      },
+      {
+        "number": 3,
+        "text": "What does the speaker say about the library's hours tonight?",
+        "options": [
+          {
+            "label": "A",
+            "text": "It will close earlier than usual."
+          },
+          {
+            "label": "B",
+            "text": "It will stay open later than usual."
+          },
+          {
+            "label": "C",
+            "text": "It will open again after the event."
+          },
+          {
+            "label": "D",
+            "text": "It will close during the reading."
+          }
+        ],
+        "answer": "B",
+        "explanation": "原文說 open until nine tonight instead of the usual eight，比平常晚一小時關門。A 剛好相反；C 與 D 原文都沒有說活動期間會暫停開放。"
+      }
+    ],
+    "audio": "part4/toeic_part4_026.mp3"
+  },
+  {
+    "id": "toeic_part4_027",
+    "topic": "a guided tour of a television station",
+    "turns": [
+      {
+        "speaker": "W",
+        "voice": "us-f",
+        "text": "Welcome to Bayline Television. I'm Shauna, and for the next hour I'll be taking you behind the scenes of our station."
+      },
+      {
+        "speaker": "W",
+        "voice": "us-f",
+        "text": "Our first stop is Studio One, where the evening news is broadcast live every night at six. The news team is rehearsing in there right now, so we'll watch from the control room upstairs, where the directors choose which camera shots go out on air."
+      },
+      {
+        "speaker": "W",
+        "voice": "us-f",
+        "text": "After that, we'll visit the costume and makeup department, and if you'd like, you can sit in the weather presenter's chair and have your photo taken in front of the green screen."
+      },
+      {
+        "speaker": "W",
+        "voice": "us-f",
+        "text": "One request before we start: please switch your phones to silent. Even a quiet ring can be picked up by the studio microphones."
+      },
+      {
+        "speaker": "W",
+        "voice": "us-f",
+        "text": "Okay, follow me down this hallway, and watch your step. There are a lot of cables on the floor."
+      }
+    ],
+    "questions": [
+      {
+        "number": 1,
+        "text": "Where is the tour taking place?",
+        "options": [
+          {
+            "label": "A",
+            "text": "At a photography studio"
+          },
+          {
+            "label": "B",
+            "text": "At a television station"
+          },
+          {
+            "label": "C",
+            "text": "At a theater"
+          },
+          {
+            "label": "D",
+            "text": "At a radio station"
+          }
+        ],
+        "answer": "B",
+        "explanation": "第一句 Welcome to Bayline Television，後面也提到晚間新聞、攝影機與氣象主播。A 拍照只是參觀時的一個活動；C 服裝化妝部門是電視台的一部分，不是劇場；D 原文是電視台不是廣播電台。"
+      },
+      {
+        "number": 2,
+        "text": "Why will the group watch from the control room?",
+        "options": [
+          {
+            "label": "A",
+            "text": "A rehearsal is in progress."
+          },
+          {
+            "label": "B",
+            "text": "The studio is being cleaned."
+          },
+          {
+            "label": "C",
+            "text": "The news is being broadcast live."
+          },
+          {
+            "label": "D",
+            "text": "Some cameras are being repaired."
+          }
+        ],
+        "answer": "A",
+        "explanation": "原文說 The news team is rehearsing in there right now, so we'll watch from the control room。C 晚間新聞是每晚六點才現場播出，現在是彩排；B 與 D 原文都沒提到。"
+      },
+      {
+        "number": 3,
+        "text": "What are listeners asked to do?",
+        "options": [
+          {
+            "label": "A",
+            "text": "Avoid touching the cables"
+          },
+          {
+            "label": "B",
+            "text": "Stay out of the makeup department"
+          },
+          {
+            "label": "C",
+            "text": "Turn their phones to silent"
+          },
+          {
+            "label": "D",
+            "text": "Take photos only in the hallway"
+          }
+        ],
+        "answer": "C",
+        "explanation": "原文的唯一請求是 please switch your phones to silent。A 地上的線材只是提醒注意腳步，沒說不能碰；B 化妝部門是接下來要去參觀的地方；D 拍照是在綠幕前，不是走廊。"
+      }
+    ],
+    "audio": "part4/toeic_part4_027.mp3"
+  },
+  {
+    "id": "toeic_part4_028",
+    "topic": "a meeting excerpt about choosing a printing company",
+    "turns": [
+      {
+        "speaker": "M",
+        "voice": "gb-m",
+        "text": "Right, let's move on to the catalogs for the spring collection. I asked four printers for quotes last week, and they're all in the table on the screen."
+      },
+      {
+        "speaker": "M",
+        "voice": "gb-m",
+        "text": "As you'll remember, we've promised our wholesale customers they'll have the new catalog before the spring buyers' event, so the printing has to be finished and delivered within eight days of us sending the files."
+      },
+      {
+        "speaker": "M",
+        "voice": "gb-m",
+        "text": "Quality isn't really an issue here. I've seen samples from all four companies, and they're all perfectly good. So my plan is to go with the least expensive printer that can meet that deadline."
+      },
+      {
+        "speaker": "M",
+        "voice": "gb-m",
+        "text": "Now, the files aren't quite ready yet. Paulina, your team is still checking the product photos, isn't it? Could you let me know by tomorrow afternoon when they'll be finished? Then I'll place the order."
+      }
+    ],
+    "questions": [
+      {
+        "number": 1,
+        "text": "What are the listeners mainly discussing?",
+        "options": [
+          {
+            "label": "A",
+            "text": "Hiring a photographer"
+          },
+          {
+            "label": "B",
+            "text": "Planning a buyers' event"
+          },
+          {
+            "label": "C",
+            "text": "Reviewing product samples"
+          },
+          {
+            "label": "D",
+            "text": "Choosing a printing company"
+          }
+        ],
+        "answer": "D",
+        "explanation": "第一句說請了四家印刷廠報價，後面講交期與挑選原則，重點是選印刷廠。A 產品照片是自家團隊在檢查，沒有要請攝影師；B 採購活動只是目錄必須趕上的期限；C 他說四家的樣品都看過了，品質不是問題。"
+      },
+      {
+        "number": 2,
+        "text": "Look at the graphic. Which company will the speaker most likely choose?",
+        "options": [
+          {
+            "label": "A",
+            "text": "Arcline Print"
+          },
+          {
+            "label": "B",
+            "text": "Oakmere Press"
+          },
+          {
+            "label": "C",
+            "text": "Sutter and Lowe"
+          },
+          {
+            "label": "D",
+            "text": "Vantage Graphics"
+          }
+        ],
+        "answer": "C",
+        "explanation": "他要找 the least expensive printer that can meet that deadline，期限是八天內交貨。表格裡八天內能交的只有 7 天的 Sutter and Lowe 與 5 天的 Vantage Graphics，其中較便宜的是每千份 $395 的 Sutter and Lowe。A 要 10 天、B 要 14 天，都趕不上；D 趕得上但比較貴。"
+      },
+      {
+        "number": 3,
+        "text": "What does the speaker ask Paulina to do?",
+        "options": [
+          {
+            "label": "A",
+            "text": "Contact the printers"
+          },
+          {
+            "label": "B",
+            "text": "Tell him when the photos will be ready"
+          },
+          {
+            "label": "C",
+            "text": "Send the files to customers"
+          },
+          {
+            "label": "D",
+            "text": "Approve the budget"
+          }
+        ],
+        "answer": "B",
+        "explanation": "原文說 Could you let me know by tomorrow afternoon when they'll be finished，指的是產品照片的檢查。A 下單是他自己要做的事；C 檔案是要送印刷廠，不是給客戶；D 原文沒提到預算核准。"
+      }
+    ],
+    "graphic": {
+      "title": "Catalog Printing Quotes",
+      "columns": [
+        "Company",
+        "Price per 1,000 Copies",
+        "Delivery Time"
+      ],
+      "rows": [
+        [
+          "Arcline Print",
+          "$420",
+          "10 days"
+        ],
+        [
+          "Oakmere Press",
+          "$380",
+          "14 days"
+        ],
+        [
+          "Vantage Graphics",
+          "$450",
+          "5 days"
+        ],
+        [
+          "Sutter and Lowe",
+          "$395",
+          "7 days"
+        ]
+      ]
+    },
+    "audio": "part4/toeic_part4_028.mp3"
+  },
+  {
+    "id": "toeic_part4_029",
+    "topic": "a community radio news report about a bike sharing program",
+    "turns": [
+      {
+        "speaker": "W",
+        "voice": "gb-f",
+        "text": "This is Fenwick Community Radio, and here's your local news at noon. I'm Harriet Quayle."
+      },
+      {
+        "speaker": "W",
+        "voice": "gb-f",
+        "text": "The city's new bike sharing scheme opens to the public this Saturday. Two hundred bicycles will be available at thirty docking stations across the city centre, including outside the central library and both railway stations."
+      },
+      {
+        "speaker": "W",
+        "voice": "gb-f",
+        "text": "To use the bikes, riders download the Pedalway app, enter their card details, and scan the code on the handlebars. The first half hour of every trip is free, and after that it's one pound for each additional thirty minutes."
+      },
+      {
+        "speaker": "W",
+        "voice": "gb-f",
+        "text": "The council says the scheme is part of its plan to cut traffic in the old town, where cars will be banned on Sundays starting next spring."
+      },
+      {
+        "speaker": "W",
+        "voice": "gb-f",
+        "text": "A launch event will be held at the town hall on Saturday morning, where staff will show first-time riders how to adjust their bikes and use the app."
+      }
+    ],
+    "questions": [
+      {
+        "number": 1,
+        "text": "What is the report mainly about?",
+        "options": [
+          {
+            "label": "A",
+            "text": "A new railway station"
+          },
+          {
+            "label": "B",
+            "text": "A traffic accident"
+          },
+          {
+            "label": "C",
+            "text": "A bicycle rental program"
+          },
+          {
+            "label": "D",
+            "text": "A library renovation"
+          }
+        ],
+        "answer": "C",
+        "explanation": "第二句說市區共享單車本週六開放，後面都在講怎麼使用與相關計畫。A 火車站只是設站地點；B 原文沒有交通事故；D 圖書館外面也有停車站，不是要整修。"
+      },
+      {
+        "number": 2,
+        "text": "According to the speaker, what is free?",
+        "options": [
+          {
+            "label": "A",
+            "text": "A monthly membership"
+          },
+          {
+            "label": "B",
+            "text": "A safety helmet"
+          },
+          {
+            "label": "C",
+            "text": "Parking near the library"
+          },
+          {
+            "label": "D",
+            "text": "The first half hour of each trip"
+          }
+        ],
+        "answer": "D",
+        "explanation": "原文說 The first half hour of every trip is free。A 與 B 原文沒提到；C 圖書館外是單車停車站，沒有說汽車停車免費。"
+      },
+      {
+        "number": 3,
+        "text": "What will happen on Saturday morning?",
+        "options": [
+          {
+            "label": "A",
+            "text": "Staff will help new riders."
+          },
+          {
+            "label": "B",
+            "text": "Cars will be banned from the old town."
+          },
+          {
+            "label": "C",
+            "text": "The council will vote on the program."
+          },
+          {
+            "label": "D",
+            "text": "Bikes will be sold at a discount."
+          }
+        ],
+        "answer": "A",
+        "explanation": "原文說週六早上在市政廳舉辦啟用活動，工作人員會教第一次騎的人調整單車與使用 app。B 禁止汽車是明年春天起的週日；C 原文沒提到表決；D 原文是租借單車，沒有提到賣車或打折。"
+      }
+    ],
+    "audio": "part4/toeic_part4_029.mp3"
+  },
+  {
+    "id": "toeic_part4_030",
+    "topic": "a radio advertisement for a moving company",
+    "turns": [
+      {
+        "speaker": "W",
+        "voice": "us-f",
+        "text": "Moving to a new home or office this year? Let Pinewood Movers take care of it."
+      },
+      {
+        "speaker": "W",
+        "voice": "us-f",
+        "text": "For more than twenty years, our crews have been packing, loading and delivering for families and businesses all over the county."
+      },
+      {
+        "speaker": "W",
+        "voice": "us-f",
+        "text": "Worried that your piano or that antique wardrobe is too big to get down the stairs? We've heard that one before. Our team is specially trained to handle heavy and delicate items, and every move is fully insured."
+      },
+      {
+        "speaker": "W",
+        "voice": "us-f",
+        "text": "Book before the end of June, and we'll give you thirty free packing boxes and two rolls of tape, delivered to your door a week before your move."
+      },
+      {
+        "speaker": "W",
+        "voice": "us-f",
+        "text": "For a free estimate, just go to our website and send us a few photos of the rooms you're moving, and we'll reply with a price within one working day."
+      }
+    ],
+    "questions": [
+      {
+        "number": 1,
+        "text": "What is being advertised?",
+        "options": [
+          {
+            "label": "A",
+            "text": "A storage facility"
+          },
+          {
+            "label": "B",
+            "text": "A furniture store"
+          },
+          {
+            "label": "C",
+            "text": "An insurance company"
+          },
+          {
+            "label": "D",
+            "text": "A moving service"
+          }
+        ],
+        "answer": "D",
+        "explanation": "第一句 Let Pinewood Movers take care of it，後面講打包、搬運與搬家估價，是搬家公司。A 原文沒有倉儲服務；B 衣櫃與鋼琴是要搬的東西，不是在賣家具；C 保險只是搬家附帶的保障。"
+      },
+      {
+        "number": 2,
+        "text": "Why does the speaker say, \"We've heard that one before\"?",
+        "options": [
+          {
+            "label": "A",
+            "text": "To admit that customers have complained"
+          },
+          {
+            "label": "B",
+            "text": "To suggest that the concern is common and can be handled"
+          },
+          {
+            "label": "C",
+            "text": "To explain that pianos cannot be moved"
+          },
+          {
+            "label": "D",
+            "text": "To say that a promotion is being repeated"
+          }
+        ],
+        "answer": "B",
+        "explanation": "前一句問聽眾是不是擔心鋼琴或古董衣櫃太大搬不下樓，她說 We've heard that one before，接著說團隊受過專門訓練處理重物，意思是這種擔心很常見、他們有辦法處理。A 原文沒有客訴；C 剛好相反；D 這句話跟優惠活動無關。"
+      },
+      {
+        "number": 3,
+        "text": "How can listeners get a free estimate?",
+        "options": [
+          {
+            "label": "A",
+            "text": "By sending photos online"
+          },
+          {
+            "label": "B",
+            "text": "By visiting a showroom"
+          },
+          {
+            "label": "C",
+            "text": "By calling a crew member"
+          },
+          {
+            "label": "D",
+            "text": "By ordering packing boxes"
+          }
+        ],
+        "answer": "A",
+        "explanation": "最後一句說上網站寄幾張要搬的房間照片，一個工作天內回覆報價。B 與 C 原文都沒提到；D 紙箱是六月底前預約的贈品，跟估價無關。"
+      }
+    ],
+    "audio": "part4/toeic_part4_030.mp3"
+  }
+]
